@@ -1,0 +1,904 @@
+[2026-06-28 15:21:46] [INFO] Loaded 4 API key(s) from .env
+[2026-06-28 15:21:47] [INFO] ==================================================
+[2026-06-28 15:21:47] [INFO] AutoTranscriber initialized successfully
+[2026-06-28 15:21:47] [INFO] Current: API Key 1/4 (working: 4)
+[2026-06-28 15:21:47] [INFO] ==================================================
+[2026-06-28 15:21:47] [INFO] ==================================================
+[2026-06-28 15:21:47] [INFO] Starting batch processing: 26 files
+[2026-06-28 15:21:47] [INFO] API Keys Available: API Key 1/4 (working: 4)
+[2026-06-28 15:21:47] [INFO] ==================================================
+[2026-06-28 15:21:47] [INFO] 
+[1/26] Processing: 1374-10-09 --16K.mp3
+[2026-06-28 15:21:47] [INFO] File is already audio: 1374-10-09 --16K.mp3
+[2026-06-28 15:21:47] [INFO] Starting transcription: 1374-10-09 --16K.mp3
+[2026-06-28 15:21:47] [INFO] Uploading file to Gemini API...
+[2026-06-28 15:21:47] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 15:22:05] [SUCCESS] File uploaded successfully
+[2026-06-28 15:22:05] [INFO] Sending to Gemini for transcription...
+[2026-06-28 15:23:56] [SUCCESS] Transcription completed
+[2026-06-28 15:23:56] [SUCCESS] SRT file saved: F:\cursor code\AutoTranscriber-Py\output\1374-10-09 --16K.srt
+[2026-06-28 15:23:56] [SUCCESS] Raw text file saved: F:\cursor code\AutoTranscriber-Py\output\1374-10-09 --16K.txt
+[2026-06-28 15:23:56] [SUCCESS] ✓ Completed: 1374-10-09 --16K
+[2026-06-28 15:23:56] [INFO] Waiting 90 seconds before sending the next file to Gemini...
+[2026-06-28 15:25:26] [INFO] 
+[2/26] Processing: 1374-10-10 --16K.mp3
+[2026-06-28 15:25:26] [INFO] File is already audio: 1374-10-10 --16K.mp3
+[2026-06-28 15:25:26] [INFO] Starting transcription: 1374-10-10 --16K.mp3
+[2026-06-28 15:25:26] [INFO] Uploading file to Gemini API...
+[2026-06-28 15:25:26] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 15:25:46] [SUCCESS] File uploaded successfully
+[2026-06-28 15:25:46] [INFO] Sending to Gemini for transcription...
+[2026-06-28 15:28:27] [SUCCESS] Transcription completed
+[2026-06-28 15:28:27] [SUCCESS] SRT file saved: F:\cursor code\AutoTranscriber-Py\output\1374-10-10 --16K.srt
+[2026-06-28 15:28:27] [SUCCESS] Raw text file saved: F:\cursor code\AutoTranscriber-Py\output\1374-10-10 --16K.txt
+[2026-06-28 15:28:27] [SUCCESS] ✓ Completed: 1374-10-10 --16K
+[2026-06-28 15:28:27] [INFO] Waiting 90 seconds before sending the next file to Gemini...
+[2026-06-28 15:29:57] [INFO] 
+[3/26] Processing: 1374-10-11 --16K.mp3
+[2026-06-28 15:29:57] [INFO] File is already audio: 1374-10-11 --16K.mp3
+[2026-06-28 15:29:57] [INFO] Starting transcription: 1374-10-11 --16K.mp3
+[2026-06-28 15:29:57] [INFO] Uploading file to Gemini API...
+[2026-06-28 15:29:57] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 15:30:19] [SUCCESS] File uploaded successfully
+[2026-06-28 15:30:19] [INFO] Sending to Gemini for transcription...
+[2026-06-28 15:31:28] [SUCCESS] Transcription completed
+[2026-06-28 15:31:28] [SUCCESS] SRT file saved: F:\cursor code\AutoTranscriber-Py\output\1374-10-11 --16K.srt
+[2026-06-28 15:31:28] [SUCCESS] Raw text file saved: F:\cursor code\AutoTranscriber-Py\output\1374-10-11 --16K.txt
+[2026-06-28 15:31:28] [SUCCESS] ✓ Completed: 1374-10-11 --16K
+[2026-06-28 15:31:28] [INFO] Waiting 90 seconds before sending the next file to Gemini...
+[2026-06-28 15:32:58] [INFO] 
+[4/26] Processing: 1374-10-12 --16K.mp3
+[2026-06-28 15:32:58] [INFO] File is already audio: 1374-10-12 --16K.mp3
+[2026-06-28 15:32:58] [INFO] Starting transcription: 1374-10-12 --16K.mp3
+[2026-06-28 15:32:58] [INFO] Uploading file to Gemini API...
+[2026-06-28 15:32:58] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 15:33:15] [SUCCESS] File uploaded successfully
+[2026-06-28 15:33:15] [INFO] Sending to Gemini for transcription...
+[2026-06-28 15:36:07] [SUCCESS] Transcription completed
+[2026-06-28 15:36:07] [SUCCESS] SRT file saved: F:\cursor code\AutoTranscriber-Py\output\1374-10-12 --16K.srt
+[2026-06-28 15:36:07] [SUCCESS] Raw text file saved: F:\cursor code\AutoTranscriber-Py\output\1374-10-12 --16K.txt
+[2026-06-28 15:36:07] [SUCCESS] ✓ Completed: 1374-10-12 --16K
+[2026-06-28 15:36:07] [INFO] Waiting 90 seconds before sending the next file to Gemini...
+[2026-06-28 15:37:37] [INFO] 
+[5/26] Processing: 1374-10-13 --16K.mp3
+[2026-06-28 15:37:37] [INFO] File is already audio: 1374-10-13 --16K.mp3
+[2026-06-28 15:37:37] [INFO] Starting transcription: 1374-10-13 --16K.mp3
+[2026-06-28 15:37:37] [INFO] Uploading file to Gemini API...
+[2026-06-28 15:37:37] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 15:37:54] [SUCCESS] File uploaded successfully
+[2026-06-28 15:37:54] [INFO] Sending to Gemini for transcription...
+[2026-06-28 15:42:56] [ERROR] Gemini returned empty response
+[2026-06-28 15:42:56] [WARNING] Failed to transcribe (attempt 1/3), will retry...
+[2026-06-28 15:44:26] [INFO] File is already audio: 1374-10-13 --16K.mp3
+[2026-06-28 15:44:26] [INFO] Starting transcription: 1374-10-13 --16K.mp3
+[2026-06-28 15:44:26] [INFO] Uploading file to Gemini API...
+[2026-06-28 15:44:26] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 15:44:43] [SUCCESS] File uploaded successfully
+[2026-06-28 15:44:43] [INFO] Sending to Gemini for transcription...
+[2026-06-28 15:46:33] [WARNING] Transient server error on attempt 1. Retrying in 10s...
+[2026-06-28 15:46:59] [SUCCESS] File uploaded successfully
+[2026-06-28 15:46:59] [INFO] Sending to Gemini for transcription...
+[2026-06-28 15:47:00] [WARNING] Rate limit detected: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please 
+[2026-06-28 15:47:00] [INFO] Switched to API key #2 (of 4)
+[2026-06-28 15:47:00] [WARNING] Switched to next API key. Retrying in 5s...
+[2026-06-28 15:47:22] [SUCCESS] File uploaded successfully
+[2026-06-28 15:47:22] [INFO] Sending to Gemini for transcription...
+[2026-06-28 15:51:51] [WARNING] Transient server error on attempt 2. Retrying in 10s...
+[2026-06-28 15:52:18] [SUCCESS] File uploaded successfully
+[2026-06-28 15:52:18] [INFO] Sending to Gemini for transcription...
+[2026-06-28 15:55:47] [SUCCESS] Transcription completed
+[2026-06-28 15:55:47] [SUCCESS] SRT file saved: F:\cursor code\AutoTranscriber-Py\output\1374-10-13 --16K.srt
+[2026-06-28 15:55:47] [SUCCESS] Raw text file saved: F:\cursor code\AutoTranscriber-Py\output\1374-10-13 --16K.txt
+[2026-06-28 15:55:47] [SUCCESS] ✓ Completed: 1374-10-13 --16K
+[2026-06-28 15:55:47] [INFO] Waiting 90 seconds before sending the next file to Gemini...
+[2026-06-28 15:57:17] [INFO] 
+[6/26] Processing: 1374-10-18 --16K.mp3
+[2026-06-28 15:57:17] [INFO] File is already audio: 1374-10-18 --16K.mp3
+[2026-06-28 15:57:17] [INFO] Starting transcription: 1374-10-18 --16K.mp3
+[2026-06-28 15:57:17] [INFO] Uploading file to Gemini API...
+[2026-06-28 15:57:17] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 15:57:31] [SUCCESS] File uploaded successfully
+[2026-06-28 15:57:31] [INFO] Sending to Gemini for transcription...
+[2026-06-28 16:00:12] [WARNING] Transient server error on attempt 1. Retrying in 10s...
+[2026-06-28 16:00:36] [SUCCESS] File uploaded successfully
+[2026-06-28 16:00:36] [INFO] Sending to Gemini for transcription...
+[2026-06-28 16:03:32] [SUCCESS] Transcription completed
+[2026-06-28 16:03:32] [SUCCESS] SRT file saved: F:\cursor code\AutoTranscriber-Py\output\1374-10-18 --16K.srt
+[2026-06-28 16:03:32] [SUCCESS] Raw text file saved: F:\cursor code\AutoTranscriber-Py\output\1374-10-18 --16K.txt
+[2026-06-28 16:03:32] [SUCCESS] ✓ Completed: 1374-10-18 --16K
+[2026-06-28 16:03:32] [INFO] Waiting 90 seconds before sending the next file to Gemini...
+[2026-06-28 16:05:02] [INFO] 
+[7/26] Processing: 1374-10-19 --16K.mp3
+[2026-06-28 16:05:02] [INFO] File is already audio: 1374-10-19 --16K.mp3
+[2026-06-28 16:05:02] [INFO] Starting transcription: 1374-10-19 --16K.mp3
+[2026-06-28 16:05:02] [INFO] Uploading file to Gemini API...
+[2026-06-28 16:05:02] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 16:05:02] [ERROR] Failed to upload file to Gemini API: [Errno 11002] getaddrinfo failed
+[2026-06-28 16:05:02] [ERROR] Transcription failed: [Errno 11002] getaddrinfo failed
+[2026-06-28 16:05:02] [WARNING] Failed to transcribe (attempt 1/3), will retry...
+[2026-06-28 16:06:32] [INFO] File is already audio: 1374-10-19 --16K.mp3
+[2026-06-28 16:06:32] [INFO] Starting transcription: 1374-10-19 --16K.mp3
+[2026-06-28 16:06:32] [INFO] Uploading file to Gemini API...
+[2026-06-28 16:06:32] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 16:06:32] [ERROR] Failed to upload file to Gemini API: [Errno 11002] getaddrinfo failed
+[2026-06-28 16:06:32] [ERROR] Transcription failed: [Errno 11002] getaddrinfo failed
+[2026-06-28 16:06:32] [WARNING] Failed to transcribe (attempt 2/3), will retry...
+[2026-06-28 16:08:02] [INFO] File is already audio: 1374-10-19 --16K.mp3
+[2026-06-28 16:08:02] [INFO] Starting transcription: 1374-10-19 --16K.mp3
+[2026-06-28 16:08:02] [INFO] Uploading file to Gemini API...
+[2026-06-28 16:08:02] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 16:08:02] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 16:08:02] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 16:08:02] [ERROR] Failed to transcribe after 3 attempts: 1374-10-19 --16K.mp3
+[2026-06-28 16:08:02] [INFO] Waiting 90 seconds before sending the next file to Gemini...
+[2026-06-28 16:09:32] [INFO] 
+[8/26] Processing: 1374-10-20 --16K.mp3
+[2026-06-28 16:09:32] [INFO] File is already audio: 1374-10-20 --16K.mp3
+[2026-06-28 16:09:32] [INFO] Starting transcription: 1374-10-20 --16K.mp3
+[2026-06-28 16:09:32] [INFO] Uploading file to Gemini API...
+[2026-06-28 16:09:32] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 16:09:33] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 16:09:33] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 16:09:33] [WARNING] Failed to transcribe (attempt 1/3), will retry...
+[2026-06-28 16:11:03] [INFO] File is already audio: 1374-10-20 --16K.mp3
+[2026-06-28 16:11:03] [INFO] Starting transcription: 1374-10-20 --16K.mp3
+[2026-06-28 16:11:03] [INFO] Uploading file to Gemini API...
+[2026-06-28 16:11:03] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 16:11:03] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 16:11:03] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 16:11:03] [WARNING] Failed to transcribe (attempt 2/3), will retry...
+[2026-06-28 16:12:33] [INFO] File is already audio: 1374-10-20 --16K.mp3
+[2026-06-28 16:12:33] [INFO] Starting transcription: 1374-10-20 --16K.mp3
+[2026-06-28 16:12:33] [INFO] Uploading file to Gemini API...
+[2026-06-28 16:12:33] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 16:12:34] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 16:12:34] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 16:12:34] [ERROR] Failed to transcribe after 3 attempts: 1374-10-20 --16K.mp3
+[2026-06-28 16:12:34] [INFO] Waiting 90 seconds before sending the next file to Gemini...
+[2026-06-28 16:14:04] [INFO] 
+[9/26] Processing: 1374-10-23 --16K.mp3
+[2026-06-28 16:14:04] [INFO] File is already audio: 1374-10-23 --16K.mp3
+[2026-06-28 16:14:04] [INFO] Starting transcription: 1374-10-23 --16K.mp3
+[2026-06-28 16:14:04] [INFO] Uploading file to Gemini API...
+[2026-06-28 16:14:04] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 16:14:04] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 16:14:04] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 16:14:04] [WARNING] Failed to transcribe (attempt 1/3), will retry...
+[2026-06-28 16:15:34] [INFO] File is already audio: 1374-10-23 --16K.mp3
+[2026-06-28 16:15:34] [INFO] Starting transcription: 1374-10-23 --16K.mp3
+[2026-06-28 16:15:34] [INFO] Uploading file to Gemini API...
+[2026-06-28 16:15:34] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 16:15:34] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 16:15:34] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 16:15:34] [WARNING] Failed to transcribe (attempt 2/3), will retry...
+[2026-06-28 16:17:04] [INFO] File is already audio: 1374-10-23 --16K.mp3
+[2026-06-28 16:17:04] [INFO] Starting transcription: 1374-10-23 --16K.mp3
+[2026-06-28 16:17:04] [INFO] Uploading file to Gemini API...
+[2026-06-28 16:17:04] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 16:17:05] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 16:17:05] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 16:17:05] [ERROR] Failed to transcribe after 3 attempts: 1374-10-23 --16K.mp3
+[2026-06-28 16:17:05] [INFO] Waiting 90 seconds before sending the next file to Gemini...
+[2026-06-28 16:18:35] [INFO] 
+[10/26] Processing: 1374-10-24 --16K.mp3
+[2026-06-28 16:18:35] [INFO] File is already audio: 1374-10-24 --16K.mp3
+[2026-06-28 16:18:35] [INFO] Starting transcription: 1374-10-24 --16K.mp3
+[2026-06-28 16:18:35] [INFO] Uploading file to Gemini API...
+[2026-06-28 16:18:35] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 16:18:35] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 16:18:35] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 16:18:35] [WARNING] Failed to transcribe (attempt 1/3), will retry...
+[2026-06-28 16:20:05] [INFO] File is already audio: 1374-10-24 --16K.mp3
+[2026-06-28 16:20:05] [INFO] Starting transcription: 1374-10-24 --16K.mp3
+[2026-06-28 16:20:05] [INFO] Uploading file to Gemini API...
+[2026-06-28 16:20:05] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 16:20:05] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 16:20:05] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 16:20:05] [WARNING] Failed to transcribe (attempt 2/3), will retry...
+[2026-06-28 16:21:35] [INFO] File is already audio: 1374-10-24 --16K.mp3
+[2026-06-28 16:21:35] [INFO] Starting transcription: 1374-10-24 --16K.mp3
+[2026-06-28 16:21:35] [INFO] Uploading file to Gemini API...
+[2026-06-28 16:21:35] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 16:21:36] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 16:21:36] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 16:21:36] [ERROR] Failed to transcribe after 3 attempts: 1374-10-24 --16K.mp3
+[2026-06-28 16:21:36] [INFO] Waiting 90 seconds before sending the next file to Gemini...
+[2026-06-28 16:23:06] [INFO] 
+[11/26] Processing: 1374-10-25 --16K.mp3
+[2026-06-28 16:23:06] [INFO] File is already audio: 1374-10-25 --16K.mp3
+[2026-06-28 16:23:06] [INFO] Starting transcription: 1374-10-25 --16K.mp3
+[2026-06-28 16:23:06] [INFO] Uploading file to Gemini API...
+[2026-06-28 16:23:06] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 16:23:06] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 16:23:06] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 16:23:06] [WARNING] Failed to transcribe (attempt 1/3), will retry...
+[2026-06-28 16:24:36] [INFO] File is already audio: 1374-10-25 --16K.mp3
+[2026-06-28 16:24:36] [INFO] Starting transcription: 1374-10-25 --16K.mp3
+[2026-06-28 16:24:36] [INFO] Uploading file to Gemini API...
+[2026-06-28 16:24:36] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 16:24:37] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 16:24:37] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 16:24:37] [WARNING] Failed to transcribe (attempt 2/3), will retry...
+[2026-06-28 16:26:07] [INFO] File is already audio: 1374-10-25 --16K.mp3
+[2026-06-28 16:26:07] [INFO] Starting transcription: 1374-10-25 --16K.mp3
+[2026-06-28 16:26:07] [INFO] Uploading file to Gemini API...
+[2026-06-28 16:26:07] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 16:26:07] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 16:26:07] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 16:26:07] [ERROR] Failed to transcribe after 3 attempts: 1374-10-25 --16K.mp3
+[2026-06-28 16:26:07] [INFO] Waiting 90 seconds before sending the next file to Gemini...
+[2026-06-28 16:27:37] [INFO] 
+[12/26] Processing: 1374-10-26 --16K.mp3
+[2026-06-28 16:27:37] [INFO] File is already audio: 1374-10-26 --16K.mp3
+[2026-06-28 16:27:37] [INFO] Starting transcription: 1374-10-26 --16K.mp3
+[2026-06-28 16:27:37] [INFO] Uploading file to Gemini API...
+[2026-06-28 16:27:37] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 16:27:38] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 16:27:38] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 16:27:38] [WARNING] Failed to transcribe (attempt 1/3), will retry...
+[2026-06-28 16:29:08] [INFO] File is already audio: 1374-10-26 --16K.mp3
+[2026-06-28 16:29:08] [INFO] Starting transcription: 1374-10-26 --16K.mp3
+[2026-06-28 16:29:08] [INFO] Uploading file to Gemini API...
+[2026-06-28 16:29:08] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 16:29:09] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 16:29:09] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 16:29:09] [WARNING] Failed to transcribe (attempt 2/3), will retry...
+[2026-06-28 16:30:39] [INFO] File is already audio: 1374-10-26 --16K.mp3
+[2026-06-28 16:30:39] [INFO] Starting transcription: 1374-10-26 --16K.mp3
+[2026-06-28 16:30:39] [INFO] Uploading file to Gemini API...
+[2026-06-28 16:30:39] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 16:30:39] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 16:30:39] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 16:30:39] [ERROR] Failed to transcribe after 3 attempts: 1374-10-26 --16K.mp3
+[2026-06-28 16:30:39] [INFO] Waiting 90 seconds before sending the next file to Gemini...
+[2026-06-28 16:32:09] [INFO] 
+[13/26] Processing: 1374-12-06 --16K.mp3
+[2026-06-28 16:32:09] [INFO] File is already audio: 1374-12-06 --16K.mp3
+[2026-06-28 16:32:09] [INFO] Starting transcription: 1374-12-06 --16K.mp3
+[2026-06-28 16:32:09] [INFO] Uploading file to Gemini API...
+[2026-06-28 16:32:09] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 16:32:09] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 16:32:09] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 16:32:09] [WARNING] Failed to transcribe (attempt 1/3), will retry...
+[2026-06-28 16:33:39] [INFO] File is already audio: 1374-12-06 --16K.mp3
+[2026-06-28 16:33:39] [INFO] Starting transcription: 1374-12-06 --16K.mp3
+[2026-06-28 16:33:39] [INFO] Uploading file to Gemini API...
+[2026-06-28 16:33:39] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 16:33:40] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 16:33:40] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 16:33:40] [WARNING] Failed to transcribe (attempt 2/3), will retry...
+[2026-06-28 16:35:10] [INFO] File is already audio: 1374-12-06 --16K.mp3
+[2026-06-28 16:35:10] [INFO] Starting transcription: 1374-12-06 --16K.mp3
+[2026-06-28 16:35:10] [INFO] Uploading file to Gemini API...
+[2026-06-28 16:35:10] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 16:35:10] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 16:35:10] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 16:35:10] [ERROR] Failed to transcribe after 3 attempts: 1374-12-06 --16K.mp3
+[2026-06-28 16:35:10] [INFO] Waiting 90 seconds before sending the next file to Gemini...
+[2026-06-28 16:36:41] [INFO] 
+[14/26] Processing: 1374-12-07 --16K.mp3
+[2026-06-28 16:36:41] [INFO] File is already audio: 1374-12-07 --16K.mp3
+[2026-06-28 16:36:41] [INFO] Starting transcription: 1374-12-07 --16K.mp3
+[2026-06-28 16:36:41] [INFO] Uploading file to Gemini API...
+[2026-06-28 16:36:41] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 16:36:41] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 16:36:41] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 16:36:41] [WARNING] Failed to transcribe (attempt 1/3), will retry...
+[2026-06-28 16:38:11] [INFO] File is already audio: 1374-12-07 --16K.mp3
+[2026-06-28 16:38:11] [INFO] Starting transcription: 1374-12-07 --16K.mp3
+[2026-06-28 16:38:11] [INFO] Uploading file to Gemini API...
+[2026-06-28 16:38:11] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 16:38:12] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 16:38:12] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 16:38:12] [WARNING] Failed to transcribe (attempt 2/3), will retry...
+[2026-06-28 16:39:42] [INFO] File is already audio: 1374-12-07 --16K.mp3
+[2026-06-28 16:39:42] [INFO] Starting transcription: 1374-12-07 --16K.mp3
+[2026-06-28 16:39:42] [INFO] Uploading file to Gemini API...
+[2026-06-28 16:39:42] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 16:39:42] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 16:39:42] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 16:39:42] [ERROR] Failed to transcribe after 3 attempts: 1374-12-07 --16K.mp3
+[2026-06-28 16:39:42] [INFO] Waiting 90 seconds before sending the next file to Gemini...
+[2026-06-28 16:41:12] [INFO] 
+[15/26] Processing: 1374-12-08 --16K.mp3
+[2026-06-28 16:41:12] [INFO] File is already audio: 1374-12-08 --16K.mp3
+[2026-06-28 16:41:12] [INFO] Starting transcription: 1374-12-08 --16K.mp3
+[2026-06-28 16:41:12] [INFO] Uploading file to Gemini API...
+[2026-06-28 16:41:12] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 16:41:12] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 16:41:12] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 16:41:12] [WARNING] Failed to transcribe (attempt 1/3), will retry...
+[2026-06-28 16:42:42] [INFO] File is already audio: 1374-12-08 --16K.mp3
+[2026-06-28 16:42:42] [INFO] Starting transcription: 1374-12-08 --16K.mp3
+[2026-06-28 16:42:42] [INFO] Uploading file to Gemini API...
+[2026-06-28 16:42:42] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 16:42:43] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 16:42:43] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 16:42:43] [WARNING] Failed to transcribe (attempt 2/3), will retry...
+[2026-06-28 16:44:13] [INFO] File is already audio: 1374-12-08 --16K.mp3
+[2026-06-28 16:44:13] [INFO] Starting transcription: 1374-12-08 --16K.mp3
+[2026-06-28 16:44:13] [INFO] Uploading file to Gemini API...
+[2026-06-28 16:44:13] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 16:44:13] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 16:44:13] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 16:44:13] [ERROR] Failed to transcribe after 3 attempts: 1374-12-08 --16K.mp3
+[2026-06-28 16:44:13] [INFO] Waiting 90 seconds before sending the next file to Gemini...
+[2026-06-28 16:45:43] [INFO] 
+[16/26] Processing: 1374-12-09 --16K.mp3
+[2026-06-28 16:45:43] [INFO] File is already audio: 1374-12-09 --16K.mp3
+[2026-06-28 16:45:43] [INFO] Starting transcription: 1374-12-09 --16K.mp3
+[2026-06-28 16:45:43] [INFO] Uploading file to Gemini API...
+[2026-06-28 16:45:43] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 16:45:44] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 16:45:44] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 16:45:44] [WARNING] Failed to transcribe (attempt 1/3), will retry...
+[2026-06-28 16:47:14] [INFO] File is already audio: 1374-12-09 --16K.mp3
+[2026-06-28 16:47:14] [INFO] Starting transcription: 1374-12-09 --16K.mp3
+[2026-06-28 16:47:14] [INFO] Uploading file to Gemini API...
+[2026-06-28 16:47:14] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 16:47:14] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 16:47:14] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 16:47:14] [WARNING] Failed to transcribe (attempt 2/3), will retry...
+[2026-06-28 16:48:44] [INFO] File is already audio: 1374-12-09 --16K.mp3
+[2026-06-28 16:48:44] [INFO] Starting transcription: 1374-12-09 --16K.mp3
+[2026-06-28 16:48:44] [INFO] Uploading file to Gemini API...
+[2026-06-28 16:48:44] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 16:48:44] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 16:48:44] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 16:48:44] [ERROR] Failed to transcribe after 3 attempts: 1374-12-09 --16K.mp3
+[2026-06-28 16:48:44] [INFO] Waiting 90 seconds before sending the next file to Gemini...
+[2026-06-28 16:50:14] [INFO] 
+[17/26] Processing: 1374-12-12 --16K.mp3
+[2026-06-28 16:50:14] [INFO] File is already audio: 1374-12-12 --16K.mp3
+[2026-06-28 16:50:14] [INFO] Starting transcription: 1374-12-12 --16K.mp3
+[2026-06-28 16:50:14] [INFO] Uploading file to Gemini API...
+[2026-06-28 16:50:14] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 16:50:15] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 16:50:15] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 16:50:15] [WARNING] Failed to transcribe (attempt 1/3), will retry...
+[2026-06-28 16:51:45] [INFO] File is already audio: 1374-12-12 --16K.mp3
+[2026-06-28 16:51:45] [INFO] Starting transcription: 1374-12-12 --16K.mp3
+[2026-06-28 16:51:45] [INFO] Uploading file to Gemini API...
+[2026-06-28 16:51:45] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 16:51:45] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 16:51:45] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 16:51:45] [WARNING] Failed to transcribe (attempt 2/3), will retry...
+[2026-06-28 16:53:15] [INFO] File is already audio: 1374-12-12 --16K.mp3
+[2026-06-28 16:53:15] [INFO] Starting transcription: 1374-12-12 --16K.mp3
+[2026-06-28 16:53:15] [INFO] Uploading file to Gemini API...
+[2026-06-28 16:53:15] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 16:53:16] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 16:53:16] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 16:53:16] [ERROR] Failed to transcribe after 3 attempts: 1374-12-12 --16K.mp3
+[2026-06-28 16:53:16] [INFO] Waiting 90 seconds before sending the next file to Gemini...
+[2026-06-28 16:54:46] [INFO] 
+[18/26] Processing: 1374-12-13 --16K.mp3
+[2026-06-28 16:54:46] [INFO] File is already audio: 1374-12-13 --16K.mp3
+[2026-06-28 16:54:46] [INFO] Starting transcription: 1374-12-13 --16K.mp3
+[2026-06-28 16:54:46] [INFO] Uploading file to Gemini API...
+[2026-06-28 16:54:46] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 16:54:46] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 16:54:46] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 16:54:46] [WARNING] Failed to transcribe (attempt 1/3), will retry...
+[2026-06-28 16:56:16] [INFO] File is already audio: 1374-12-13 --16K.mp3
+[2026-06-28 16:56:16] [INFO] Starting transcription: 1374-12-13 --16K.mp3
+[2026-06-28 16:56:16] [INFO] Uploading file to Gemini API...
+[2026-06-28 16:56:16] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 16:56:17] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 16:56:17] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 16:56:17] [WARNING] Failed to transcribe (attempt 2/3), will retry...
+[2026-06-28 16:57:47] [INFO] File is already audio: 1374-12-13 --16K.mp3
+[2026-06-28 16:57:47] [INFO] Starting transcription: 1374-12-13 --16K.mp3
+[2026-06-28 16:57:47] [INFO] Uploading file to Gemini API...
+[2026-06-28 16:57:47] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 16:57:47] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 16:57:47] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 16:57:47] [ERROR] Failed to transcribe after 3 attempts: 1374-12-13 --16K.mp3
+[2026-06-28 16:57:47] [INFO] Waiting 90 seconds before sending the next file to Gemini...
+[2026-06-28 16:59:17] [INFO] 
+[19/26] Processing: 1374-12-14 --16K.mp3
+[2026-06-28 16:59:17] [INFO] File is already audio: 1374-12-14 --16K.mp3
+[2026-06-28 16:59:17] [INFO] Starting transcription: 1374-12-14 --16K.mp3
+[2026-06-28 16:59:17] [INFO] Uploading file to Gemini API...
+[2026-06-28 16:59:17] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 16:59:18] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 16:59:18] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 16:59:18] [WARNING] Failed to transcribe (attempt 1/3), will retry...
+[2026-06-28 17:00:48] [INFO] File is already audio: 1374-12-14 --16K.mp3
+[2026-06-28 17:00:48] [INFO] Starting transcription: 1374-12-14 --16K.mp3
+[2026-06-28 17:00:48] [INFO] Uploading file to Gemini API...
+[2026-06-28 17:00:48] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 17:00:48] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 17:00:48] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 17:00:48] [WARNING] Failed to transcribe (attempt 2/3), will retry...
+[2026-06-28 17:02:18] [INFO] File is already audio: 1374-12-14 --16K.mp3
+[2026-06-28 17:02:18] [INFO] Starting transcription: 1374-12-14 --16K.mp3
+[2026-06-28 17:02:18] [INFO] Uploading file to Gemini API...
+[2026-06-28 17:02:18] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 17:02:19] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 17:02:19] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 17:02:19] [ERROR] Failed to transcribe after 3 attempts: 1374-12-14 --16K.mp3
+[2026-06-28 17:02:19] [INFO] Waiting 90 seconds before sending the next file to Gemini...
+[2026-06-28 17:03:49] [INFO] 
+[20/26] Processing: 1374-12-15 --16K.mp3
+[2026-06-28 17:03:49] [INFO] File is already audio: 1374-12-15 --16K.mp3
+[2026-06-28 17:03:49] [INFO] Starting transcription: 1374-12-15 --16K.mp3
+[2026-06-28 17:03:49] [INFO] Uploading file to Gemini API...
+[2026-06-28 17:03:49] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 17:03:50] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 17:03:50] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 17:03:50] [WARNING] Failed to transcribe (attempt 1/3), will retry...
+[2026-06-28 17:05:20] [INFO] File is already audio: 1374-12-15 --16K.mp3
+[2026-06-28 17:05:20] [INFO] Starting transcription: 1374-12-15 --16K.mp3
+[2026-06-28 17:05:20] [INFO] Uploading file to Gemini API...
+[2026-06-28 17:05:20] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 17:05:20] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 17:05:20] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 17:05:20] [WARNING] Failed to transcribe (attempt 2/3), will retry...
+[2026-06-28 17:06:50] [INFO] File is already audio: 1374-12-15 --16K.mp3
+[2026-06-28 17:06:50] [INFO] Starting transcription: 1374-12-15 --16K.mp3
+[2026-06-28 17:06:50] [INFO] Uploading file to Gemini API...
+[2026-06-28 17:06:50] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 17:06:50] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 17:06:50] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 17:06:50] [ERROR] Failed to transcribe after 3 attempts: 1374-12-15 --16K.mp3
+[2026-06-28 17:06:50] [INFO] Waiting 90 seconds before sending the next file to Gemini...
+[2026-06-28 17:08:21] [INFO] 
+[21/26] Processing: 1374-12-16 --16K.mp3
+[2026-06-28 17:08:21] [INFO] File is already audio: 1374-12-16 --16K.mp3
+[2026-06-28 17:08:21] [INFO] Starting transcription: 1374-12-16 --16K.mp3
+[2026-06-28 17:08:21] [INFO] Uploading file to Gemini API...
+[2026-06-28 17:08:21] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 17:08:21] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 17:08:21] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 17:08:21] [WARNING] Failed to transcribe (attempt 1/3), will retry...
+[2026-06-28 17:09:51] [INFO] File is already audio: 1374-12-16 --16K.mp3
+[2026-06-28 17:09:51] [INFO] Starting transcription: 1374-12-16 --16K.mp3
+[2026-06-28 17:09:51] [INFO] Uploading file to Gemini API...
+[2026-06-28 17:09:51] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 17:09:51] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 17:09:51] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 17:09:51] [WARNING] Failed to transcribe (attempt 2/3), will retry...
+[2026-06-28 17:11:21] [INFO] File is already audio: 1374-12-16 --16K.mp3
+[2026-06-28 17:11:21] [INFO] Starting transcription: 1374-12-16 --16K.mp3
+[2026-06-28 17:11:21] [INFO] Uploading file to Gemini API...
+[2026-06-28 17:11:21] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 17:11:22] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 17:11:22] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 17:11:22] [ERROR] Failed to transcribe after 3 attempts: 1374-12-16 --16K.mp3
+[2026-06-28 17:11:22] [INFO] Waiting 90 seconds before sending the next file to Gemini...
+[2026-06-28 17:12:52] [INFO] 
+[22/26] Processing: 1374-12-19 --16K.mp3
+[2026-06-28 17:12:52] [INFO] File is already audio: 1374-12-19 --16K.mp3
+[2026-06-28 17:12:52] [INFO] Starting transcription: 1374-12-19 --16K.mp3
+[2026-06-28 17:12:52] [INFO] Uploading file to Gemini API...
+[2026-06-28 17:12:52] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 17:12:53] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 17:12:53] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 17:12:53] [WARNING] Failed to transcribe (attempt 1/3), will retry...
+[2026-06-28 17:14:23] [INFO] File is already audio: 1374-12-19 --16K.mp3
+[2026-06-28 17:14:23] [INFO] Starting transcription: 1374-12-19 --16K.mp3
+[2026-06-28 17:14:23] [INFO] Uploading file to Gemini API...
+[2026-06-28 17:14:23] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 17:14:23] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 17:14:23] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 17:14:23] [WARNING] Failed to transcribe (attempt 2/3), will retry...
+[2026-06-28 17:15:53] [INFO] File is already audio: 1374-12-19 --16K.mp3
+[2026-06-28 17:15:53] [INFO] Starting transcription: 1374-12-19 --16K.mp3
+[2026-06-28 17:15:53] [INFO] Uploading file to Gemini API...
+[2026-06-28 17:15:53] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 17:15:53] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 17:15:53] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 17:15:53] [ERROR] Failed to transcribe after 3 attempts: 1374-12-19 --16K.mp3
+[2026-06-28 17:15:53] [INFO] Waiting 90 seconds before sending the next file to Gemini...
+[2026-06-28 17:17:24] [INFO] 
+[23/26] Processing: 1374-12-20 --16K.mp3
+[2026-06-28 17:17:24] [INFO] File is already audio: 1374-12-20 --16K.mp3
+[2026-06-28 17:17:24] [INFO] Starting transcription: 1374-12-20 --16K.mp3
+[2026-06-28 17:17:24] [INFO] Uploading file to Gemini API...
+[2026-06-28 17:17:24] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 17:17:24] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 17:17:24] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 17:17:24] [WARNING] Failed to transcribe (attempt 1/3), will retry...
+[2026-06-28 17:18:54] [INFO] File is already audio: 1374-12-20 --16K.mp3
+[2026-06-28 17:18:54] [INFO] Starting transcription: 1374-12-20 --16K.mp3
+[2026-06-28 17:18:54] [INFO] Uploading file to Gemini API...
+[2026-06-28 17:18:54] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 17:18:55] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 17:18:55] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 17:18:55] [WARNING] Failed to transcribe (attempt 2/3), will retry...
+[2026-06-28 17:20:25] [INFO] File is already audio: 1374-12-20 --16K.mp3
+[2026-06-28 17:20:25] [INFO] Starting transcription: 1374-12-20 --16K.mp3
+[2026-06-28 17:20:25] [INFO] Uploading file to Gemini API...
+[2026-06-28 17:20:25] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 17:20:25] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 17:20:25] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 17:20:25] [ERROR] Failed to transcribe after 3 attempts: 1374-12-20 --16K.mp3
+[2026-06-28 17:20:25] [INFO] Waiting 90 seconds before sending the next file to Gemini...
+[2026-06-28 17:21:55] [INFO] 
+[24/26] Processing: 1374-12-21 --16K.mp3
+[2026-06-28 17:21:55] [INFO] File is already audio: 1374-12-21 --16K.mp3
+[2026-06-28 17:21:55] [INFO] Starting transcription: 1374-12-21 --16K.mp3
+[2026-06-28 17:21:55] [INFO] Uploading file to Gemini API...
+[2026-06-28 17:21:55] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 17:21:56] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 17:21:56] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 17:21:56] [WARNING] Failed to transcribe (attempt 1/3), will retry...
+[2026-06-28 17:23:26] [INFO] File is already audio: 1374-12-21 --16K.mp3
+[2026-06-28 17:23:26] [INFO] Starting transcription: 1374-12-21 --16K.mp3
+[2026-06-28 17:23:26] [INFO] Uploading file to Gemini API...
+[2026-06-28 17:23:26] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 17:23:26] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 17:23:26] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 17:23:26] [WARNING] Failed to transcribe (attempt 2/3), will retry...
+[2026-06-28 17:24:56] [INFO] File is already audio: 1374-12-21 --16K.mp3
+[2026-06-28 17:24:56] [INFO] Starting transcription: 1374-12-21 --16K.mp3
+[2026-06-28 17:24:56] [INFO] Uploading file to Gemini API...
+[2026-06-28 17:24:56] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 17:24:56] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 17:24:56] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 17:24:56] [ERROR] Failed to transcribe after 3 attempts: 1374-12-21 --16K.mp3
+[2026-06-28 17:24:56] [INFO] Waiting 90 seconds before sending the next file to Gemini...
+[2026-06-28 17:26:26] [INFO] 
+[25/26] Processing: 1374-12-22 --16K.mp3
+[2026-06-28 17:26:26] [INFO] File is already audio: 1374-12-22 --16K.mp3
+[2026-06-28 17:26:26] [INFO] Starting transcription: 1374-12-22 --16K.mp3
+[2026-06-28 17:26:26] [INFO] Uploading file to Gemini API...
+[2026-06-28 17:26:26] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 17:26:27] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 17:26:27] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 17:26:27] [WARNING] Failed to transcribe (attempt 1/3), will retry...
+[2026-06-28 17:27:57] [INFO] File is already audio: 1374-12-22 --16K.mp3
+[2026-06-28 17:27:57] [INFO] Starting transcription: 1374-12-22 --16K.mp3
+[2026-06-28 17:27:57] [INFO] Uploading file to Gemini API...
+[2026-06-28 17:27:57] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 17:27:57] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 17:27:57] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 17:27:57] [WARNING] Failed to transcribe (attempt 2/3), will retry...
+[2026-06-28 17:29:27] [INFO] File is already audio: 1374-12-22 --16K.mp3
+[2026-06-28 17:29:27] [INFO] Starting transcription: 1374-12-22 --16K.mp3
+[2026-06-28 17:29:27] [INFO] Uploading file to Gemini API...
+[2026-06-28 17:29:27] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 17:29:27] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 17:29:27] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 17:29:27] [ERROR] Failed to transcribe after 3 attempts: 1374-12-22 --16K.mp3
+[2026-06-28 17:29:27] [INFO] Waiting 90 seconds before sending the next file to Gemini...
+[2026-06-28 17:30:57] [INFO] 
+[26/26] Processing: 1374-12-23 --16K.mp3
+[2026-06-28 17:30:57] [INFO] File is already audio: 1374-12-23 --16K.mp3
+[2026-06-28 17:30:57] [INFO] Starting transcription: 1374-12-23 --16K.mp3
+[2026-06-28 17:30:57] [INFO] Uploading file to Gemini API...
+[2026-06-28 17:30:57] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 17:30:58] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 17:30:58] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 17:30:58] [WARNING] Failed to transcribe (attempt 1/3), will retry...
+[2026-06-28 17:32:28] [INFO] File is already audio: 1374-12-23 --16K.mp3
+[2026-06-28 17:32:28] [INFO] Starting transcription: 1374-12-23 --16K.mp3
+[2026-06-28 17:32:28] [INFO] Uploading file to Gemini API...
+[2026-06-28 17:32:28] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 17:32:28] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 17:32:28] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 17:32:28] [WARNING] Failed to transcribe (attempt 2/3), will retry...
+[2026-06-28 17:33:58] [INFO] File is already audio: 1374-12-23 --16K.mp3
+[2026-06-28 17:33:58] [INFO] Starting transcription: 1374-12-23 --16K.mp3
+[2026-06-28 17:33:58] [INFO] Uploading file to Gemini API...
+[2026-06-28 17:33:58] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 17:33:58] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 17:33:58] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 17:33:58] [ERROR] Failed to transcribe after 3 attempts: 1374-12-23 --16K.mp3
+[2026-06-28 17:33:58] [INFO] 
+==================================================
+[2026-06-28 17:33:58] [INFO] Waiting 120 seconds before retrying 20 failed file(s)...
+[2026-06-28 17:33:58] [INFO] ==================================================
+[2026-06-28 17:35:58] [INFO] 
+[RETRY 1/20] Processing: 1374-10-19 --16K.mp3
+[2026-06-28 17:35:58] [INFO] File is already audio: 1374-10-19 --16K.mp3
+[2026-06-28 17:35:59] [INFO] Starting transcription: 1374-10-19 --16K.mp3
+[2026-06-28 17:35:59] [INFO] Uploading file to Gemini API...
+[2026-06-28 17:35:59] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 17:35:59] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 17:35:59] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 17:35:59] [WARNING] Failed to transcribe (attempt 1/3), will retry...
+[2026-06-28 17:37:29] [INFO] File is already audio: 1374-10-19 --16K.mp3
+[2026-06-28 17:37:29] [INFO] Starting transcription: 1374-10-19 --16K.mp3
+[2026-06-28 17:37:29] [INFO] Uploading file to Gemini API...
+[2026-06-28 17:37:29] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 17:37:29] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 17:37:29] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 17:37:29] [WARNING] Failed to transcribe (attempt 2/3), will retry...
+[2026-06-28 17:38:59] [INFO] File is already audio: 1374-10-19 --16K.mp3
+[2026-06-28 17:38:59] [INFO] Starting transcription: 1374-10-19 --16K.mp3
+[2026-06-28 17:38:59] [INFO] Uploading file to Gemini API...
+[2026-06-28 17:38:59] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 17:39:00] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 17:39:00] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 17:39:00] [ERROR] Failed to transcribe after 3 attempts: 1374-10-19 --16K.mp3
+[2026-06-28 17:39:00] [INFO] Waiting 90 seconds before sending the next retry file to Gemini...
+[2026-06-28 17:40:30] [INFO] 
+[RETRY 2/20] Processing: 1374-10-20 --16K.mp3
+[2026-06-28 17:40:30] [INFO] File is already audio: 1374-10-20 --16K.mp3
+[2026-06-28 17:40:30] [INFO] Starting transcription: 1374-10-20 --16K.mp3
+[2026-06-28 17:40:30] [INFO] Uploading file to Gemini API...
+[2026-06-28 17:40:30] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 17:40:30] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 17:40:30] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 17:40:30] [WARNING] Failed to transcribe (attempt 1/3), will retry...
+[2026-06-28 17:42:00] [INFO] File is already audio: 1374-10-20 --16K.mp3
+[2026-06-28 17:42:00] [INFO] Starting transcription: 1374-10-20 --16K.mp3
+[2026-06-28 17:42:00] [INFO] Uploading file to Gemini API...
+[2026-06-28 17:42:00] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 17:42:00] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 17:42:00] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 17:42:00] [WARNING] Failed to transcribe (attempt 2/3), will retry...
+[2026-06-28 17:43:30] [INFO] File is already audio: 1374-10-20 --16K.mp3
+[2026-06-28 17:43:30] [INFO] Starting transcription: 1374-10-20 --16K.mp3
+[2026-06-28 17:43:30] [INFO] Uploading file to Gemini API...
+[2026-06-28 17:43:30] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 17:43:31] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 17:43:31] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 17:43:31] [ERROR] Failed to transcribe after 3 attempts: 1374-10-20 --16K.mp3
+[2026-06-28 17:43:31] [INFO] Waiting 90 seconds before sending the next retry file to Gemini...
+[2026-06-28 17:45:01] [INFO] 
+[RETRY 3/20] Processing: 1374-10-23 --16K.mp3
+[2026-06-28 17:45:01] [INFO] File is already audio: 1374-10-23 --16K.mp3
+[2026-06-28 17:45:01] [INFO] Starting transcription: 1374-10-23 --16K.mp3
+[2026-06-28 17:45:01] [INFO] Uploading file to Gemini API...
+[2026-06-28 17:45:01] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 17:45:01] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 17:45:01] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 17:45:01] [WARNING] Failed to transcribe (attempt 1/3), will retry...
+[2026-06-28 17:46:31] [INFO] File is already audio: 1374-10-23 --16K.mp3
+[2026-06-28 17:46:31] [INFO] Starting transcription: 1374-10-23 --16K.mp3
+[2026-06-28 17:46:31] [INFO] Uploading file to Gemini API...
+[2026-06-28 17:46:31] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 17:46:31] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 17:46:31] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 17:46:31] [WARNING] Failed to transcribe (attempt 2/3), will retry...
+[2026-06-28 17:48:01] [INFO] File is already audio: 1374-10-23 --16K.mp3
+[2026-06-28 17:48:01] [INFO] Starting transcription: 1374-10-23 --16K.mp3
+[2026-06-28 17:48:01] [INFO] Uploading file to Gemini API...
+[2026-06-28 17:48:01] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 17:48:02] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 17:48:02] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 17:48:02] [ERROR] Failed to transcribe after 3 attempts: 1374-10-23 --16K.mp3
+[2026-06-28 17:48:02] [INFO] Waiting 90 seconds before sending the next retry file to Gemini...
+[2026-06-28 17:49:32] [INFO] 
+[RETRY 4/20] Processing: 1374-10-24 --16K.mp3
+[2026-06-28 17:49:32] [INFO] File is already audio: 1374-10-24 --16K.mp3
+[2026-06-28 17:49:32] [INFO] Starting transcription: 1374-10-24 --16K.mp3
+[2026-06-28 17:49:32] [INFO] Uploading file to Gemini API...
+[2026-06-28 17:49:32] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 17:49:32] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 17:49:32] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 17:49:32] [WARNING] Failed to transcribe (attempt 1/3), will retry...
+[2026-06-28 17:51:02] [INFO] File is already audio: 1374-10-24 --16K.mp3
+[2026-06-28 17:51:02] [INFO] Starting transcription: 1374-10-24 --16K.mp3
+[2026-06-28 17:51:02] [INFO] Uploading file to Gemini API...
+[2026-06-28 17:51:02] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 17:51:02] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 17:51:02] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 17:51:02] [WARNING] Failed to transcribe (attempt 2/3), will retry...
+[2026-06-28 17:52:32] [INFO] File is already audio: 1374-10-24 --16K.mp3
+[2026-06-28 17:52:32] [INFO] Starting transcription: 1374-10-24 --16K.mp3
+[2026-06-28 17:52:32] [INFO] Uploading file to Gemini API...
+[2026-06-28 17:52:32] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 17:52:33] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 17:52:33] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 17:52:33] [ERROR] Failed to transcribe after 3 attempts: 1374-10-24 --16K.mp3
+[2026-06-28 17:52:33] [INFO] Waiting 90 seconds before sending the next retry file to Gemini...
+[2026-06-28 17:54:03] [INFO] 
+[RETRY 5/20] Processing: 1374-10-25 --16K.mp3
+[2026-06-28 17:54:03] [INFO] File is already audio: 1374-10-25 --16K.mp3
+[2026-06-28 17:54:03] [INFO] Starting transcription: 1374-10-25 --16K.mp3
+[2026-06-28 17:54:03] [INFO] Uploading file to Gemini API...
+[2026-06-28 17:54:03] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 17:54:03] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 17:54:03] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 17:54:03] [WARNING] Failed to transcribe (attempt 1/3), will retry...
+[2026-06-28 17:55:33] [INFO] File is already audio: 1374-10-25 --16K.mp3
+[2026-06-28 17:55:33] [INFO] Starting transcription: 1374-10-25 --16K.mp3
+[2026-06-28 17:55:33] [INFO] Uploading file to Gemini API...
+[2026-06-28 17:55:33] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 17:55:33] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 17:55:33] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 17:55:33] [WARNING] Failed to transcribe (attempt 2/3), will retry...
+[2026-06-28 17:57:03] [INFO] File is already audio: 1374-10-25 --16K.mp3
+[2026-06-28 17:57:03] [INFO] Starting transcription: 1374-10-25 --16K.mp3
+[2026-06-28 17:57:03] [INFO] Uploading file to Gemini API...
+[2026-06-28 17:57:03] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 17:57:04] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 17:57:04] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 17:57:04] [ERROR] Failed to transcribe after 3 attempts: 1374-10-25 --16K.mp3
+[2026-06-28 17:57:04] [INFO] Waiting 90 seconds before sending the next retry file to Gemini...
+[2026-06-28 17:58:34] [INFO] 
+[RETRY 6/20] Processing: 1374-10-26 --16K.mp3
+[2026-06-28 17:58:34] [INFO] File is already audio: 1374-10-26 --16K.mp3
+[2026-06-28 17:58:34] [INFO] Starting transcription: 1374-10-26 --16K.mp3
+[2026-06-28 17:58:34] [INFO] Uploading file to Gemini API...
+[2026-06-28 17:58:34] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 17:58:34] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 17:58:34] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 17:58:34] [WARNING] Failed to transcribe (attempt 1/3), will retry...
+[2026-06-28 18:00:04] [INFO] File is already audio: 1374-10-26 --16K.mp3
+[2026-06-28 18:00:04] [INFO] Starting transcription: 1374-10-26 --16K.mp3
+[2026-06-28 18:00:04] [INFO] Uploading file to Gemini API...
+[2026-06-28 18:00:04] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 18:00:05] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 18:00:05] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 18:00:05] [WARNING] Failed to transcribe (attempt 2/3), will retry...
+[2026-06-28 18:01:35] [INFO] File is already audio: 1374-10-26 --16K.mp3
+[2026-06-28 18:01:35] [INFO] Starting transcription: 1374-10-26 --16K.mp3
+[2026-06-28 18:01:35] [INFO] Uploading file to Gemini API...
+[2026-06-28 18:01:35] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 18:01:35] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 18:01:35] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 18:01:35] [ERROR] Failed to transcribe after 3 attempts: 1374-10-26 --16K.mp3
+[2026-06-28 18:01:35] [INFO] Waiting 90 seconds before sending the next retry file to Gemini...
+[2026-06-28 18:03:05] [INFO] 
+[RETRY 7/20] Processing: 1374-12-06 --16K.mp3
+[2026-06-28 18:03:05] [INFO] File is already audio: 1374-12-06 --16K.mp3
+[2026-06-28 18:03:05] [INFO] Starting transcription: 1374-12-06 --16K.mp3
+[2026-06-28 18:03:05] [INFO] Uploading file to Gemini API...
+[2026-06-28 18:03:05] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 18:03:06] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 18:03:06] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 18:03:06] [WARNING] Failed to transcribe (attempt 1/3), will retry...
+[2026-06-28 18:04:36] [INFO] File is already audio: 1374-12-06 --16K.mp3
+[2026-06-28 18:04:36] [INFO] Starting transcription: 1374-12-06 --16K.mp3
+[2026-06-28 18:04:36] [INFO] Uploading file to Gemini API...
+[2026-06-28 18:04:36] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 18:04:36] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 18:04:36] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 18:04:36] [WARNING] Failed to transcribe (attempt 2/3), will retry...
+[2026-06-28 18:06:06] [INFO] File is already audio: 1374-12-06 --16K.mp3
+[2026-06-28 18:06:06] [INFO] Starting transcription: 1374-12-06 --16K.mp3
+[2026-06-28 18:06:06] [INFO] Uploading file to Gemini API...
+[2026-06-28 18:06:06] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 18:06:07] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 18:06:07] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 18:06:07] [ERROR] Failed to transcribe after 3 attempts: 1374-12-06 --16K.mp3
+[2026-06-28 18:06:07] [INFO] Waiting 90 seconds before sending the next retry file to Gemini...
+[2026-06-28 18:07:37] [INFO] 
+[RETRY 8/20] Processing: 1374-12-07 --16K.mp3
+[2026-06-28 18:07:37] [INFO] File is already audio: 1374-12-07 --16K.mp3
+[2026-06-28 18:07:37] [INFO] Starting transcription: 1374-12-07 --16K.mp3
+[2026-06-28 18:07:37] [INFO] Uploading file to Gemini API...
+[2026-06-28 18:07:37] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 18:07:37] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 18:07:37] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 18:07:37] [WARNING] Failed to transcribe (attempt 1/3), will retry...
+[2026-06-28 18:09:07] [INFO] File is already audio: 1374-12-07 --16K.mp3
+[2026-06-28 18:09:07] [INFO] Starting transcription: 1374-12-07 --16K.mp3
+[2026-06-28 18:09:07] [INFO] Uploading file to Gemini API...
+[2026-06-28 18:09:07] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 18:09:07] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 18:09:07] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 18:09:07] [WARNING] Failed to transcribe (attempt 2/3), will retry...
+[2026-06-28 18:10:37] [INFO] File is already audio: 1374-12-07 --16K.mp3
+[2026-06-28 18:10:37] [INFO] Starting transcription: 1374-12-07 --16K.mp3
+[2026-06-28 18:10:37] [INFO] Uploading file to Gemini API...
+[2026-06-28 18:10:37] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 18:10:37] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 18:10:37] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 18:10:37] [ERROR] Failed to transcribe after 3 attempts: 1374-12-07 --16K.mp3
+[2026-06-28 18:10:37] [INFO] Waiting 90 seconds before sending the next retry file to Gemini...
+[2026-06-28 18:12:07] [INFO] 
+[RETRY 9/20] Processing: 1374-12-08 --16K.mp3
+[2026-06-28 18:12:07] [INFO] File is already audio: 1374-12-08 --16K.mp3
+[2026-06-28 18:12:07] [INFO] Starting transcription: 1374-12-08 --16K.mp3
+[2026-06-28 18:12:07] [INFO] Uploading file to Gemini API...
+[2026-06-28 18:12:07] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 18:12:08] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 18:12:08] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 18:12:08] [WARNING] Failed to transcribe (attempt 1/3), will retry...
+[2026-06-28 18:13:38] [INFO] File is already audio: 1374-12-08 --16K.mp3
+[2026-06-28 18:13:38] [INFO] Starting transcription: 1374-12-08 --16K.mp3
+[2026-06-28 18:13:38] [INFO] Uploading file to Gemini API...
+[2026-06-28 18:13:38] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 18:13:38] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 18:13:38] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 18:13:38] [WARNING] Failed to transcribe (attempt 2/3), will retry...
+[2026-06-28 18:15:08] [INFO] File is already audio: 1374-12-08 --16K.mp3
+[2026-06-28 18:15:08] [INFO] Starting transcription: 1374-12-08 --16K.mp3
+[2026-06-28 18:15:08] [INFO] Uploading file to Gemini API...
+[2026-06-28 18:15:08] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 18:15:09] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 18:15:09] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 18:15:09] [ERROR] Failed to transcribe after 3 attempts: 1374-12-08 --16K.mp3
+[2026-06-28 18:15:09] [INFO] Waiting 90 seconds before sending the next retry file to Gemini...
+[2026-06-28 18:16:39] [INFO] 
+[RETRY 10/20] Processing: 1374-12-09 --16K.mp3
+[2026-06-28 18:16:39] [INFO] File is already audio: 1374-12-09 --16K.mp3
+[2026-06-28 18:16:39] [INFO] Starting transcription: 1374-12-09 --16K.mp3
+[2026-06-28 18:16:39] [INFO] Uploading file to Gemini API...
+[2026-06-28 18:16:39] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 18:16:39] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 18:16:39] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 18:16:39] [WARNING] Failed to transcribe (attempt 1/3), will retry...
+[2026-06-28 18:18:09] [INFO] File is already audio: 1374-12-09 --16K.mp3
+[2026-06-28 18:18:09] [INFO] Starting transcription: 1374-12-09 --16K.mp3
+[2026-06-28 18:18:09] [INFO] Uploading file to Gemini API...
+[2026-06-28 18:18:09] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 18:18:09] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 18:18:09] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 18:18:09] [WARNING] Failed to transcribe (attempt 2/3), will retry...
+[2026-06-28 18:19:39] [INFO] File is already audio: 1374-12-09 --16K.mp3
+[2026-06-28 18:19:39] [INFO] Starting transcription: 1374-12-09 --16K.mp3
+[2026-06-28 18:19:39] [INFO] Uploading file to Gemini API...
+[2026-06-28 18:19:39] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 18:19:40] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 18:19:40] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 18:19:40] [ERROR] Failed to transcribe after 3 attempts: 1374-12-09 --16K.mp3
+[2026-06-28 18:19:40] [INFO] Waiting 90 seconds before sending the next retry file to Gemini...
+[2026-06-28 18:21:10] [INFO] 
+[RETRY 11/20] Processing: 1374-12-12 --16K.mp3
+[2026-06-28 18:21:10] [INFO] File is already audio: 1374-12-12 --16K.mp3
+[2026-06-28 18:21:10] [INFO] Starting transcription: 1374-12-12 --16K.mp3
+[2026-06-28 18:21:10] [INFO] Uploading file to Gemini API...
+[2026-06-28 18:21:10] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 18:21:10] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 18:21:10] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 18:21:10] [WARNING] Failed to transcribe (attempt 1/3), will retry...
+[2026-06-28 18:22:40] [INFO] File is already audio: 1374-12-12 --16K.mp3
+[2026-06-28 18:22:40] [INFO] Starting transcription: 1374-12-12 --16K.mp3
+[2026-06-28 18:22:40] [INFO] Uploading file to Gemini API...
+[2026-06-28 18:22:40] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 18:22:40] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 18:22:40] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 18:22:40] [WARNING] Failed to transcribe (attempt 2/3), will retry...
+[2026-06-28 18:24:10] [INFO] File is already audio: 1374-12-12 --16K.mp3
+[2026-06-28 18:24:10] [INFO] Starting transcription: 1374-12-12 --16K.mp3
+[2026-06-28 18:24:10] [INFO] Uploading file to Gemini API...
+[2026-06-28 18:24:10] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 18:24:11] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 18:24:11] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 18:24:11] [ERROR] Failed to transcribe after 3 attempts: 1374-12-12 --16K.mp3
+[2026-06-28 18:24:11] [INFO] Waiting 90 seconds before sending the next retry file to Gemini...
+[2026-06-28 18:25:41] [INFO] 
+[RETRY 12/20] Processing: 1374-12-13 --16K.mp3
+[2026-06-28 18:25:41] [INFO] File is already audio: 1374-12-13 --16K.mp3
+[2026-06-28 18:25:41] [INFO] Starting transcription: 1374-12-13 --16K.mp3
+[2026-06-28 18:25:41] [INFO] Uploading file to Gemini API...
+[2026-06-28 18:25:41] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 18:25:41] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 18:25:41] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 18:25:41] [WARNING] Failed to transcribe (attempt 1/3), will retry...
+[2026-06-28 18:27:11] [INFO] File is already audio: 1374-12-13 --16K.mp3
+[2026-06-28 18:27:11] [INFO] Starting transcription: 1374-12-13 --16K.mp3
+[2026-06-28 18:27:11] [INFO] Uploading file to Gemini API...
+[2026-06-28 18:27:11] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 18:27:11] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 18:27:11] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 18:27:11] [WARNING] Failed to transcribe (attempt 2/3), will retry...
+[2026-06-28 18:28:41] [INFO] File is already audio: 1374-12-13 --16K.mp3
+[2026-06-28 18:28:41] [INFO] Starting transcription: 1374-12-13 --16K.mp3
+[2026-06-28 18:28:41] [INFO] Uploading file to Gemini API...
+[2026-06-28 18:28:41] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 18:28:42] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 18:28:42] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 18:28:42] [ERROR] Failed to transcribe after 3 attempts: 1374-12-13 --16K.mp3
+[2026-06-28 18:28:42] [INFO] Waiting 90 seconds before sending the next retry file to Gemini...
+[2026-06-28 18:30:12] [INFO] 
+[RETRY 13/20] Processing: 1374-12-14 --16K.mp3
+[2026-06-28 18:30:12] [INFO] File is already audio: 1374-12-14 --16K.mp3
+[2026-06-28 18:30:12] [INFO] Starting transcription: 1374-12-14 --16K.mp3
+[2026-06-28 18:30:12] [INFO] Uploading file to Gemini API...
+[2026-06-28 18:30:12] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 18:30:12] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 18:30:12] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 18:30:12] [WARNING] Failed to transcribe (attempt 1/3), will retry...
+[2026-06-28 18:31:42] [INFO] File is already audio: 1374-12-14 --16K.mp3
+[2026-06-28 18:31:42] [INFO] Starting transcription: 1374-12-14 --16K.mp3
+[2026-06-28 18:31:42] [INFO] Uploading file to Gemini API...
+[2026-06-28 18:31:42] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 18:31:43] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 18:31:43] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 18:31:43] [WARNING] Failed to transcribe (attempt 2/3), will retry...
+[2026-06-28 18:33:13] [INFO] File is already audio: 1374-12-14 --16K.mp3
+[2026-06-28 18:33:13] [INFO] Starting transcription: 1374-12-14 --16K.mp3
+[2026-06-28 18:33:13] [INFO] Uploading file to Gemini API...
+[2026-06-28 18:33:13] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 18:33:13] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 18:33:13] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-28 18:33:13] [ERROR] Failed to transcribe after 3 attempts: 1374-12-14 --16K.mp3
+[2026-06-28 18:33:13] [INFO] Waiting 90 seconds before sending the next retry file to Gemini...

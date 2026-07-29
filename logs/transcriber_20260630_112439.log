@@ -1,0 +1,21 @@
+[2026-06-30 11:24:39] [INFO] Loaded 4 API key(s) from .env
+[2026-06-30 11:24:40] [INFO] ==================================================
+[2026-06-30 11:24:40] [INFO] AutoTranscriber initialized successfully
+[2026-06-30 11:24:40] [INFO] Current: API Key 1/4 (working: 4)
+[2026-06-30 11:24:40] [INFO] ==================================================
+[2026-06-30 11:24:40] [INFO] ==================================================
+[2026-06-30 11:24:40] [INFO] Starting batch processing: 16 files
+[2026-06-30 11:24:40] [INFO] API Keys Available: API Key 1/4 (working: 4)
+[2026-06-30 11:24:40] [INFO] ==================================================
+[2026-06-30 11:24:40] [INFO] 
+[1/16] Processing: 1374-10-25 --16K.mp3
+[2026-06-30 11:24:40] [INFO] File is already audio: 1374-10-25 --16K.mp3
+[2026-06-30 11:24:40] [INFO] Starting transcription: 1374-10-25 --16K.mp3
+[2026-06-30 11:24:40] [INFO] Uploading file to Gemini API...
+[2026-06-30 11:24:40] [INFO] Detected mime type: audio/mpeg
+[2026-06-30 11:24:57] [SUCCESS] File uploaded successfully
+[2026-06-30 11:24:57] [INFO] Sending to Gemini for transcription...
+[2026-06-30 11:25:02] [WARNING] Transient server error on attempt 1. Retrying in 10s...
+[2026-06-30 11:25:29] [SUCCESS] File uploaded successfully
+[2026-06-30 11:25:29] [INFO] Sending to Gemini for transcription...
+[2026-06-30 11:25:33] [WARNING] Transient server error on attempt 2. Retrying in 10s...

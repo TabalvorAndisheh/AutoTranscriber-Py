@@ -1,0 +1,7 @@
+[2026-06-11 16:48:31] [INFO] ==================================================
+[2026-06-11 16:48:31] [INFO] AutoTranscriber initialized successfully
+[2026-06-11 16:48:31] [INFO] ==================================================
+[2026-06-11 16:48:31] [INFO] Starting transcription: 1371-110 -x-16K.mp3
+[2026-06-11 16:48:31] [INFO] Uploading file to Gemini API...
+[2026-06-11 16:48:34] [SUCCESS] File uploaded successfully
+[2026-06-11 16:48:34] [INFO] Sending to Gemini for transcription...

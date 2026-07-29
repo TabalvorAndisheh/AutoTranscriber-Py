@@ -1,0 +1,30 @@
+[2026-07-11 10:59:03] [INFO] ==================================================
+[2026-07-11 10:59:03] [INFO] AutoTranscriber initialized successfully
+[2026-07-11 10:59:03] [INFO] Provider: gemini
+[2026-07-11 10:59:03] [INFO] Current: API Key 1/4 (working: 4)
+[2026-07-11 10:59:03] [INFO] ==================================================
+[2026-07-11 10:59:04] [INFO] ==================================================
+[2026-07-11 10:59:04] [INFO] Starting batch processing: 1 files
+[2026-07-11 10:59:04] [INFO] API Keys Available: API Key 1/4 (working: 4)
+[2026-07-11 10:59:04] [INFO] ==================================================
+[2026-07-11 10:59:04] [INFO] 
+[1/1] Processing: video_2026-07-04_14-15-54.mp4
+[2026-07-11 10:59:04] [INFO] Extracting audio from video: F:\test\02\video_2026-07-04_14-15-54.mp4
+[2026-07-11 10:59:10] [SUCCESS] Audio extracted: f:\cursor code\AutoTranscriber-Py\temp\video_2026-07-04_14-15-54.mp3
+[2026-07-11 10:59:10] [INFO] Starting transcription: video_2026-07-04_14-15-54.mp3
+[2026-07-11 10:59:10] [INFO] Uploading file to Gemini API...
+[2026-07-11 10:59:10] [INFO] Detected mime type: audio/mpeg
+[2026-07-11 10:59:31] [SUCCESS] File uploaded successfully
+[2026-07-11 10:59:31] [INFO] Sending to Gemini for transcription...
+[2026-07-11 10:59:59] [SUCCESS] Transcription completed
+[2026-07-11 10:59:59] [SUCCESS] SRT file saved: f:\cursor code\AutoTranscriber-Py\output\video_2026-07-04_14-15-54.srt
+[2026-07-11 10:59:59] [SUCCESS] Raw text file saved: f:\cursor code\AutoTranscriber-Py\output\video_2026-07-04_14-15-54.txt
+[2026-07-11 10:59:59] [SUCCESS] ✓ Completed: video_2026-07-04_14-15-54
+[2026-07-11 10:59:59] [INFO] Cleaned up temp file: video_2026-07-04_14-15-54.mp3
+[2026-07-11 10:59:59] [INFO] 
+==================================================
+[2026-07-11 10:59:59] [INFO] BATCH PROCESSING COMPLETE
+[2026-07-11 10:59:59] [INFO] ✓ Successful: 1
+[2026-07-11 10:59:59] [INFO] ✗ Failed: 0
+[2026-07-11 10:59:59] [INFO] 📁 Output folder: f:\cursor code\AutoTranscriber-Py\output
+[2026-07-11 10:59:59] [INFO] ==================================================

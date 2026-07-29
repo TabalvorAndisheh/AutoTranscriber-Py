@@ -1,0 +1,21 @@
+[2026-06-14 10:43:20] [INFO] ==================================================
+[2026-06-14 10:43:20] [INFO] AutoTranscriber initialized successfully
+[2026-06-14 10:43:20] [INFO] ==================================================
+[2026-06-14 10:43:20] [INFO] ==================================================
+[2026-06-14 10:43:20] [INFO] Starting batch processing: 1 files
+[2026-06-14 10:43:20] [INFO] ==================================================
+[2026-06-14 10:43:20] [INFO] 
+[1/1] Processing: 1371-117 -x-16K.mp3
+[2026-06-14 10:43:20] [INFO] File is already audio: 1371-117 -x-16K.mp3
+[2026-06-14 10:43:20] [INFO] Starting transcription: 1371-117 -x-16K.mp3
+[2026-06-14 10:43:20] [INFO] Uploading file to Gemini API...
+[2026-06-14 10:43:20] [INFO] Detected mime type: audio/mpeg
+[2026-06-14 10:43:21] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-06-14 10:43:21] [ERROR] Failed to transcribe: 1371-117 -x-16K.mp3
+[2026-06-14 10:43:21] [INFO] 
+==================================================
+[2026-06-14 10:43:21] [INFO] BATCH PROCESSING COMPLETE
+[2026-06-14 10:43:21] [INFO] ✓ Successful: 0
+[2026-06-14 10:43:21] [INFO] ✗ Failed: 1
+[2026-06-14 10:43:21] [INFO] 📁 Output folder: F:\cursor code\AutoTranscriber-Py\output
+[2026-06-14 10:43:21] [INFO] ==================================================

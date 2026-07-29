@@ -1,0 +1,28 @@
+[2026-06-21 15:16:59] [INFO] Loaded 4 API key(s)
+[2026-06-21 15:17:00] [INFO] ==================================================
+[2026-06-21 15:17:00] [INFO] AutoTranscriber initialized successfully
+[2026-06-21 15:17:00] [INFO] Current: API Key 1/4 (working: 4)
+[2026-06-21 15:17:00] [INFO] ==================================================
+[2026-06-21 15:17:00] [INFO] ==================================================
+[2026-06-21 15:17:00] [INFO] Starting batch processing: 1 files
+[2026-06-21 15:17:00] [INFO] API Keys Available: API Key 1/4 (working: 4)
+[2026-06-21 15:17:00] [INFO] ==================================================
+[2026-06-21 15:17:00] [INFO] 
+[1/1] Processing: 0c0c860e09639bbe52c3ee36236ed0e3468236.mp3
+[2026-06-21 15:17:00] [INFO] File is already audio: 0c0c860e09639bbe52c3ee36236ed0e3468236.mp3
+[2026-06-21 15:17:00] [INFO] Starting transcription: 0c0c860e09639bbe52c3ee36236ed0e3468236.mp3
+[2026-06-21 15:17:00] [INFO] Uploading file to Gemini API...
+[2026-06-21 15:17:00] [INFO] Detected mime type: audio/mpeg
+[2026-06-21 15:17:08] [SUCCESS] File uploaded successfully
+[2026-06-21 15:17:08] [INFO] Sending to Gemini for transcription...
+[2026-06-21 15:17:31] [SUCCESS] Transcription completed
+[2026-06-21 15:17:31] [SUCCESS] SRT file saved: F:\cursor code\AutoTranscriber-Py\output\0c0c860e09639bbe52c3ee36236ed0e3468236.srt
+[2026-06-21 15:17:31] [SUCCESS] Raw text file saved: F:\cursor code\AutoTranscriber-Py\output\0c0c860e09639bbe52c3ee36236ed0e3468236.txt
+[2026-06-21 15:17:31] [SUCCESS] ✓ Completed: 0c0c860e09639bbe52c3ee36236ed0e3468236
+[2026-06-21 15:17:31] [INFO] 
+==================================================
+[2026-06-21 15:17:31] [INFO] BATCH PROCESSING COMPLETE
+[2026-06-21 15:17:31] [INFO] ✓ Successful: 1
+[2026-06-21 15:17:31] [INFO] ✗ Failed: 0
+[2026-06-21 15:17:31] [INFO] 📁 Output folder: F:\cursor code\AutoTranscriber-Py\output
+[2026-06-21 15:17:31] [INFO] ==================================================

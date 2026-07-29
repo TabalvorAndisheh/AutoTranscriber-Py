@@ -1,0 +1,141 @@
+[2026-06-20 19:59:41] [INFO] Loaded 4 API key(s)
+[2026-06-20 19:59:41] [INFO] ==================================================
+[2026-06-20 19:59:41] [INFO] AutoTranscriber initialized successfully
+[2026-06-20 19:59:41] [INFO] Current: API Key 1/4 (working: 4)
+[2026-06-20 19:59:41] [INFO] ==================================================
+[2026-06-20 19:59:41] [INFO] ==================================================
+[2026-06-20 19:59:41] [INFO] Starting batch processing: 8 files
+[2026-06-20 19:59:41] [INFO] API Keys Available: API Key 1/4 (working: 4)
+[2026-06-20 19:59:41] [INFO] ==================================================
+[2026-06-20 19:59:41] [INFO] 
+[1/8] Processing: 4959adb50dbfe6ab824d49351871a28718497335-360p.mp3
+[2026-06-20 19:59:41] [INFO] File is already audio: 4959adb50dbfe6ab824d49351871a28718497335-360p.mp3
+[2026-06-20 19:59:41] [INFO] Starting transcription: 4959adb50dbfe6ab824d49351871a28718497335-360p.mp3
+[2026-06-20 19:59:41] [INFO] Uploading file to Gemini API...
+[2026-06-20 19:59:42] [INFO] Detected mime type: audio/mpeg
+[2026-06-20 19:59:46] [SUCCESS] File uploaded successfully
+[2026-06-20 19:59:46] [INFO] Sending to Gemini for transcription...
+[2026-06-20 20:00:16] [SUCCESS] Transcription completed
+[2026-06-20 20:00:16] [SUCCESS] SRT file saved: F:\cursor code\AutoTranscriber-Py\output\4959adb50dbfe6ab824d49351871a28718497335-360p.srt
+[2026-06-20 20:00:16] [SUCCESS] Raw text file saved: F:\cursor code\AutoTranscriber-Py\output\4959adb50dbfe6ab824d49351871a28718497335-360p.txt
+[2026-06-20 20:00:16] [SUCCESS] ✓ Completed: 4959adb50dbfe6ab824d49351871a28718497335-360p
+[2026-06-20 20:00:16] [INFO] Waiting 90 seconds before sending the next file to Gemini...
+[2026-06-20 20:01:46] [INFO] 
+[2/8] Processing: bahjat_Co.mp3
+[2026-06-20 20:01:46] [INFO] File is already audio: bahjat_Co.mp3
+[2026-06-20 20:01:46] [INFO] Starting transcription: bahjat_Co.mp3
+[2026-06-20 20:01:46] [INFO] Uploading file to Gemini API...
+[2026-06-20 20:01:46] [INFO] Detected mime type: audio/mpeg
+[2026-06-20 20:01:52] [SUCCESS] File uploaded successfully
+[2026-06-20 20:01:52] [INFO] Sending to Gemini for transcription...
+[2026-06-20 20:02:18] [SUCCESS] Transcription completed
+[2026-06-20 20:02:18] [SUCCESS] SRT file saved: F:\cursor code\AutoTranscriber-Py\output\bahjat_Co.srt
+[2026-06-20 20:02:18] [SUCCESS] Raw text file saved: F:\cursor code\AutoTranscriber-Py\output\bahjat_Co.txt
+[2026-06-20 20:02:18] [SUCCESS] ✓ Completed: bahjat_Co
+[2026-06-20 20:02:18] [INFO] Waiting 90 seconds before sending the next file to Gemini...
+[2026-06-20 20:03:48] [INFO] 
+[3/8] Processing: video_2026-06-20_18-08-27.mp3
+[2026-06-20 20:03:48] [INFO] File is already audio: video_2026-06-20_18-08-27.mp3
+[2026-06-20 20:03:48] [INFO] Starting transcription: video_2026-06-20_18-08-27.mp3
+[2026-06-20 20:03:48] [INFO] Uploading file to Gemini API...
+[2026-06-20 20:03:48] [INFO] Detected mime type: audio/mpeg
+[2026-06-20 20:03:58] [SUCCESS] File uploaded successfully
+[2026-06-20 20:03:58] [INFO] Sending to Gemini for transcription...
+[2026-06-20 20:06:22] [SUCCESS] Transcription completed
+[2026-06-20 20:06:22] [SUCCESS] SRT file saved: F:\cursor code\AutoTranscriber-Py\output\video_2026-06-20_18-08-27.srt
+[2026-06-20 20:06:22] [SUCCESS] Raw text file saved: F:\cursor code\AutoTranscriber-Py\output\video_2026-06-20_18-08-27.txt
+[2026-06-20 20:06:22] [SUCCESS] ✓ Completed: video_2026-06-20_18-08-27
+[2026-06-20 20:06:22] [INFO] Waiting 90 seconds before sending the next file to Gemini...
+[2026-06-20 20:07:52] [INFO] 
+[4/8] Processing: video_2026-06-20_18-08-41.mp3
+[2026-06-20 20:07:52] [INFO] File is already audio: video_2026-06-20_18-08-41.mp3
+[2026-06-20 20:07:52] [INFO] Starting transcription: video_2026-06-20_18-08-41.mp3
+[2026-06-20 20:07:52] [INFO] Uploading file to Gemini API...
+[2026-06-20 20:07:52] [INFO] Detected mime type: audio/mpeg
+[2026-06-20 20:07:56] [SUCCESS] File uploaded successfully
+[2026-06-20 20:07:56] [INFO] Sending to Gemini for transcription...
+[2026-06-20 20:08:12] [SUCCESS] Transcription completed
+[2026-06-20 20:08:12] [SUCCESS] SRT file saved: F:\cursor code\AutoTranscriber-Py\output\video_2026-06-20_18-08-41.srt
+[2026-06-20 20:08:12] [SUCCESS] Raw text file saved: F:\cursor code\AutoTranscriber-Py\output\video_2026-06-20_18-08-41.txt
+[2026-06-20 20:08:12] [SUCCESS] ✓ Completed: video_2026-06-20_18-08-41
+[2026-06-20 20:08:12] [INFO] Waiting 90 seconds before sending the next file to Gemini...
+[2026-06-20 20:09:42] [INFO] 
+[5/8] Processing: video_2026-06-20_18-08-51.mp3
+[2026-06-20 20:09:42] [INFO] File is already audio: video_2026-06-20_18-08-51.mp3
+[2026-06-20 20:09:42] [INFO] Starting transcription: video_2026-06-20_18-08-51.mp3
+[2026-06-20 20:09:42] [INFO] Uploading file to Gemini API...
+[2026-06-20 20:09:42] [INFO] Detected mime type: audio/mpeg
+[2026-06-20 20:09:46] [SUCCESS] File uploaded successfully
+[2026-06-20 20:09:46] [INFO] Sending to Gemini for transcription...
+[2026-06-20 20:09:47] [WARNING] Rate limit (429) detected: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please 
+[2026-06-20 20:09:47] [INFO] Switched to API key #2 (of 4)
+[2026-06-20 20:09:47] [WARNING] Switched to next API key. Retrying in 5s...
+[2026-06-20 20:09:54] [ERROR] Transcription failed: 403 PERMISSION_DENIED. {'error': {'code': 403, 'message': 'You do not have permission to access the File ift7k0s2g7zk or it may not exist.', 'status': 'PERMISSION_DENIED'}}
+[2026-06-20 20:09:54] [WARNING] Failed to transcribe (attempt 1/3), will retry...
+[2026-06-20 20:11:24] [INFO] File is already audio: video_2026-06-20_18-08-51.mp3
+[2026-06-20 20:11:24] [INFO] Starting transcription: video_2026-06-20_18-08-51.mp3
+[2026-06-20 20:11:24] [INFO] Uploading file to Gemini API...
+[2026-06-20 20:11:24] [INFO] Detected mime type: audio/mpeg
+[2026-06-20 20:11:28] [SUCCESS] File uploaded successfully
+[2026-06-20 20:11:28] [INFO] Sending to Gemini for transcription...
+[2026-06-20 20:11:42] [SUCCESS] Transcription completed
+[2026-06-20 20:11:42] [SUCCESS] SRT file saved: F:\cursor code\AutoTranscriber-Py\output\video_2026-06-20_18-08-51.srt
+[2026-06-20 20:11:42] [SUCCESS] Raw text file saved: F:\cursor code\AutoTranscriber-Py\output\video_2026-06-20_18-08-51.txt
+[2026-06-20 20:11:42] [SUCCESS] ✓ Completed: video_2026-06-20_18-08-51
+[2026-06-20 20:11:42] [INFO] Waiting 90 seconds before sending the next file to Gemini...
+[2026-06-20 20:13:12] [INFO] 
+[6/8] Processing: دعا و مراقبت آیت‌الله بهجت از رهبر معظم انقلاب.mp3
+[2026-06-20 20:13:12] [INFO] File is already audio: دعا و مراقبت آیت‌الله بهجت از رهبر معظم انقلاب.mp3
+[2026-06-20 20:13:12] [INFO] Starting transcription: دعا و مراقبت آیت‌الله بهجت از رهبر معظم انقلاب.mp3
+[2026-06-20 20:13:12] [INFO] Uploading file to Gemini API...
+[2026-06-20 20:13:12] [INFO] Detected mime type: audio/mpeg
+[2026-06-20 20:13:17] [SUCCESS] File uploaded successfully
+[2026-06-20 20:13:17] [INFO] Sending to Gemini for transcription...
+[2026-06-20 20:13:37] [SUCCESS] Transcription completed
+[2026-06-20 20:13:37] [SUCCESS] SRT file saved: F:\cursor code\AutoTranscriber-Py\output\دعا و مراقبت آیت‌الله بهجت از رهبر معظم انقلاب.srt
+[2026-06-20 20:13:37] [SUCCESS] Raw text file saved: F:\cursor code\AutoTranscriber-Py\output\دعا و مراقبت آیت‌الله بهجت از رهبر معظم انقلاب.txt
+[2026-06-20 20:13:37] [SUCCESS] ✓ Completed: دعا و مراقبت آیت‌الله بهجت از رهبر معظم انقلاب
+[2026-06-20 20:13:37] [INFO] Waiting 90 seconds before sending the next file to Gemini...
+[2026-06-20 20:15:07] [INFO] 
+[7/8] Processing: نامه های آیت الله بهجت به رهبر انقلاب.mp3
+[2026-06-20 20:15:07] [INFO] File is already audio: نامه های آیت الله بهجت به رهبر انقلاب.mp3
+[2026-06-20 20:15:07] [INFO] Starting transcription: نامه های آیت الله بهجت به رهبر انقلاب.mp3
+[2026-06-20 20:15:07] [INFO] Uploading file to Gemini API...
+[2026-06-20 20:15:07] [INFO] Detected mime type: audio/mpeg
+[2026-06-20 20:15:13] [SUCCESS] File uploaded successfully
+[2026-06-20 20:15:13] [INFO] Sending to Gemini for transcription...
+[2026-06-20 20:15:13] [WARNING] Rate limit (429) detected: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please 
+[2026-06-20 20:15:13] [INFO] Switched to API key #3 (of 4)
+[2026-06-20 20:15:13] [WARNING] Switched to next API key. Retrying in 5s...
+[2026-06-20 20:15:20] [ERROR] Transcription failed: 403 PERMISSION_DENIED. {'error': {'code': 403, 'message': 'You do not have permission to access the File rhlnh14s3yh2 or it may not exist.', 'status': 'PERMISSION_DENIED'}}
+[2026-06-20 20:15:20] [WARNING] Failed to transcribe (attempt 1/3), will retry...
+[2026-06-20 20:16:50] [INFO] File is already audio: نامه های آیت الله بهجت به رهبر انقلاب.mp3
+[2026-06-20 20:16:50] [INFO] Starting transcription: نامه های آیت الله بهجت به رهبر انقلاب.mp3
+[2026-06-20 20:16:50] [INFO] Uploading file to Gemini API...
+[2026-06-20 20:16:50] [INFO] Detected mime type: audio/mpeg
+[2026-06-20 20:16:56] [SUCCESS] File uploaded successfully
+[2026-06-20 20:16:56] [INFO] Sending to Gemini for transcription...
+[2026-06-20 20:17:23] [SUCCESS] Transcription completed
+[2026-06-20 20:17:23] [SUCCESS] SRT file saved: F:\cursor code\AutoTranscriber-Py\output\نامه های آیت الله بهجت به رهبر انقلاب.srt
+[2026-06-20 20:17:23] [SUCCESS] Raw text file saved: F:\cursor code\AutoTranscriber-Py\output\نامه های آیت الله بهجت به رهبر انقلاب.txt
+[2026-06-20 20:17:23] [SUCCESS] ✓ Completed: نامه های آیت الله بهجت به رهبر انقلاب
+[2026-06-20 20:17:23] [INFO] Waiting 90 seconds before sending the next file to Gemini...
+[2026-06-20 20:18:53] [INFO] 
+[8/8] Processing: گفتگوی رهبر انقلاب و  آیت الله مصباح پیرامون نامه‌های آیت‌ الله‌ بهجت.mp3
+[2026-06-20 20:18:53] [INFO] File is already audio: گفتگوی رهبر انقلاب و  آیت الله مصباح پیرامون نامه‌های آیت‌ الله‌ بهجت.mp3
+[2026-06-20 20:18:53] [INFO] Starting transcription: گفتگوی رهبر انقلاب و  آیت الله مصباح پیرامون نامه‌های آیت‌ الله‌ بهجت.mp3
+[2026-06-20 20:18:53] [INFO] Uploading file to Gemini API...
+[2026-06-20 20:18:53] [INFO] Detected mime type: audio/mpeg
+[2026-06-20 20:19:05] [SUCCESS] File uploaded successfully
+[2026-06-20 20:19:05] [INFO] Sending to Gemini for transcription...
+[2026-06-20 20:19:43] [SUCCESS] Transcription completed
+[2026-06-20 20:19:43] [SUCCESS] SRT file saved: F:\cursor code\AutoTranscriber-Py\output\گفتگوی رهبر انقلاب و  آیت الله مصباح پیرامون نامه‌های آیت‌ الله‌ بهجت.srt
+[2026-06-20 20:19:43] [SUCCESS] Raw text file saved: F:\cursor code\AutoTranscriber-Py\output\گفتگوی رهبر انقلاب و  آیت الله مصباح پیرامون نامه‌های آیت‌ الله‌ بهجت.txt
+[2026-06-20 20:19:43] [SUCCESS] ✓ Completed: گفتگوی رهبر انقلاب و  آیت الله مصباح پیرامون نامه‌های آیت‌ الله‌ بهجت
+[2026-06-20 20:19:43] [INFO] 
+==================================================
+[2026-06-20 20:19:43] [INFO] BATCH PROCESSING COMPLETE
+[2026-06-20 20:19:43] [INFO] ✓ Successful: 8
+[2026-06-20 20:19:43] [INFO] ✗ Failed: 0
+[2026-06-20 20:19:43] [INFO] 📁 Output folder: F:\cursor code\AutoTranscriber-Py\output
+[2026-06-20 20:19:43] [INFO] ==================================================

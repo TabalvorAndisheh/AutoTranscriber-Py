@@ -1,0 +1,8 @@
+{
+    "chat.tools.terminal.autoApprove": {
+        "/^cd \"f:\\\\cursor code\\\\AutoTranscriber-Py\" ; python -m venv venv$/": {
+            "approve": true,
+            "matchCommandLine": true
+        }
+    }
+}

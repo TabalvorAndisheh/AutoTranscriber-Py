@@ -1,0 +1,264 @@
+[2026-06-15 11:03:18] [INFO] ==================================================
+[2026-06-15 11:03:18] [INFO] AutoTranscriber initialized successfully
+[2026-06-15 11:03:18] [INFO] ==================================================
+[2026-06-15 11:03:18] [INFO] ==================================================
+[2026-06-15 11:03:18] [INFO] Starting batch processing: 17 files
+[2026-06-15 11:03:18] [INFO] ==================================================
+[2026-06-15 11:03:18] [INFO] 
+[1/17] Processing: 1371-134 -x-16K.mp3
+[2026-06-15 11:03:18] [INFO] File is already audio: 1371-134 -x-16K.mp3
+[2026-06-15 11:03:18] [INFO] Starting transcription: 1371-134 -x-16K.mp3
+[2026-06-15 11:03:18] [INFO] Uploading file to Gemini API...
+[2026-06-15 11:03:18] [INFO] Detected mime type: audio/mpeg
+[2026-06-15 11:03:30] [SUCCESS] File uploaded successfully
+[2026-06-15 11:03:30] [INFO] Sending to Gemini for transcription...
+[2026-06-15 11:05:21] [SUCCESS] Transcription completed
+[2026-06-15 11:05:21] [SUCCESS] SRT file saved: F:\cursor code\AutoTranscriber-Py\output\1371-134 -x-16K.srt
+[2026-06-15 11:05:21] [SUCCESS] ✓ Completed: 1371-134 -x-16K
+[2026-06-15 11:05:21] [INFO] Waiting 60 seconds before sending the next file to Gemini...
+[2026-06-15 11:06:21] [INFO] 
+[2/17] Processing: 1371-134 -x-16K.srt
+[2026-06-15 11:06:21] [ERROR] Unsupported file type: .srt
+[2026-06-15 11:06:21] [WARNING] Failed to process file (attempt 1/3), will retry...
+[2026-06-15 11:07:21] [ERROR] Unsupported file type: .srt
+[2026-06-15 11:07:21] [WARNING] Failed to process file (attempt 2/3), will retry...
+[2026-06-15 11:08:21] [ERROR] Unsupported file type: .srt
+[2026-06-15 11:08:21] [ERROR] Failed to process file after 3 attempts: 1371-134 -x-16K.srt
+[2026-06-15 11:08:21] [INFO] Waiting 60 seconds before sending the next file to Gemini...
+[2026-06-15 11:09:21] [INFO] 
+[3/17] Processing: 1371-135 -x-16K.mp3
+[2026-06-15 11:09:21] [INFO] File is already audio: 1371-135 -x-16K.mp3
+[2026-06-15 11:09:21] [INFO] Starting transcription: 1371-135 -x-16K.mp3
+[2026-06-15 11:09:21] [INFO] Uploading file to Gemini API...
+[2026-06-15 11:09:21] [INFO] Detected mime type: audio/mpeg
+[2026-06-15 11:09:30] [SUCCESS] File uploaded successfully
+[2026-06-15 11:09:30] [INFO] Sending to Gemini for transcription...
+[2026-06-15 11:11:52] [SUCCESS] Transcription completed
+[2026-06-15 11:11:52] [SUCCESS] SRT file saved: F:\cursor code\AutoTranscriber-Py\output\1371-135 -x-16K.srt
+[2026-06-15 11:11:52] [SUCCESS] ✓ Completed: 1371-135 -x-16K
+[2026-06-15 11:11:52] [INFO] Waiting 60 seconds before sending the next file to Gemini...
+[2026-06-15 11:12:52] [INFO] 
+[4/17] Processing: 1371-136 -x-16K.mp3
+[2026-06-15 11:12:52] [INFO] File is already audio: 1371-136 -x-16K.mp3
+[2026-06-15 11:12:52] [INFO] Starting transcription: 1371-136 -x-16K.mp3
+[2026-06-15 11:12:52] [INFO] Uploading file to Gemini API...
+[2026-06-15 11:12:52] [INFO] Detected mime type: audio/mpeg
+[2026-06-15 11:13:02] [SUCCESS] File uploaded successfully
+[2026-06-15 11:13:02] [INFO] Sending to Gemini for transcription...
+[2026-06-15 11:14:21] [SUCCESS] Transcription completed
+[2026-06-15 11:14:21] [SUCCESS] SRT file saved: F:\cursor code\AutoTranscriber-Py\output\1371-136 -x-16K.srt
+[2026-06-15 11:14:21] [SUCCESS] ✓ Completed: 1371-136 -x-16K
+[2026-06-15 11:14:21] [INFO] Waiting 60 seconds before sending the next file to Gemini...
+[2026-06-15 11:15:21] [INFO] 
+[5/17] Processing: 1371-138 -x-16K.mp3
+[2026-06-15 11:15:21] [INFO] File is already audio: 1371-138 -x-16K.mp3
+[2026-06-15 11:15:21] [INFO] Starting transcription: 1371-138 -x-16K.mp3
+[2026-06-15 11:15:21] [INFO] Uploading file to Gemini API...
+[2026-06-15 11:15:21] [INFO] Detected mime type: audio/mpeg
+[2026-06-15 11:15:37] [SUCCESS] File uploaded successfully
+[2026-06-15 11:15:37] [INFO] Sending to Gemini for transcription...
+[2026-06-15 11:17:41] [SUCCESS] Transcription completed
+[2026-06-15 11:17:41] [SUCCESS] SRT file saved: F:\cursor code\AutoTranscriber-Py\output\1371-138 -x-16K.srt
+[2026-06-15 11:17:41] [SUCCESS] ✓ Completed: 1371-138 -x-16K
+[2026-06-15 11:17:41] [INFO] Waiting 60 seconds before sending the next file to Gemini...
+[2026-06-15 11:18:41] [INFO] 
+[6/17] Processing: 1371-139 -x-16K.mp3
+[2026-06-15 11:18:41] [INFO] File is already audio: 1371-139 -x-16K.mp3
+[2026-06-15 11:18:41] [INFO] Starting transcription: 1371-139 -x-16K.mp3
+[2026-06-15 11:18:41] [INFO] Uploading file to Gemini API...
+[2026-06-15 11:18:41] [INFO] Detected mime type: audio/mpeg
+[2026-06-15 11:18:56] [SUCCESS] File uploaded successfully
+[2026-06-15 11:18:56] [INFO] Sending to Gemini for transcription...
+[2026-06-15 11:20:35] [ERROR] Gemini returned empty response
+[2026-06-15 11:20:35] [WARNING] Failed to transcribe (attempt 1/3), will retry...
+[2026-06-15 11:21:35] [INFO] File is already audio: 1371-139 -x-16K.mp3
+[2026-06-15 11:21:35] [INFO] Starting transcription: 1371-139 -x-16K.mp3
+[2026-06-15 11:21:35] [INFO] Uploading file to Gemini API...
+[2026-06-15 11:21:35] [INFO] Detected mime type: audio/mpeg
+[2026-06-15 11:21:50] [SUCCESS] File uploaded successfully
+[2026-06-15 11:21:50] [INFO] Sending to Gemini for transcription...
+[2026-06-15 11:22:25] [SUCCESS] Transcription completed
+[2026-06-15 11:22:25] [SUCCESS] SRT file saved: F:\cursor code\AutoTranscriber-Py\output\1371-139 -x-16K.srt
+[2026-06-15 11:22:25] [SUCCESS] ✓ Completed: 1371-139 -x-16K
+[2026-06-15 11:22:25] [INFO] Waiting 60 seconds before sending the next file to Gemini...
+[2026-06-15 11:23:25] [INFO] 
+[7/17] Processing: 1371-140 -x-16K.mp3
+[2026-06-15 11:23:25] [INFO] File is already audio: 1371-140 -x-16K.mp3
+[2026-06-15 11:23:25] [INFO] Starting transcription: 1371-140 -x-16K.mp3
+[2026-06-15 11:23:25] [INFO] Uploading file to Gemini API...
+[2026-06-15 11:23:25] [INFO] Detected mime type: audio/mpeg
+[2026-06-15 11:23:35] [SUCCESS] File uploaded successfully
+[2026-06-15 11:23:35] [INFO] Sending to Gemini for transcription...
+[2026-06-15 11:29:36] [SUCCESS] Transcription completed
+[2026-06-15 11:29:36] [SUCCESS] SRT file saved: F:\cursor code\AutoTranscriber-Py\output\1371-140 -x-16K.srt
+[2026-06-15 11:29:36] [SUCCESS] ✓ Completed: 1371-140 -x-16K
+[2026-06-15 11:29:36] [INFO] Waiting 60 seconds before sending the next file to Gemini...
+[2026-06-15 11:30:36] [INFO] 
+[8/17] Processing: 1371-141 -x-16K.mp3
+[2026-06-15 11:30:36] [INFO] File is already audio: 1371-141 -x-16K.mp3
+[2026-06-15 11:30:36] [INFO] Starting transcription: 1371-141 -x-16K.mp3
+[2026-06-15 11:30:36] [INFO] Uploading file to Gemini API...
+[2026-06-15 11:30:36] [INFO] Detected mime type: audio/mpeg
+[2026-06-15 11:30:45] [SUCCESS] File uploaded successfully
+[2026-06-15 11:30:45] [INFO] Sending to Gemini for transcription...
+[2026-06-15 11:32:14] [SUCCESS] Transcription completed
+[2026-06-15 11:32:14] [SUCCESS] SRT file saved: F:\cursor code\AutoTranscriber-Py\output\1371-141 -x-16K.srt
+[2026-06-15 11:32:14] [SUCCESS] ✓ Completed: 1371-141 -x-16K
+[2026-06-15 11:32:14] [INFO] Waiting 60 seconds before sending the next file to Gemini...
+[2026-06-15 11:33:14] [INFO] 
+[9/17] Processing: 1371-142 -x-16K.mp3
+[2026-06-15 11:33:14] [INFO] File is already audio: 1371-142 -x-16K.mp3
+[2026-06-15 11:33:14] [INFO] Starting transcription: 1371-142 -x-16K.mp3
+[2026-06-15 11:33:14] [INFO] Uploading file to Gemini API...
+[2026-06-15 11:33:14] [INFO] Detected mime type: audio/mpeg
+[2026-06-15 11:33:25] [SUCCESS] File uploaded successfully
+[2026-06-15 11:33:25] [INFO] Sending to Gemini for transcription...
+[2026-06-15 11:36:42] [ERROR] Gemini returned empty response
+[2026-06-15 11:36:42] [WARNING] Failed to transcribe (attempt 1/3), will retry...
+[2026-06-15 11:37:42] [INFO] File is already audio: 1371-142 -x-16K.mp3
+[2026-06-15 11:37:42] [INFO] Starting transcription: 1371-142 -x-16K.mp3
+[2026-06-15 11:37:42] [INFO] Uploading file to Gemini API...
+[2026-06-15 11:37:42] [INFO] Detected mime type: audio/mpeg
+[2026-06-15 11:37:53] [SUCCESS] File uploaded successfully
+[2026-06-15 11:37:53] [INFO] Sending to Gemini for transcription...
+[2026-06-15 11:43:37] [SUCCESS] Transcription completed
+[2026-06-15 11:43:37] [SUCCESS] SRT file saved: F:\cursor code\AutoTranscriber-Py\output\1371-142 -x-16K.srt
+[2026-06-15 11:43:37] [SUCCESS] ✓ Completed: 1371-142 -x-16K
+[2026-06-15 11:43:37] [INFO] Waiting 60 seconds before sending the next file to Gemini...
+[2026-06-15 11:44:37] [INFO] 
+[10/17] Processing: 1371-143 -x-16K.mp3
+[2026-06-15 11:44:37] [INFO] File is already audio: 1371-143 -x-16K.mp3
+[2026-06-15 11:44:37] [INFO] Starting transcription: 1371-143 -x-16K.mp3
+[2026-06-15 11:44:37] [INFO] Uploading file to Gemini API...
+[2026-06-15 11:44:37] [INFO] Detected mime type: audio/mpeg
+[2026-06-15 11:44:47] [SUCCESS] File uploaded successfully
+[2026-06-15 11:44:47] [INFO] Sending to Gemini for transcription...
+[2026-06-15 11:47:45] [SUCCESS] Transcription completed
+[2026-06-15 11:47:45] [SUCCESS] SRT file saved: F:\cursor code\AutoTranscriber-Py\output\1371-143 -x-16K.srt
+[2026-06-15 11:47:45] [SUCCESS] ✓ Completed: 1371-143 -x-16K
+[2026-06-15 11:47:45] [INFO] Waiting 60 seconds before sending the next file to Gemini...
+[2026-06-15 11:48:45] [INFO] 
+[11/17] Processing: 1371-144 -x-16K.mp3
+[2026-06-15 11:48:45] [INFO] File is already audio: 1371-144 -x-16K.mp3
+[2026-06-15 11:48:45] [INFO] Starting transcription: 1371-144 -x-16K.mp3
+[2026-06-15 11:48:45] [INFO] Uploading file to Gemini API...
+[2026-06-15 11:48:45] [INFO] Detected mime type: audio/mpeg
+[2026-06-15 11:48:56] [SUCCESS] File uploaded successfully
+[2026-06-15 11:48:56] [INFO] Sending to Gemini for transcription...
+[2026-06-15 11:54:51] [SUCCESS] Transcription completed
+[2026-06-15 11:54:51] [SUCCESS] SRT file saved: F:\cursor code\AutoTranscriber-Py\output\1371-144 -x-16K.srt
+[2026-06-15 11:54:51] [SUCCESS] ✓ Completed: 1371-144 -x-16K
+[2026-06-15 11:54:51] [INFO] Waiting 60 seconds before sending the next file to Gemini...
+[2026-06-15 11:55:51] [INFO] 
+[12/17] Processing: 1371-145 -x-16K.mp3
+[2026-06-15 11:55:51] [INFO] File is already audio: 1371-145 -x-16K.mp3
+[2026-06-15 11:55:51] [INFO] Starting transcription: 1371-145 -x-16K.mp3
+[2026-06-15 11:55:51] [INFO] Uploading file to Gemini API...
+[2026-06-15 11:55:51] [INFO] Detected mime type: audio/mpeg
+[2026-06-15 11:56:00] [SUCCESS] File uploaded successfully
+[2026-06-15 11:56:00] [INFO] Sending to Gemini for transcription...
+[2026-06-15 11:59:10] [SUCCESS] Transcription completed
+[2026-06-15 11:59:10] [SUCCESS] SRT file saved: F:\cursor code\AutoTranscriber-Py\output\1371-145 -x-16K.srt
+[2026-06-15 11:59:10] [SUCCESS] ✓ Completed: 1371-145 -x-16K
+[2026-06-15 11:59:10] [INFO] Waiting 60 seconds before sending the next file to Gemini...
+[2026-06-15 12:00:10] [INFO] 
+[13/17] Processing: 1371-146 -x-16K.mp3
+[2026-06-15 12:00:10] [INFO] File is already audio: 1371-146 -x-16K.mp3
+[2026-06-15 12:00:10] [INFO] Starting transcription: 1371-146 -x-16K.mp3
+[2026-06-15 12:00:10] [INFO] Uploading file to Gemini API...
+[2026-06-15 12:00:10] [INFO] Detected mime type: audio/mpeg
+[2026-06-15 12:00:19] [SUCCESS] File uploaded successfully
+[2026-06-15 12:00:19] [INFO] Sending to Gemini for transcription...
+[2026-06-15 12:02:36] [ERROR] Gemini returned empty response
+[2026-06-15 12:02:36] [WARNING] Failed to transcribe (attempt 1/3), will retry...
+[2026-06-15 12:03:36] [INFO] File is already audio: 1371-146 -x-16K.mp3
+[2026-06-15 12:03:36] [INFO] Starting transcription: 1371-146 -x-16K.mp3
+[2026-06-15 12:03:36] [INFO] Uploading file to Gemini API...
+[2026-06-15 12:03:36] [INFO] Detected mime type: audio/mpeg
+[2026-06-15 12:03:45] [SUCCESS] File uploaded successfully
+[2026-06-15 12:03:45] [INFO] Sending to Gemini for transcription...
+[2026-06-15 12:05:00] [SUCCESS] Transcription completed
+[2026-06-15 12:05:00] [SUCCESS] SRT file saved: F:\cursor code\AutoTranscriber-Py\output\1371-146 -x-16K.srt
+[2026-06-15 12:05:00] [SUCCESS] ✓ Completed: 1371-146 -x-16K
+[2026-06-15 12:05:00] [INFO] Waiting 60 seconds before sending the next file to Gemini...
+[2026-06-15 12:06:00] [INFO] 
+[14/17] Processing: 1371-147 -x-16K.mp3
+[2026-06-15 12:06:00] [INFO] File is already audio: 1371-147 -x-16K.mp3
+[2026-06-15 12:06:00] [INFO] Starting transcription: 1371-147 -x-16K.mp3
+[2026-06-15 12:06:00] [INFO] Uploading file to Gemini API...
+[2026-06-15 12:06:00] [INFO] Detected mime type: audio/mpeg
+[2026-06-15 12:06:07] [SUCCESS] File uploaded successfully
+[2026-06-15 12:06:07] [INFO] Sending to Gemini for transcription...
+[2026-06-15 12:16:08] [SUCCESS] Transcription completed
+[2026-06-15 12:16:08] [SUCCESS] SRT file saved: F:\cursor code\AutoTranscriber-Py\output\1371-147 -x-16K.srt
+[2026-06-15 12:16:08] [SUCCESS] ✓ Completed: 1371-147 -x-16K
+[2026-06-15 12:16:08] [INFO] Waiting 60 seconds before sending the next file to Gemini...
+[2026-06-15 12:17:08] [INFO] 
+[15/17] Processing: 1371-148 -x-16K.mp3
+[2026-06-15 12:17:08] [INFO] File is already audio: 1371-148 -x-16K.mp3
+[2026-06-15 12:17:08] [INFO] Starting transcription: 1371-148 -x-16K.mp3
+[2026-06-15 12:17:08] [INFO] Uploading file to Gemini API...
+[2026-06-15 12:17:08] [INFO] Detected mime type: audio/mpeg
+[2026-06-15 12:17:17] [SUCCESS] File uploaded successfully
+[2026-06-15 12:17:17] [INFO] Sending to Gemini for transcription...
+[2026-06-15 12:18:10] [WARNING] Transient server error on attempt 1. Retrying in 10s...
+[2026-06-15 12:20:12] [WARNING] Transient server error on attempt 2. Retrying in 10s...
+[2026-06-15 12:23:33] [SUCCESS] Transcription completed
+[2026-06-15 12:23:33] [SUCCESS] SRT file saved: F:\cursor code\AutoTranscriber-Py\output\1371-148 -x-16K.srt
+[2026-06-15 12:23:33] [SUCCESS] ✓ Completed: 1371-148 -x-16K
+[2026-06-15 12:23:33] [INFO] Waiting 60 seconds before sending the next file to Gemini...
+[2026-06-15 12:24:33] [INFO] 
+[16/17] Processing: 1371-149 -x-16K.mp3
+[2026-06-15 12:24:33] [INFO] File is already audio: 1371-149 -x-16K.mp3
+[2026-06-15 12:24:33] [INFO] Starting transcription: 1371-149 -x-16K.mp3
+[2026-06-15 12:24:33] [INFO] Uploading file to Gemini API...
+[2026-06-15 12:24:33] [INFO] Detected mime type: audio/mpeg
+[2026-06-15 12:24:45] [SUCCESS] File uploaded successfully
+[2026-06-15 12:24:45] [INFO] Sending to Gemini for transcription...
+[2026-06-15 12:24:48] [WARNING] Transient server error on attempt 1. Retrying in 10s...
+[2026-06-15 12:33:16] [ERROR] Gemini returned empty response
+[2026-06-15 12:33:16] [WARNING] Failed to transcribe (attempt 1/3), will retry...
+[2026-06-15 12:34:16] [INFO] File is already audio: 1371-149 -x-16K.mp3
+[2026-06-15 12:34:16] [INFO] Starting transcription: 1371-149 -x-16K.mp3
+[2026-06-15 12:34:16] [INFO] Uploading file to Gemini API...
+[2026-06-15 12:34:16] [INFO] Detected mime type: audio/mpeg
+[2026-06-15 12:34:26] [SUCCESS] File uploaded successfully
+[2026-06-15 12:34:26] [INFO] Sending to Gemini for transcription...
+[2026-06-15 12:36:01] [SUCCESS] Transcription completed
+[2026-06-15 12:36:01] [SUCCESS] SRT file saved: F:\cursor code\AutoTranscriber-Py\output\1371-149 -x-16K.srt
+[2026-06-15 12:36:01] [SUCCESS] ✓ Completed: 1371-149 -x-16K
+[2026-06-15 12:36:01] [INFO] Waiting 60 seconds before sending the next file to Gemini...
+[2026-06-15 12:37:01] [INFO] 
+[17/17] Processing: 1371-150 -x-16K.mp3
+[2026-06-15 12:37:01] [INFO] File is already audio: 1371-150 -x-16K.mp3
+[2026-06-15 12:37:01] [INFO] Starting transcription: 1371-150 -x-16K.mp3
+[2026-06-15 12:37:01] [INFO] Uploading file to Gemini API...
+[2026-06-15 12:37:01] [INFO] Detected mime type: audio/mpeg
+[2026-06-15 12:37:10] [SUCCESS] File uploaded successfully
+[2026-06-15 12:37:10] [INFO] Sending to Gemini for transcription...
+[2026-06-15 12:37:11] [WARNING] Quota/rate-limit error on attempt 1. Retrying in 10s...
+[2026-06-15 12:37:22] [WARNING] Quota/rate-limit error on attempt 2. Retrying in 10s...
+[2026-06-15 12:40:01] [SUCCESS] Transcription completed
+[2026-06-15 12:40:01] [SUCCESS] SRT file saved: F:\cursor code\AutoTranscriber-Py\output\1371-150 -x-16K.srt
+[2026-06-15 12:40:01] [SUCCESS] ✓ Completed: 1371-150 -x-16K
+[2026-06-15 12:40:01] [INFO] 
+==================================================
+[2026-06-15 12:40:01] [INFO] Waiting 120 seconds before retrying 1 failed file(s)...
+[2026-06-15 12:40:01] [INFO] ==================================================
+[2026-06-15 12:42:01] [INFO] 
+[RETRY 1/1] Processing: 1371-134 -x-16K.srt
+[2026-06-15 12:42:01] [ERROR] Unsupported file type: .srt
+[2026-06-15 12:42:01] [WARNING] Failed to process file (attempt 1/3), will retry...
+[2026-06-15 12:43:01] [ERROR] Unsupported file type: .srt
+[2026-06-15 12:43:01] [WARNING] Failed to process file (attempt 2/3), will retry...
+[2026-06-15 12:44:01] [ERROR] Unsupported file type: .srt
+[2026-06-15 12:44:01] [ERROR] Failed to process file after 3 attempts: 1371-134 -x-16K.srt
+[2026-06-15 12:44:01] [INFO] 
+Retry Summary: 0 file(s) recovered
+[2026-06-15 12:44:01] [INFO] 
+==================================================
+[2026-06-15 12:44:01] [INFO] BATCH PROCESSING COMPLETE
+[2026-06-15 12:44:01] [INFO] ✓ Successful: 16
+[2026-06-15 12:44:01] [INFO] ✗ Failed: 1
+[2026-06-15 12:44:01] [INFO] 📁 Output folder: F:\cursor code\AutoTranscriber-Py\output
+[2026-06-15 12:44:01] [INFO] ==================================================

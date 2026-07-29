@@ -1,0 +1,20 @@
+[2026-06-11 16:08:09] [INFO] ==================================================
+[2026-06-11 16:08:09] [INFO] AutoTranscriber initialized successfully
+[2026-06-11 16:08:09] [INFO] ==================================================
+[2026-06-11 16:08:09] [WARNING] Windows file dialog failed: Can't find a usable init.tcl in the following directories: 
+    C:/Users/Tadvin/AppData/Local/Programs/Python/Python313/lib/tcl8.6 C:/Users/Tadvin/AppData/Local/Programs/Python/lib/tcl8.6 C:/Users/Tadvin/AppData/Local/Programs/lib/tcl8.6 C:/Users/Tadvin/AppData/Local/Programs/Python/library C:/Users/Tadvin/AppData/Local/Programs/library C:/Users/Tadvin/AppData/Local/Programs/tcl8.6.14/library C:/Users/Tadvin/AppData/Local/tcl8.6.14/library
+
+
+
+This probably means that Tcl wasn't installed properly.
+
+[2026-06-11 16:08:09] [WARNING] GUI file dialog failed: Can't find a usable init.tcl in the following directories: 
+    C:/Users/Tadvin/AppData/Local/Programs/Python/Python313/lib/tcl8.6 C:/Users/Tadvin/AppData/Local/Programs/Python/lib/tcl8.6 C:/Users/Tadvin/AppData/Local/Programs/lib/tcl8.6 C:/Users/Tadvin/AppData/Local/Programs/Python/library C:/Users/Tadvin/AppData/Local/Programs/library C:/Users/Tadvin/AppData/Local/Programs/tcl8.6.14/library C:/Users/Tadvin/AppData/Local/tcl8.6.14/library
+
+
+
+This probably means that Tcl wasn't installed properly.
+
+[2026-06-11 16:08:09] [INFO] 
+=== Console File Selection ===
+[2026-06-11 16:08:09] [INFO] Enter file paths (one per line, empty line to finish):

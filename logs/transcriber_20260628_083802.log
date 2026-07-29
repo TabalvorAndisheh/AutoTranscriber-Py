@@ -1,0 +1,50 @@
+[2026-06-28 08:38:02] [INFO] Loaded 4 API key(s) from .env
+[2026-06-28 08:38:02] [INFO] ==================================================
+[2026-06-28 08:38:02] [INFO] AutoTranscriber initialized successfully
+[2026-06-28 08:38:02] [INFO] Current: API Key 1/4 (working: 4)
+[2026-06-28 08:38:02] [INFO] ==================================================
+[2026-06-28 08:38:02] [INFO] ==================================================
+[2026-06-28 08:38:02] [INFO] Starting batch processing: 1 files
+[2026-06-28 08:38:02] [INFO] API Keys Available: API Key 1/4 (working: 4)
+[2026-06-28 08:38:02] [INFO] ==================================================
+[2026-06-28 08:38:02] [INFO] 
+[1/1] Processing: 11-  در دیدار با جمعی از دانش‌آموزان .mp4
+[2026-06-28 08:38:02] [INFO] Extracting audio from video: F:\test\02\11-  در دیدار با جمعی از دانش‌آموزان .mp4
+[2026-06-28 08:38:04] [SUCCESS] Audio extracted: F:\cursor code\AutoTranscriber-Py\temp\11-  در دیدار با جمعی از دانش‌آموزان .mp3
+[2026-06-28 08:38:04] [INFO] Starting transcription: 11-  در دیدار با جمعی از دانش‌آموزان .mp3
+[2026-06-28 08:38:04] [INFO] Uploading file to Gemini API...
+[2026-06-28 08:38:04] [INFO] Detected mime type: audio/mpeg
+[2026-06-28 08:38:12] [SUCCESS] File uploaded successfully
+[2026-06-28 08:38:12] [INFO] Sending to Gemini for transcription...
+[2026-06-28 08:38:12] [WARNING] Rate limit detected: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please 
+[2026-06-28 08:38:12] [INFO] Switched to API key #2 (of 4)
+[2026-06-28 08:38:13] [WARNING] Switched to next API key. Retrying in 5s...
+[2026-06-28 08:38:25] [SUCCESS] File uploaded successfully
+[2026-06-28 08:38:25] [INFO] Sending to Gemini for transcription...
+[2026-06-28 08:38:25] [WARNING] Rate limit detected: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please 
+[2026-06-28 08:38:25] [INFO] Switched to API key #3 (of 4)
+[2026-06-28 08:38:26] [WARNING] Switched to next API key. Retrying in 5s...
+[2026-06-28 08:38:38] [SUCCESS] File uploaded successfully
+[2026-06-28 08:38:38] [INFO] Sending to Gemini for transcription...
+[2026-06-28 08:38:38] [WARNING] Rate limit detected: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please 
+[2026-06-28 08:38:38] [INFO] Switched to API key #4 (of 4)
+[2026-06-28 08:38:39] [WARNING] Switched to next API key. Retrying in 5s...
+[2026-06-28 08:38:51] [SUCCESS] File uploaded successfully
+[2026-06-28 08:38:51] [INFO] Sending to Gemini for transcription...
+[2026-06-28 08:38:52] [WARNING] Rate limit detected: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please 
+[2026-06-28 08:38:52] [INFO] Switched to API key #1 (of 4)
+[2026-06-28 08:38:52] [WARNING] Switched to next API key. Retrying in 5s...
+[2026-06-28 08:39:05] [SUCCESS] File uploaded successfully
+[2026-06-28 08:39:05] [INFO] Sending to Gemini for transcription...
+[2026-06-28 08:39:28] [SUCCESS] Transcription completed
+[2026-06-28 08:39:28] [SUCCESS] SRT file saved: F:\cursor code\AutoTranscriber-Py\output\11-  در دیدار با جمعی از دانش‌آموزان .srt
+[2026-06-28 08:39:28] [SUCCESS] Raw text file saved: F:\cursor code\AutoTranscriber-Py\output\11-  در دیدار با جمعی از دانش‌آموزان .txt
+[2026-06-28 08:39:28] [SUCCESS] ✓ Completed: 11-  در دیدار با جمعی از دانش‌آموزان 
+[2026-06-28 08:39:28] [INFO] Cleaned up temp file: 11-  در دیدار با جمعی از دانش‌آموزان .mp3
+[2026-06-28 08:39:28] [INFO] 
+==================================================
+[2026-06-28 08:39:28] [INFO] BATCH PROCESSING COMPLETE
+[2026-06-28 08:39:28] [INFO] ✓ Successful: 1
+[2026-06-28 08:39:28] [INFO] ✗ Failed: 0
+[2026-06-28 08:39:28] [INFO] 📁 Output folder: F:\cursor code\AutoTranscriber-Py\output
+[2026-06-28 08:39:28] [INFO] ==================================================

@@ -1,0 +1,17 @@
+[2026-06-21 15:19:22] [INFO] Loaded 4 API key(s)
+[2026-06-21 15:19:23] [INFO] ==================================================
+[2026-06-21 15:19:23] [INFO] AutoTranscriber initialized successfully
+[2026-06-21 15:19:23] [INFO] Current: API Key 1/4 (working: 4)
+[2026-06-21 15:19:23] [INFO] ==================================================
+[2026-06-21 15:19:23] [INFO] ==================================================
+[2026-06-21 15:19:23] [INFO] Starting batch processing: 1 files
+[2026-06-21 15:19:23] [INFO] API Keys Available: API Key 1/4 (working: 4)
+[2026-06-21 15:19:23] [INFO] ==================================================
+[2026-06-21 15:19:23] [INFO] 
+[1/1] Processing: 0c0c860e09639bbe52c3ee36236ed0e3468236.mp3
+[2026-06-21 15:19:23] [INFO] File is already audio: 0c0c860e09639bbe52c3ee36236ed0e3468236.mp3
+[2026-06-21 15:19:23] [INFO] Starting transcription: 0c0c860e09639bbe52c3ee36236ed0e3468236.mp3
+[2026-06-21 15:19:23] [INFO] Uploading file to Gemini API...
+[2026-06-21 15:19:23] [INFO] Detected mime type: audio/mpeg
+[2026-06-21 15:19:32] [SUCCESS] File uploaded successfully
+[2026-06-21 15:19:32] [INFO] Sending to Gemini for transcription...

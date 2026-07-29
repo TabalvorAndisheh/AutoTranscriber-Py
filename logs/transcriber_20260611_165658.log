@@ -1,0 +1,34 @@
+[2026-06-11 16:56:59] [INFO] ==================================================
+[2026-06-11 16:56:59] [INFO] AutoTranscriber initialized successfully
+[2026-06-11 16:56:59] [INFO] ==================================================
+[2026-06-11 16:56:59] [INFO] ==================================================
+[2026-06-11 16:56:59] [INFO] Starting batch processing: 10 files
+[2026-06-11 16:56:59] [INFO] ==================================================
+[2026-06-11 16:56:59] [INFO] 
+[1/10] Processing: 1371-110 -x-16K.mp3
+[2026-06-11 16:56:59] [INFO] File is already audio: 1371-110 -x-16K.mp3
+[2026-06-11 16:56:59] [INFO] Starting transcription: 1371-110 -x-16K.mp3
+[2026-06-11 16:56:59] [INFO] Uploading file to Gemini API...
+[2026-06-11 16:56:59] [INFO] Detected mime type: audio/mpeg
+[2026-06-11 16:57:03] [SUCCESS] File uploaded successfully
+[2026-06-11 16:57:03] [INFO] Sending to Gemini for transcription...
+[2026-06-11 17:02:06] [ERROR] Transcription failed: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+[2026-06-11 17:02:06] [ERROR] Failed to transcribe: 1371-110 -x-16K.mp3
+[2026-06-11 17:02:06] [INFO] 
+[2/10] Processing: 1371-112 -x-16K.mp3
+[2026-06-11 17:02:06] [INFO] File is already audio: 1371-112 -x-16K.mp3
+[2026-06-11 17:02:06] [INFO] Starting transcription: 1371-112 -x-16K.mp3
+[2026-06-11 17:02:06] [INFO] Uploading file to Gemini API...
+[2026-06-11 17:02:06] [INFO] Detected mime type: audio/mpeg
+[2026-06-11 17:02:10] [SUCCESS] File uploaded successfully
+[2026-06-11 17:02:10] [INFO] Sending to Gemini for transcription...
+[2026-06-11 17:02:51] [ERROR] Transcription failed: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+[2026-06-11 17:02:51] [ERROR] Failed to transcribe: 1371-112 -x-16K.mp3
+[2026-06-11 17:02:51] [INFO] 
+[3/10] Processing: 1371-113 -x-16K.mp3
+[2026-06-11 17:02:51] [INFO] File is already audio: 1371-113 -x-16K.mp3
+[2026-06-11 17:02:51] [INFO] Starting transcription: 1371-113 -x-16K.mp3
+[2026-06-11 17:02:51] [INFO] Uploading file to Gemini API...
+[2026-06-11 17:02:51] [INFO] Detected mime type: audio/mpeg
+[2026-06-11 17:02:55] [SUCCESS] File uploaded successfully
+[2026-06-11 17:02:55] [INFO] Sending to Gemini for transcription...

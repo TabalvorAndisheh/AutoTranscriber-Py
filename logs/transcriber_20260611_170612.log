@@ -1,0 +1,24 @@
+[2026-06-11 17:06:12] [INFO] ==================================================
+[2026-06-11 17:06:12] [INFO] AutoTranscriber initialized successfully
+[2026-06-11 17:06:12] [INFO] ==================================================
+[2026-06-11 17:06:12] [INFO] ==================================================
+[2026-06-11 17:06:12] [INFO] Starting batch processing: 7 files
+[2026-06-11 17:06:12] [INFO] ==================================================
+[2026-06-11 17:06:12] [INFO] 
+[1/7] Processing: 1371-110 -x-16K.mp3
+[2026-06-11 17:06:12] [INFO] File is already audio: 1371-110 -x-16K.mp3
+[2026-06-11 17:06:12] [INFO] Starting transcription: 1371-110 -x-16K.mp3
+[2026-06-11 17:06:12] [INFO] Uploading file to Gemini API...
+[2026-06-11 17:06:12] [INFO] Detected mime type: audio/mpeg
+[2026-06-11 17:06:16] [SUCCESS] File uploaded successfully
+[2026-06-11 17:06:16] [INFO] Sending to Gemini for transcription...
+[2026-06-11 17:06:44] [ERROR] Transcription failed: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+[2026-06-11 17:06:44] [ERROR] Failed to transcribe: 1371-110 -x-16K.mp3
+[2026-06-11 17:06:44] [INFO] 
+[2/7] Processing: 1371-112 -x-16K.mp3
+[2026-06-11 17:06:44] [INFO] File is already audio: 1371-112 -x-16K.mp3
+[2026-06-11 17:06:44] [INFO] Starting transcription: 1371-112 -x-16K.mp3
+[2026-06-11 17:06:44] [INFO] Uploading file to Gemini API...
+[2026-06-11 17:06:44] [INFO] Detected mime type: audio/mpeg
+[2026-06-11 17:06:47] [SUCCESS] File uploaded successfully
+[2026-06-11 17:06:47] [INFO] Sending to Gemini for transcription...

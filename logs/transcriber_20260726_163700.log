@@ -1,0 +1,883 @@
+[2026-07-26 16:37:00] [INFO] Loaded 4 API key(s) from .env
+[2026-07-26 16:37:01] [INFO] ==================================================
+[2026-07-26 16:37:01] [INFO] AutoTranscriber initialized successfully
+[2026-07-26 16:37:01] [INFO] Current: API Key 1/4 (working: 4)
+[2026-07-26 16:37:01] [INFO] ==================================================
+[2026-07-26 16:37:01] [WARNING] Tkinter not available: Can't find a usable init.tcl in the following directories: 
+    C:/Users/Tadvin/AppData/Local/Programs/Python/Python313/lib/tcl8.6 C:/Users/Tadvin/AppData/Local/Programs/Python/lib/tcl8.6 C:/Users/Tadvin/AppData/Local/Programs/lib/tcl8.6 C:/Users/Tadvin/AppData/Local/Programs/Python/library C:/Users/Tadvin/AppData/Local/Programs/library C:/Users/Tadvin/AppData/Local/Programs/tcl8.6.14/library C:/Users/Tadvin/AppData/Local/tcl8.6.14/library
+
+
+
+This probably means that Tcl wasn't installed properly.
+
+[2026-07-26 16:37:01] [INFO] 
+=== Console File Selection ===
+[2026-07-26 16:37:01] [INFO] Enter file or folder paths (one per line, empty line to finish):
+[2026-07-26 16:37:15] [INFO] ==================================================
+[2026-07-26 16:37:15] [INFO] Starting batch processing: 24 files
+[2026-07-26 16:37:15] [INFO] API Keys Available: API Key 1/4 (working: 4)
+[2026-07-26 16:37:15] [INFO] ==================================================
+[2026-07-26 16:37:15] [INFO] 
+[1/24] Processing: 1388-02-12_S0572_MP3_96.mp3
+[2026-07-26 16:37:15] [INFO] File is already audio: 1388-02-12_S0572_MP3_96.mp3
+[2026-07-26 16:37:15] [INFO] Starting transcription: 1388-02-12_S0572_MP3_96.mp3
+[2026-07-26 16:37:15] [INFO] Uploading file to Gemini API...
+[2026-07-26 16:37:15] [INFO] Detected mime type: audio/mpeg
+[2026-07-26 16:39:01] [SUCCESS] File uploaded successfully
+[2026-07-26 16:39:01] [INFO] Sending to Gemini for transcription...
+[2026-07-26 16:41:16] [SUCCESS] Transcription completed
+[2026-07-26 16:41:16] [SUCCESS] SRT file saved: F:\cursor code\AutoTranscriber-Py\output\1388-02-12_S0572_MP3_96.srt
+[2026-07-26 16:41:16] [SUCCESS] Raw text file saved: F:\cursor code\AutoTranscriber-Py\output\1388-02-12_S0572_MP3_96.txt
+[2026-07-26 16:41:16] [SUCCESS] ✓ Completed: 1388-02-12_S0572_MP3_96
+[2026-07-26 16:41:16] [INFO] Waiting 90 seconds before sending the next file to Gemini...
+[2026-07-26 16:42:46] [INFO] 
+[2/24] Processing: 1388-02-13_S0573_MP3_96.mp3
+[2026-07-26 16:42:46] [INFO] File is already audio: 1388-02-13_S0573_MP3_96.mp3
+[2026-07-26 16:42:46] [INFO] Starting transcription: 1388-02-13_S0573_MP3_96.mp3
+[2026-07-26 16:42:46] [INFO] Uploading file to Gemini API...
+[2026-07-26 16:42:46] [INFO] Detected mime type: audio/mpeg
+[2026-07-26 16:44:15] [SUCCESS] File uploaded successfully
+[2026-07-26 16:44:15] [INFO] Sending to Gemini for transcription...
+[2026-07-26 16:46:17] [SUCCESS] Transcription completed
+[2026-07-26 16:46:17] [SUCCESS] SRT file saved: F:\cursor code\AutoTranscriber-Py\output\1388-02-13_S0573_MP3_96.srt
+[2026-07-26 16:46:17] [SUCCESS] Raw text file saved: F:\cursor code\AutoTranscriber-Py\output\1388-02-13_S0573_MP3_96.txt
+[2026-07-26 16:46:17] [SUCCESS] ✓ Completed: 1388-02-13_S0573_MP3_96
+[2026-07-26 16:46:17] [INFO] Waiting 90 seconds before sending the next file to Gemini...
+[2026-07-26 16:47:47] [INFO] 
+[3/24] Processing: 1388-02-14_osool_MP3_96.mp3
+[2026-07-26 16:47:47] [INFO] File is already audio: 1388-02-14_osool_MP3_96.mp3
+[2026-07-26 16:47:47] [INFO] Starting transcription: 1388-02-14_osool_MP3_96.mp3
+[2026-07-26 16:47:47] [INFO] Uploading file to Gemini API...
+[2026-07-26 16:47:47] [INFO] Detected mime type: audio/mpeg
+[2026-07-26 16:49:35] [SUCCESS] File uploaded successfully
+[2026-07-26 16:49:35] [INFO] Sending to Gemini for transcription...
+[2026-07-26 16:51:47] [SUCCESS] Transcription completed
+[2026-07-26 16:51:47] [SUCCESS] SRT file saved: F:\cursor code\AutoTranscriber-Py\output\1388-02-14_osool_MP3_96.srt
+[2026-07-26 16:51:47] [SUCCESS] Raw text file saved: F:\cursor code\AutoTranscriber-Py\output\1388-02-14_osool_MP3_96.txt
+[2026-07-26 16:51:47] [SUCCESS] ✓ Completed: 1388-02-14_osool_MP3_96
+[2026-07-26 16:51:47] [INFO] Waiting 90 seconds before sending the next file to Gemini...
+[2026-07-26 16:53:17] [INFO] 
+[4/24] Processing: Dars_1388.01.16_MP3_96.mp3
+[2026-07-26 16:53:17] [INFO] File is already audio: Dars_1388.01.16_MP3_96.mp3
+[2026-07-26 16:53:17] [INFO] Starting transcription: Dars_1388.01.16_MP3_96.mp3
+[2026-07-26 16:53:17] [INFO] Uploading file to Gemini API...
+[2026-07-26 16:53:17] [INFO] Detected mime type: audio/mpeg
+[2026-07-26 16:55:04] [SUCCESS] File uploaded successfully
+[2026-07-26 16:55:04] [INFO] Sending to Gemini for transcription...
+[2026-07-26 16:58:17] [SUCCESS] Transcription completed
+[2026-07-26 16:58:17] [SUCCESS] SRT file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1388.01.16_MP3_96.srt
+[2026-07-26 16:58:17] [SUCCESS] Raw text file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1388.01.16_MP3_96.txt
+[2026-07-26 16:58:17] [SUCCESS] ✓ Completed: Dars_1388.01.16_MP3_96
+[2026-07-26 16:58:17] [INFO] Waiting 90 seconds before sending the next file to Gemini...
+[2026-07-26 16:59:47] [INFO] 
+[5/24] Processing: Dars_1388.01.18_MP3_96.mp3
+[2026-07-26 16:59:47] [INFO] File is already audio: Dars_1388.01.18_MP3_96.mp3
+[2026-07-26 16:59:47] [INFO] Starting transcription: Dars_1388.01.18_MP3_96.mp3
+[2026-07-26 16:59:47] [INFO] Uploading file to Gemini API...
+[2026-07-26 16:59:47] [INFO] Detected mime type: audio/mpeg
+[2026-07-26 17:01:35] [SUCCESS] File uploaded successfully
+[2026-07-26 17:01:35] [INFO] Sending to Gemini for transcription...
+[2026-07-26 17:03:33] [SUCCESS] Transcription completed
+[2026-07-26 17:03:33] [SUCCESS] SRT file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1388.01.18_MP3_96.srt
+[2026-07-26 17:03:33] [SUCCESS] Raw text file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1388.01.18_MP3_96.txt
+[2026-07-26 17:03:33] [SUCCESS] ✓ Completed: Dars_1388.01.18_MP3_96
+[2026-07-26 17:03:33] [INFO] Waiting 90 seconds before sending the next file to Gemini...
+[2026-07-26 17:05:03] [INFO] 
+[6/24] Processing: Dars_1388.01.19_MP3_96.mp3
+[2026-07-26 17:05:03] [INFO] File is already audio: Dars_1388.01.19_MP3_96.mp3
+[2026-07-26 17:05:03] [INFO] Starting transcription: Dars_1388.01.19_MP3_96.mp3
+[2026-07-26 17:05:03] [INFO] Uploading file to Gemini API...
+[2026-07-26 17:05:03] [INFO] Detected mime type: audio/mpeg
+[2026-07-26 17:07:09] [SUCCESS] File uploaded successfully
+[2026-07-26 17:07:09] [INFO] Sending to Gemini for transcription...
+[2026-07-26 17:09:32] [SUCCESS] Transcription completed
+[2026-07-26 17:09:32] [SUCCESS] SRT file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1388.01.19_MP3_96.srt
+[2026-07-26 17:09:32] [SUCCESS] Raw text file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1388.01.19_MP3_96.txt
+[2026-07-26 17:09:32] [SUCCESS] ✓ Completed: Dars_1388.01.19_MP3_96
+[2026-07-26 17:09:32] [INFO] Waiting 90 seconds before sending the next file to Gemini...
+[2026-07-26 17:11:02] [INFO] 
+[7/24] Processing: Dars_1388.01.23_MP3_96.mp3
+[2026-07-26 17:11:02] [INFO] File is already audio: Dars_1388.01.23_MP3_96.mp3
+[2026-07-26 17:11:02] [INFO] Starting transcription: Dars_1388.01.23_MP3_96.mp3
+[2026-07-26 17:11:02] [INFO] Uploading file to Gemini API...
+[2026-07-26 17:11:02] [INFO] Detected mime type: audio/mpeg
+[2026-07-26 17:13:22] [SUCCESS] File uploaded successfully
+[2026-07-26 17:13:22] [INFO] Sending to Gemini for transcription...
+[2026-07-26 17:14:57] [SUCCESS] Transcription completed
+[2026-07-26 17:14:57] [SUCCESS] SRT file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1388.01.23_MP3_96.srt
+[2026-07-26 17:14:57] [SUCCESS] Raw text file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1388.01.23_MP3_96.txt
+[2026-07-26 17:14:57] [SUCCESS] ✓ Completed: Dars_1388.01.23_MP3_96
+[2026-07-26 17:14:57] [INFO] Waiting 90 seconds before sending the next file to Gemini...
+[2026-07-26 17:16:27] [INFO] 
+[8/24] Processing: Dars_1388.01.24_MP3_96.mp3
+[2026-07-26 17:16:27] [INFO] File is already audio: Dars_1388.01.24_MP3_96.mp3
+[2026-07-26 17:16:27] [INFO] Starting transcription: Dars_1388.01.24_MP3_96.mp3
+[2026-07-26 17:16:27] [INFO] Uploading file to Gemini API...
+[2026-07-26 17:16:27] [INFO] Detected mime type: audio/mpeg
+[2026-07-26 17:18:30] [ERROR] Failed to upload file to Gemini API: [WinError 10054] An existing connection was forcibly closed by the remote host
+[2026-07-26 17:18:30] [ERROR] Transcription failed: [WinError 10054] An existing connection was forcibly closed by the remote host
+[2026-07-26 17:18:30] [WARNING] Failed to transcribe (attempt 1/3), will retry...
+[2026-07-26 17:20:00] [INFO] File is already audio: Dars_1388.01.24_MP3_96.mp3
+[2026-07-26 17:20:00] [INFO] Starting transcription: Dars_1388.01.24_MP3_96.mp3
+[2026-07-26 17:20:00] [INFO] Uploading file to Gemini API...
+[2026-07-26 17:20:00] [INFO] Detected mime type: audio/mpeg
+[2026-07-26 17:20:01] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-07-26 17:20:01] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-07-26 17:20:01] [WARNING] Failed to transcribe (attempt 2/3), will retry...
+[2026-07-26 17:21:31] [INFO] File is already audio: Dars_1388.01.24_MP3_96.mp3
+[2026-07-26 17:21:31] [INFO] Starting transcription: Dars_1388.01.24_MP3_96.mp3
+[2026-07-26 17:21:31] [INFO] Uploading file to Gemini API...
+[2026-07-26 17:21:31] [INFO] Detected mime type: audio/mpeg
+[2026-07-26 17:21:31] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-07-26 17:21:31] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-07-26 17:21:31] [ERROR] Failed to transcribe after 3 attempts: Dars_1388.01.24_MP3_96.mp3
+[2026-07-26 17:21:31] [INFO] Waiting 90 seconds before sending the next file to Gemini...
+[2026-07-26 17:23:01] [INFO] 
+[9/24] Processing: Dars_1388.01.25_MP3_96.mp3
+[2026-07-26 17:23:01] [INFO] File is already audio: Dars_1388.01.25_MP3_96.mp3
+[2026-07-26 17:23:01] [INFO] Starting transcription: Dars_1388.01.25_MP3_96.mp3
+[2026-07-26 17:23:01] [INFO] Uploading file to Gemini API...
+[2026-07-26 17:23:01] [INFO] Detected mime type: audio/mpeg
+[2026-07-26 17:23:02] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-07-26 17:23:02] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-07-26 17:23:02] [WARNING] Failed to transcribe (attempt 1/3), will retry...
+[2026-07-26 17:24:32] [INFO] File is already audio: Dars_1388.01.25_MP3_96.mp3
+[2026-07-26 17:24:32] [INFO] Starting transcription: Dars_1388.01.25_MP3_96.mp3
+[2026-07-26 17:24:32] [INFO] Uploading file to Gemini API...
+[2026-07-26 17:24:32] [INFO] Detected mime type: audio/mpeg
+[2026-07-26 17:24:32] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-07-26 17:24:32] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-07-26 17:24:32] [WARNING] Failed to transcribe (attempt 2/3), will retry...
+[2026-07-26 17:26:02] [INFO] File is already audio: Dars_1388.01.25_MP3_96.mp3
+[2026-07-26 17:26:02] [INFO] Starting transcription: Dars_1388.01.25_MP3_96.mp3
+[2026-07-26 17:26:02] [INFO] Uploading file to Gemini API...
+[2026-07-26 17:26:02] [INFO] Detected mime type: audio/mpeg
+[2026-07-26 17:26:02] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-07-26 17:26:02] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-07-26 17:26:02] [ERROR] Failed to transcribe after 3 attempts: Dars_1388.01.25_MP3_96.mp3
+[2026-07-26 17:26:02] [INFO] Waiting 90 seconds before sending the next file to Gemini...
+[2026-07-26 17:27:32] [INFO] 
+[10/24] Processing: Dars_1388.01.26_MP3_96.mp3
+[2026-07-26 17:27:32] [INFO] File is already audio: Dars_1388.01.26_MP3_96.mp3
+[2026-07-26 17:27:32] [INFO] Starting transcription: Dars_1388.01.26_MP3_96.mp3
+[2026-07-26 17:27:32] [INFO] Uploading file to Gemini API...
+[2026-07-26 17:27:32] [INFO] Detected mime type: audio/mpeg
+[2026-07-26 17:27:33] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-07-26 17:27:33] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-07-26 17:27:33] [WARNING] Failed to transcribe (attempt 1/3), will retry...
+[2026-07-26 17:29:03] [INFO] File is already audio: Dars_1388.01.26_MP3_96.mp3
+[2026-07-26 17:29:03] [INFO] Starting transcription: Dars_1388.01.26_MP3_96.mp3
+[2026-07-26 17:29:03] [INFO] Uploading file to Gemini API...
+[2026-07-26 17:29:03] [INFO] Detected mime type: audio/mpeg
+[2026-07-26 17:29:03] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-07-26 17:29:03] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-07-26 17:29:03] [WARNING] Failed to transcribe (attempt 2/3), will retry...
+[2026-07-26 17:30:33] [INFO] File is already audio: Dars_1388.01.26_MP3_96.mp3
+[2026-07-26 17:30:33] [INFO] Starting transcription: Dars_1388.01.26_MP3_96.mp3
+[2026-07-26 17:30:33] [INFO] Uploading file to Gemini API...
+[2026-07-26 17:30:33] [INFO] Detected mime type: audio/mpeg
+[2026-07-26 17:30:33] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-07-26 17:30:33] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-07-26 17:30:33] [ERROR] Failed to transcribe after 3 attempts: Dars_1388.01.26_MP3_96.mp3
+[2026-07-26 17:30:33] [INFO] Waiting 90 seconds before sending the next file to Gemini...
+[2026-07-26 17:32:03] [INFO] 
+[11/24] Processing: Dars_1388.01.29(O)_MP3_96.mp3
+[2026-07-26 17:32:03] [INFO] File is already audio: Dars_1388.01.29(O)_MP3_96.mp3
+[2026-07-26 17:32:03] [INFO] Starting transcription: Dars_1388.01.29(O)_MP3_96.mp3
+[2026-07-26 17:32:03] [INFO] Uploading file to Gemini API...
+[2026-07-26 17:32:03] [INFO] Detected mime type: audio/mpeg
+[2026-07-26 17:32:04] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-07-26 17:32:04] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-07-26 17:32:04] [WARNING] Failed to transcribe (attempt 1/3), will retry...
+[2026-07-26 17:33:34] [INFO] File is already audio: Dars_1388.01.29(O)_MP3_96.mp3
+[2026-07-26 17:33:34] [INFO] Starting transcription: Dars_1388.01.29(O)_MP3_96.mp3
+[2026-07-26 17:33:34] [INFO] Uploading file to Gemini API...
+[2026-07-26 17:33:34] [INFO] Detected mime type: audio/mpeg
+[2026-07-26 17:33:34] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-07-26 17:33:34] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-07-26 17:33:34] [WARNING] Failed to transcribe (attempt 2/3), will retry...
+[2026-07-26 17:35:04] [INFO] File is already audio: Dars_1388.01.29(O)_MP3_96.mp3
+[2026-07-26 17:35:04] [INFO] Starting transcription: Dars_1388.01.29(O)_MP3_96.mp3
+[2026-07-26 17:35:04] [INFO] Uploading file to Gemini API...
+[2026-07-26 17:35:04] [INFO] Detected mime type: audio/mpeg
+[2026-07-26 17:35:04] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-07-26 17:35:04] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-07-26 17:35:04] [ERROR] Failed to transcribe after 3 attempts: Dars_1388.01.29(O)_MP3_96.mp3
+[2026-07-26 17:35:04] [INFO] Waiting 90 seconds before sending the next file to Gemini...
+[2026-07-26 17:36:34] [INFO] 
+[12/24] Processing: Dars_1388.01.31(O)_MP3_96.mp3
+[2026-07-26 17:36:34] [INFO] File is already audio: Dars_1388.01.31(O)_MP3_96.mp3
+[2026-07-26 17:36:34] [INFO] Starting transcription: Dars_1388.01.31(O)_MP3_96.mp3
+[2026-07-26 17:36:34] [INFO] Uploading file to Gemini API...
+[2026-07-26 17:36:34] [INFO] Detected mime type: audio/mpeg
+[2026-07-26 17:36:35] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-07-26 17:36:35] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-07-26 17:36:35] [WARNING] Failed to transcribe (attempt 1/3), will retry...
+[2026-07-26 17:38:05] [INFO] File is already audio: Dars_1388.01.31(O)_MP3_96.mp3
+[2026-07-26 17:38:05] [INFO] Starting transcription: Dars_1388.01.31(O)_MP3_96.mp3
+[2026-07-26 17:38:05] [INFO] Uploading file to Gemini API...
+[2026-07-26 17:38:05] [INFO] Detected mime type: audio/mpeg
+[2026-07-26 17:38:05] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-07-26 17:38:05] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-07-26 17:38:05] [WARNING] Failed to transcribe (attempt 2/3), will retry...
+[2026-07-26 17:39:35] [INFO] File is already audio: Dars_1388.01.31(O)_MP3_96.mp3
+[2026-07-26 17:39:35] [INFO] Starting transcription: Dars_1388.01.31(O)_MP3_96.mp3
+[2026-07-26 17:39:35] [INFO] Uploading file to Gemini API...
+[2026-07-26 17:39:35] [INFO] Detected mime type: audio/mpeg
+[2026-07-26 17:39:36] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-07-26 17:39:36] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-07-26 17:39:36] [ERROR] Failed to transcribe after 3 attempts: Dars_1388.01.31(O)_MP3_96.mp3
+[2026-07-26 17:39:36] [INFO] Waiting 90 seconds before sending the next file to Gemini...
+[2026-07-26 17:41:06] [INFO] 
+[13/24] Processing: Dars_1388.02..15(O)_MP3_96.mp3
+[2026-07-26 17:41:06] [INFO] File is already audio: Dars_1388.02..15(O)_MP3_96.mp3
+[2026-07-26 17:41:06] [INFO] Starting transcription: Dars_1388.02..15(O)_MP3_96.mp3
+[2026-07-26 17:41:06] [INFO] Uploading file to Gemini API...
+[2026-07-26 17:41:06] [INFO] Detected mime type: audio/mpeg
+[2026-07-26 17:41:06] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-07-26 17:41:06] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-07-26 17:41:06] [WARNING] Failed to transcribe (attempt 1/3), will retry...
+[2026-07-26 17:42:36] [INFO] File is already audio: Dars_1388.02..15(O)_MP3_96.mp3
+[2026-07-26 17:42:36] [INFO] Starting transcription: Dars_1388.02..15(O)_MP3_96.mp3
+[2026-07-26 17:42:36] [INFO] Uploading file to Gemini API...
+[2026-07-26 17:42:36] [INFO] Detected mime type: audio/mpeg
+[2026-07-26 17:42:36] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-07-26 17:42:36] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-07-26 17:42:36] [WARNING] Failed to transcribe (attempt 2/3), will retry...
+[2026-07-26 17:44:06] [INFO] File is already audio: Dars_1388.02..15(O)_MP3_96.mp3
+[2026-07-26 17:44:06] [INFO] Starting transcription: Dars_1388.02..15(O)_MP3_96.mp3
+[2026-07-26 17:44:06] [INFO] Uploading file to Gemini API...
+[2026-07-26 17:44:06] [INFO] Detected mime type: audio/mpeg
+[2026-07-26 17:44:07] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-07-26 17:44:07] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-07-26 17:44:07] [ERROR] Failed to transcribe after 3 attempts: Dars_1388.02..15(O)_MP3_96.mp3
+[2026-07-26 17:44:07] [INFO] Waiting 90 seconds before sending the next file to Gemini...
+[2026-07-26 17:45:37] [INFO] 
+[14/24] Processing: Dars_1388.02.01_MP3_96.mp3
+[2026-07-26 17:45:37] [INFO] File is already audio: Dars_1388.02.01_MP3_96.mp3
+[2026-07-26 17:45:37] [INFO] Starting transcription: Dars_1388.02.01_MP3_96.mp3
+[2026-07-26 17:45:37] [INFO] Uploading file to Gemini API...
+[2026-07-26 17:45:37] [INFO] Detected mime type: audio/mpeg
+[2026-07-26 17:45:37] [ERROR] Failed to upload file to Gemini API: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-07-26 17:45:37] [ERROR] Transcription failed: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+[2026-07-26 17:45:37] [WARNING] Failed to transcribe (attempt 1/3), will retry...
+[2026-07-26 17:47:07] [INFO] File is already audio: Dars_1388.02.01_MP3_96.mp3
+[2026-07-26 17:47:07] [INFO] Starting transcription: Dars_1388.02.01_MP3_96.mp3
+[2026-07-26 17:47:07] [INFO] Uploading file to Gemini API...
+[2026-07-26 17:47:07] [INFO] Detected mime type: audio/mpeg
+[2026-07-26 17:49:05] [SUCCESS] File uploaded successfully
+[2026-07-26 17:49:05] [INFO] Sending to Gemini for transcription...
+[2026-07-26 17:50:18] [SUCCESS] Transcription completed
+[2026-07-26 17:50:18] [SUCCESS] SRT file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1388.02.01_MP3_96.srt
+[2026-07-26 17:50:18] [SUCCESS] Raw text file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1388.02.01_MP3_96.txt
+[2026-07-26 17:50:18] [SUCCESS] ✓ Completed: Dars_1388.02.01_MP3_96
+[2026-07-26 17:50:18] [INFO] Waiting 90 seconds before sending the next file to Gemini...
+[2026-07-26 17:51:48] [INFO] 
+[15/24] Processing: Dars_1388.02.02_MP3_96.mp3
+[2026-07-26 17:51:48] [INFO] File is already audio: Dars_1388.02.02_MP3_96.mp3
+[2026-07-26 17:51:48] [INFO] Starting transcription: Dars_1388.02.02_MP3_96.mp3
+[2026-07-26 17:51:48] [INFO] Uploading file to Gemini API...
+[2026-07-26 17:51:48] [INFO] Detected mime type: audio/mpeg
+[2026-07-26 17:53:36] [SUCCESS] File uploaded successfully
+[2026-07-26 17:53:36] [INFO] Sending to Gemini for transcription...
+[2026-07-26 17:57:45] [SUCCESS] Transcription completed
+[2026-07-26 17:57:45] [SUCCESS] SRT file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1388.02.02_MP3_96.srt
+[2026-07-26 17:57:45] [SUCCESS] Raw text file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1388.02.02_MP3_96.txt
+[2026-07-26 17:57:45] [SUCCESS] ✓ Completed: Dars_1388.02.02_MP3_96
+[2026-07-26 17:57:45] [INFO] Waiting 90 seconds before sending the next file to Gemini...
+[2026-07-26 17:59:15] [INFO] 
+[16/24] Processing: Dars_1388.02.05(O)_MP3_96.mp3
+[2026-07-26 17:59:15] [INFO] File is already audio: Dars_1388.02.05(O)_MP3_96.mp3
+[2026-07-26 17:59:15] [INFO] Starting transcription: Dars_1388.02.05(O)_MP3_96.mp3
+[2026-07-26 17:59:15] [INFO] Uploading file to Gemini API...
+[2026-07-26 17:59:15] [INFO] Detected mime type: audio/mpeg
+[2026-07-26 18:01:13] [SUCCESS] File uploaded successfully
+[2026-07-26 18:01:13] [INFO] Sending to Gemini for transcription...
+[2026-07-26 18:02:48] [SUCCESS] Transcription completed
+[2026-07-26 18:02:48] [SUCCESS] SRT file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1388.02.05(O)_MP3_96.srt
+[2026-07-26 18:02:48] [SUCCESS] Raw text file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1388.02.05(O)_MP3_96.txt
+[2026-07-26 18:02:48] [SUCCESS] ✓ Completed: Dars_1388.02.05(O)_MP3_96
+[2026-07-26 18:02:48] [INFO] Waiting 90 seconds before sending the next file to Gemini...
+[2026-07-26 18:04:18] [INFO] 
+[17/24] Processing: Dars_1388.02.06_MP3_96.mp3
+[2026-07-26 18:04:18] [INFO] File is already audio: Dars_1388.02.06_MP3_96.mp3
+[2026-07-26 18:04:18] [INFO] Starting transcription: Dars_1388.02.06_MP3_96.mp3
+[2026-07-26 18:04:18] [INFO] Uploading file to Gemini API...
+[2026-07-26 18:04:18] [INFO] Detected mime type: audio/mpeg
+[2026-07-26 18:05:57] [SUCCESS] File uploaded successfully
+[2026-07-26 18:05:57] [INFO] Sending to Gemini for transcription...
+[2026-07-26 18:09:51] [SUCCESS] Transcription completed
+[2026-07-26 18:09:51] [SUCCESS] SRT file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1388.02.06_MP3_96.srt
+[2026-07-26 18:09:51] [SUCCESS] Raw text file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1388.02.06_MP3_96.txt
+[2026-07-26 18:09:51] [SUCCESS] ✓ Completed: Dars_1388.02.06_MP3_96
+[2026-07-26 18:09:51] [INFO] Waiting 90 seconds before sending the next file to Gemini...
+[2026-07-26 18:11:21] [INFO] 
+[18/24] Processing: Dars_1388.02.07(O)_MP3_96.mp3
+[2026-07-26 18:11:21] [INFO] File is already audio: Dars_1388.02.07(O)_MP3_96.mp3
+[2026-07-26 18:11:21] [INFO] Starting transcription: Dars_1388.02.07(O)_MP3_96.mp3
+[2026-07-26 18:11:21] [INFO] Uploading file to Gemini API...
+[2026-07-26 18:11:21] [INFO] Detected mime type: audio/mpeg
+[2026-07-26 18:13:42] [SUCCESS] File uploaded successfully
+[2026-07-26 18:13:42] [INFO] Sending to Gemini for transcription...
+[2026-07-26 18:17:36] [SUCCESS] Transcription completed
+[2026-07-26 18:17:36] [SUCCESS] SRT file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1388.02.07(O)_MP3_96.srt
+[2026-07-26 18:17:36] [SUCCESS] Raw text file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1388.02.07(O)_MP3_96.txt
+[2026-07-26 18:17:36] [SUCCESS] ✓ Completed: Dars_1388.02.07(O)_MP3_96
+[2026-07-26 18:17:36] [INFO] Waiting 90 seconds before sending the next file to Gemini...
+[2026-07-26 18:19:06] [INFO] 
+[19/24] Processing: Dars_1388.02.08(O)_MP3_96.mp3
+[2026-07-26 18:19:06] [INFO] File is already audio: Dars_1388.02.08(O)_MP3_96.mp3
+[2026-07-26 18:19:06] [INFO] Starting transcription: Dars_1388.02.08(O)_MP3_96.mp3
+[2026-07-26 18:19:06] [INFO] Uploading file to Gemini API...
+[2026-07-26 18:19:06] [INFO] Detected mime type: audio/mpeg
+[2026-07-26 18:20:51] [SUCCESS] File uploaded successfully
+[2026-07-26 18:20:51] [INFO] Sending to Gemini for transcription...
+[2026-07-26 18:20:52] [WARNING] Rate limit detected: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please 
+[2026-07-26 18:20:52] [INFO] Switched to API key #2 (of 4)
+[2026-07-26 18:20:54] [WARNING] Switched to next API key. Retrying in 5s...
+[2026-07-26 18:22:44] [SUCCESS] File uploaded successfully
+[2026-07-26 18:22:44] [INFO] Sending to Gemini for transcription...
+[2026-07-26 18:27:52] [SUCCESS] Transcription completed
+[2026-07-26 18:27:52] [SUCCESS] SRT file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1388.02.08(O)_MP3_96.srt
+[2026-07-26 18:27:52] [SUCCESS] Raw text file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1388.02.08(O)_MP3_96.txt
+[2026-07-26 18:27:52] [SUCCESS] ✓ Completed: Dars_1388.02.08(O)_MP3_96
+[2026-07-26 18:27:52] [INFO] Waiting 90 seconds before sending the next file to Gemini...
+[2026-07-26 18:29:22] [INFO] 
+[20/24] Processing: Dars_1388.02.09(O)_MP3_96.mp3
+[2026-07-26 18:29:22] [INFO] File is already audio: Dars_1388.02.09(O)_MP3_96.mp3
+[2026-07-26 18:29:22] [INFO] Starting transcription: Dars_1388.02.09(O)_MP3_96.mp3
+[2026-07-26 18:29:22] [INFO] Uploading file to Gemini API...
+[2026-07-26 18:29:22] [INFO] Detected mime type: audio/mpeg
+[2026-07-26 18:31:15] [SUCCESS] File uploaded successfully
+[2026-07-26 18:31:15] [INFO] Sending to Gemini for transcription...
+[2026-07-26 18:33:52] [SUCCESS] Transcription completed
+[2026-07-26 18:33:52] [SUCCESS] SRT file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1388.02.09(O)_MP3_96.srt
+[2026-07-26 18:33:52] [SUCCESS] Raw text file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1388.02.09(O)_MP3_96.txt
+[2026-07-26 18:33:52] [SUCCESS] ✓ Completed: Dars_1388.02.09(O)_MP3_96
+[2026-07-26 18:33:52] [INFO] Waiting 90 seconds before sending the next file to Gemini...
+[2026-07-26 18:35:22] [INFO] 
+[21/24] Processing: Dars_1388.02.16(O)_MP3_96.mp3
+[2026-07-26 18:35:22] [INFO] File is already audio: Dars_1388.02.16(O)_MP3_96.mp3
+[2026-07-26 18:35:22] [INFO] Starting transcription: Dars_1388.02.16(O)_MP3_96.mp3
+[2026-07-26 18:35:22] [INFO] Uploading file to Gemini API...
+[2026-07-26 18:35:22] [INFO] Detected mime type: audio/mpeg
+[2026-07-26 18:37:31] [SUCCESS] File uploaded successfully
+[2026-07-26 18:37:31] [INFO] Sending to Gemini for transcription...
+[2026-07-26 18:41:06] [SUCCESS] Transcription completed
+[2026-07-26 18:41:06] [SUCCESS] SRT file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1388.02.16(O)_MP3_96.srt
+[2026-07-26 18:41:06] [SUCCESS] Raw text file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1388.02.16(O)_MP3_96.txt
+[2026-07-26 18:41:06] [SUCCESS] ✓ Completed: Dars_1388.02.16(O)_MP3_96
+[2026-07-26 18:41:06] [INFO] Waiting 90 seconds before sending the next file to Gemini...
+[2026-07-26 18:42:36] [INFO] 
+[22/24] Processing: Dars_1388.02.21(O)_MP3_96.mp3
+[2026-07-26 18:42:36] [INFO] File is already audio: Dars_1388.02.21(O)_MP3_96.mp3
+[2026-07-26 18:42:36] [INFO] Starting transcription: Dars_1388.02.21(O)_MP3_96.mp3
+[2026-07-26 18:42:36] [INFO] Uploading file to Gemini API...
+[2026-07-26 18:42:36] [INFO] Detected mime type: audio/mpeg
+[2026-07-26 18:43:29] [ERROR] Failed to upload file to Gemini API: [WinError 10054] An existing connection was forcibly closed by the remote host
+[2026-07-26 18:43:29] [ERROR] Transcription failed: [WinError 10054] An existing connection was forcibly closed by the remote host
+[2026-07-26 18:43:29] [WARNING] Failed to transcribe (attempt 1/3), will retry...
+[2026-07-26 18:44:59] [INFO] File is already audio: Dars_1388.02.21(O)_MP3_96.mp3
+[2026-07-26 18:44:59] [INFO] Starting transcription: Dars_1388.02.21(O)_MP3_96.mp3
+[2026-07-26 18:44:59] [INFO] Uploading file to Gemini API...
+[2026-07-26 18:44:59] [INFO] Detected mime type: audio/mpeg
+[2026-07-26 18:46:52] [SUCCESS] File uploaded successfully
+[2026-07-26 18:46:52] [INFO] Sending to Gemini for transcription...
+[2026-07-26 18:48:44] [SUCCESS] Transcription completed
+[2026-07-26 18:48:44] [SUCCESS] SRT file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1388.02.21(O)_MP3_96.srt
+[2026-07-26 18:48:44] [SUCCESS] Raw text file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1388.02.21(O)_MP3_96.txt
+[2026-07-26 18:48:44] [SUCCESS] ✓ Completed: Dars_1388.02.21(O)_MP3_96
+[2026-07-26 18:48:44] [INFO] Waiting 90 seconds before sending the next file to Gemini...
+[2026-07-26 18:50:14] [INFO] 
+[23/24] Processing: Dars_1388.02.22(O)_MP3_96.mp3
+[2026-07-26 18:50:14] [INFO] File is already audio: Dars_1388.02.22(O)_MP3_96.mp3
+[2026-07-26 18:50:14] [INFO] Starting transcription: Dars_1388.02.22(O)_MP3_96.mp3
+[2026-07-26 18:50:14] [INFO] Uploading file to Gemini API...
+[2026-07-26 18:50:14] [INFO] Detected mime type: audio/mpeg
+[2026-07-26 18:52:39] [SUCCESS] File uploaded successfully
+[2026-07-26 18:52:39] [INFO] Sending to Gemini for transcription...
+[2026-07-26 18:54:44] [SUCCESS] Transcription completed
+[2026-07-26 18:54:44] [SUCCESS] SRT file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1388.02.22(O)_MP3_96.srt
+[2026-07-26 18:54:44] [SUCCESS] Raw text file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1388.02.22(O)_MP3_96.txt
+[2026-07-26 18:54:44] [SUCCESS] ✓ Completed: Dars_1388.02.22(O)_MP3_96
+[2026-07-26 18:54:44] [INFO] Waiting 90 seconds before sending the next file to Gemini...
+[2026-07-26 18:56:14] [INFO] 
+[24/24] Processing: Dars_1388.02.23(O)_MP3_96.mp3
+[2026-07-26 18:56:14] [INFO] File is already audio: Dars_1388.02.23(O)_MP3_96.mp3
+[2026-07-26 18:56:14] [INFO] Starting transcription: Dars_1388.02.23(O)_MP3_96.mp3
+[2026-07-26 18:56:14] [INFO] Uploading file to Gemini API...
+[2026-07-26 18:56:14] [INFO] Detected mime type: audio/mpeg
+[2026-07-26 18:58:26] [SUCCESS] File uploaded successfully
+[2026-07-26 18:58:26] [INFO] Sending to Gemini for transcription...
+[2026-07-26 19:00:14] [SUCCESS] Transcription completed
+[2026-07-26 19:00:14] [SUCCESS] SRT file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1388.02.23(O)_MP3_96.srt
+[2026-07-26 19:00:14] [SUCCESS] Raw text file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1388.02.23(O)_MP3_96.txt
+[2026-07-26 19:00:14] [SUCCESS] ✓ Completed: Dars_1388.02.23(O)_MP3_96
+[2026-07-26 19:00:14] [INFO] 
+==================================================
+[2026-07-26 19:00:14] [INFO] Waiting 120 seconds before retrying 6 failed file(s)...
+[2026-07-26 19:00:14] [INFO] ==================================================
+[2026-07-26 19:02:14] [INFO] 
+[RETRY 1/6] Processing: Dars_1388.01.24_MP3_96.mp3
+[2026-07-26 19:02:14] [INFO] File is already audio: Dars_1388.01.24_MP3_96.mp3
+[2026-07-26 19:02:14] [INFO] Starting transcription: Dars_1388.01.24_MP3_96.mp3
+[2026-07-26 19:02:14] [INFO] Uploading file to Gemini API...
+[2026-07-26 19:02:14] [INFO] Detected mime type: audio/mpeg
+[2026-07-26 19:04:49] [SUCCESS] File uploaded successfully
+[2026-07-26 19:04:49] [INFO] Sending to Gemini for transcription...
+[2026-07-26 19:06:32] [SUCCESS] Transcription completed
+[2026-07-26 19:06:32] [SUCCESS] SRT file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1388.01.24_MP3_96.srt
+[2026-07-26 19:06:32] [SUCCESS] Raw text file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1388.01.24_MP3_96.txt
+[2026-07-26 19:06:32] [SUCCESS] ✓ Completed: Dars_1388.01.24_MP3_96
+[2026-07-26 19:06:32] [INFO] Waiting 90 seconds before sending the next retry file to Gemini...
+[2026-07-26 19:08:02] [INFO] 
+[RETRY 2/6] Processing: Dars_1388.01.25_MP3_96.mp3
+[2026-07-26 19:08:02] [INFO] File is already audio: Dars_1388.01.25_MP3_96.mp3
+[2026-07-26 19:08:02] [INFO] Starting transcription: Dars_1388.01.25_MP3_96.mp3
+[2026-07-26 19:08:02] [INFO] Uploading file to Gemini API...
+[2026-07-26 19:08:02] [INFO] Detected mime type: audio/mpeg
+[2026-07-26 19:10:04] [SUCCESS] File uploaded successfully
+[2026-07-26 19:10:04] [INFO] Sending to Gemini for transcription...
+[2026-07-26 19:11:33] [SUCCESS] Transcription completed
+[2026-07-26 19:11:33] [SUCCESS] SRT file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1388.01.25_MP3_96.srt
+[2026-07-26 19:11:33] [SUCCESS] Raw text file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1388.01.25_MP3_96.txt
+[2026-07-26 19:11:33] [SUCCESS] ✓ Completed: Dars_1388.01.25_MP3_96
+[2026-07-26 19:11:33] [INFO] Waiting 90 seconds before sending the next retry file to Gemini...
+[2026-07-26 19:13:03] [INFO] 
+[RETRY 3/6] Processing: Dars_1388.01.26_MP3_96.mp3
+[2026-07-26 19:13:03] [INFO] File is already audio: Dars_1388.01.26_MP3_96.mp3
+[2026-07-26 19:13:03] [INFO] Starting transcription: Dars_1388.01.26_MP3_96.mp3
+[2026-07-26 19:13:03] [INFO] Uploading file to Gemini API...
+[2026-07-26 19:13:03] [INFO] Detected mime type: audio/mpeg
+[2026-07-26 19:15:25] [SUCCESS] File uploaded successfully
+[2026-07-26 19:15:25] [INFO] Sending to Gemini for transcription...
+[2026-07-26 19:18:08] [SUCCESS] Transcription completed
+[2026-07-26 19:18:08] [SUCCESS] SRT file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1388.01.26_MP3_96.srt
+[2026-07-26 19:18:08] [SUCCESS] Raw text file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1388.01.26_MP3_96.txt
+[2026-07-26 19:18:08] [SUCCESS] ✓ Completed: Dars_1388.01.26_MP3_96
+[2026-07-26 19:18:08] [INFO] Waiting 90 seconds before sending the next retry file to Gemini...
+[2026-07-26 19:19:38] [INFO] 
+[RETRY 4/6] Processing: Dars_1388.01.29(O)_MP3_96.mp3
+[2026-07-26 19:19:38] [INFO] File is already audio: Dars_1388.01.29(O)_MP3_96.mp3
+[2026-07-26 19:19:38] [INFO] Starting transcription: Dars_1388.01.29(O)_MP3_96.mp3
+[2026-07-26 19:19:38] [INFO] Uploading file to Gemini API...
+[2026-07-26 19:19:38] [INFO] Detected mime type: audio/mpeg
+[2026-07-26 19:21:49] [SUCCESS] File uploaded successfully
+[2026-07-26 19:21:49] [INFO] Sending to Gemini for transcription...
+[2026-07-26 19:23:20] [SUCCESS] Transcription completed
+[2026-07-26 19:23:20] [SUCCESS] SRT file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1388.01.29(O)_MP3_96.srt
+[2026-07-26 19:23:20] [SUCCESS] Raw text file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1388.01.29(O)_MP3_96.txt
+[2026-07-26 19:23:20] [SUCCESS] ✓ Completed: Dars_1388.01.29(O)_MP3_96
+[2026-07-26 19:23:20] [INFO] Waiting 90 seconds before sending the next retry file to Gemini...
+[2026-07-26 19:24:50] [INFO] 
+[RETRY 5/6] Processing: Dars_1388.01.31(O)_MP3_96.mp3
+[2026-07-26 19:24:50] [INFO] File is already audio: Dars_1388.01.31(O)_MP3_96.mp3
+[2026-07-26 19:24:50] [INFO] Starting transcription: Dars_1388.01.31(O)_MP3_96.mp3
+[2026-07-26 19:24:50] [INFO] Uploading file to Gemini API...
+[2026-07-26 19:24:50] [INFO] Detected mime type: audio/mpeg
+[2026-07-26 19:27:13] [SUCCESS] File uploaded successfully
+[2026-07-26 19:27:13] [INFO] Sending to Gemini for transcription...
+[2026-07-26 19:32:43] [SUCCESS] Transcription completed
+[2026-07-26 19:32:43] [SUCCESS] SRT file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1388.01.31(O)_MP3_96.srt
+[2026-07-26 19:32:43] [SUCCESS] Raw text file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1388.01.31(O)_MP3_96.txt
+[2026-07-26 19:32:43] [SUCCESS] ✓ Completed: Dars_1388.01.31(O)_MP3_96
+[2026-07-26 19:32:43] [INFO] Waiting 90 seconds before sending the next retry file to Gemini...
+[2026-07-26 19:34:13] [INFO] 
+[RETRY 6/6] Processing: Dars_1388.02..15(O)_MP3_96.mp3
+[2026-07-26 19:34:13] [INFO] File is already audio: Dars_1388.02..15(O)_MP3_96.mp3
+[2026-07-26 19:34:13] [INFO] Starting transcription: Dars_1388.02..15(O)_MP3_96.mp3
+[2026-07-26 19:34:13] [INFO] Uploading file to Gemini API...
+[2026-07-26 19:34:13] [INFO] Detected mime type: audio/mpeg
+[2026-07-26 19:36:43] [SUCCESS] File uploaded successfully
+[2026-07-26 19:36:43] [INFO] Sending to Gemini for transcription...
+[2026-07-26 19:39:21] [SUCCESS] Transcription completed
+[2026-07-26 19:39:21] [SUCCESS] SRT file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1388.02..15(O)_MP3_96.srt
+[2026-07-26 19:39:21] [SUCCESS] Raw text file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1388.02..15(O)_MP3_96.txt
+[2026-07-26 19:39:21] [SUCCESS] ✓ Completed: Dars_1388.02..15(O)_MP3_96
+[2026-07-26 19:39:21] [INFO] 
+Retry Summary: 6 file(s) recovered
+[2026-07-26 19:39:21] [INFO] 
+==================================================
+[2026-07-26 19:39:21] [INFO] BATCH PROCESSING COMPLETE
+[2026-07-26 19:39:21] [INFO] ✓ Successful: 24
+[2026-07-26 19:39:21] [INFO] ✗ Failed: 0
+[2026-07-26 19:39:21] [INFO] 📁 Output folder: F:\cursor code\AutoTranscriber-Py\output
+[2026-07-26 19:39:21] [INFO] ==================================================
+[2026-07-26 19:39:21] [INFO] 
+==================================================
+[2026-07-26 19:44:15] [WARNING] Tkinter not available: Can't find a usable init.tcl in the following directories: 
+    C:/Users/Tadvin/AppData/Local/Programs/Python/Python313/lib/tcl8.6 C:/Users/Tadvin/AppData/Local/Programs/Python/lib/tcl8.6 C:/Users/Tadvin/AppData/Local/Programs/lib/tcl8.6 C:/Users/Tadvin/AppData/Local/Programs/Python/library C:/Users/Tadvin/AppData/Local/Programs/library C:/Users/Tadvin/AppData/Local/Programs/tcl8.6.14/library C:/Users/Tadvin/AppData/Local/tcl8.6.14/library
+
+
+
+This probably means that Tcl wasn't installed properly.
+
+[2026-07-26 19:44:15] [INFO] 
+=== Console File Selection ===
+[2026-07-26 19:44:15] [INFO] Enter file or folder paths (one per line, empty line to finish):
+[2026-07-26 19:44:36] [INFO] ==================================================
+[2026-07-26 19:44:36] [INFO] Starting batch processing: 55 files
+[2026-07-26 19:44:36] [INFO] API Keys Available: API Key 2/4 (working: 4)
+[2026-07-26 19:44:36] [INFO] ==================================================
+[2026-07-26 19:44:36] [INFO] 
+[1/55] Processing: Dars_1387.08.05_MP3_96.mp3
+[2026-07-26 19:44:36] [INFO] File is already audio: Dars_1387.08.05_MP3_96.mp3
+[2026-07-26 19:44:36] [INFO] Starting transcription: Dars_1387.08.05_MP3_96.mp3
+[2026-07-26 19:44:36] [INFO] Uploading file to Gemini API...
+[2026-07-26 19:44:36] [INFO] Detected mime type: audio/mpeg
+[2026-07-26 19:45:50] [SUCCESS] File uploaded successfully
+[2026-07-26 19:45:50] [INFO] Sending to Gemini for transcription...
+[2026-07-26 19:47:19] [SUCCESS] Transcription completed
+[2026-07-26 19:47:19] [SUCCESS] SRT file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1387.08.05_MP3_96.srt
+[2026-07-26 19:47:19] [SUCCESS] Raw text file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1387.08.05_MP3_96.txt
+[2026-07-26 19:47:19] [SUCCESS] ✓ Completed: Dars_1387.08.05_MP3_96
+[2026-07-26 19:47:19] [INFO] Waiting 90 seconds before sending the next file to Gemini...
+[2026-07-26 19:48:49] [INFO] 
+[2/55] Processing: Dars_1387.08.06_MP3_96.mp3
+[2026-07-26 19:48:49] [INFO] File is already audio: Dars_1387.08.06_MP3_96.mp3
+[2026-07-26 19:48:49] [INFO] Starting transcription: Dars_1387.08.06_MP3_96.mp3
+[2026-07-26 19:48:49] [INFO] Uploading file to Gemini API...
+[2026-07-26 19:48:49] [INFO] Detected mime type: audio/mpeg
+[2026-07-26 19:50:58] [SUCCESS] File uploaded successfully
+[2026-07-26 19:50:58] [INFO] Sending to Gemini for transcription...
+[2026-07-26 19:51:34] [SUCCESS] Transcription completed
+[2026-07-26 19:51:34] [SUCCESS] SRT file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1387.08.06_MP3_96.srt
+[2026-07-26 19:51:34] [SUCCESS] Raw text file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1387.08.06_MP3_96.txt
+[2026-07-26 19:51:34] [SUCCESS] ✓ Completed: Dars_1387.08.06_MP3_96
+[2026-07-26 19:51:34] [INFO] Waiting 90 seconds before sending the next file to Gemini...
+[2026-07-26 19:53:04] [INFO] 
+[3/55] Processing: Dars_1387.08.07_MP3_96.mp3
+[2026-07-26 19:53:04] [INFO] File is already audio: Dars_1387.08.07_MP3_96.mp3
+[2026-07-26 19:53:04] [INFO] Starting transcription: Dars_1387.08.07_MP3_96.mp3
+[2026-07-26 19:53:04] [INFO] Uploading file to Gemini API...
+[2026-07-26 19:53:04] [INFO] Detected mime type: audio/mpeg
+[2026-07-26 19:54:43] [SUCCESS] File uploaded successfully
+[2026-07-26 19:54:43] [INFO] Sending to Gemini for transcription...
+[2026-07-26 19:56:20] [SUCCESS] Transcription completed
+[2026-07-26 19:56:20] [SUCCESS] SRT file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1387.08.07_MP3_96.srt
+[2026-07-26 19:56:20] [SUCCESS] Raw text file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1387.08.07_MP3_96.txt
+[2026-07-26 19:56:20] [SUCCESS] ✓ Completed: Dars_1387.08.07_MP3_96
+[2026-07-26 19:56:20] [INFO] Waiting 90 seconds before sending the next file to Gemini...
+[2026-07-26 19:57:50] [INFO] 
+[4/55] Processing: Dars_1387.08.08_MP3_96.mp3
+[2026-07-26 19:57:50] [INFO] File is already audio: Dars_1387.08.08_MP3_96.mp3
+[2026-07-26 19:57:50] [INFO] Starting transcription: Dars_1387.08.08_MP3_96.mp3
+[2026-07-26 19:57:50] [INFO] Uploading file to Gemini API...
+[2026-07-26 19:57:50] [INFO] Detected mime type: audio/mpeg
+[2026-07-26 19:59:38] [SUCCESS] File uploaded successfully
+[2026-07-26 19:59:38] [INFO] Sending to Gemini for transcription...
+[2026-07-26 20:00:53] [SUCCESS] Transcription completed
+[2026-07-26 20:00:53] [SUCCESS] SRT file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1387.08.08_MP3_96.srt
+[2026-07-26 20:00:53] [SUCCESS] Raw text file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1387.08.08_MP3_96.txt
+[2026-07-26 20:00:53] [SUCCESS] ✓ Completed: Dars_1387.08.08_MP3_96
+[2026-07-26 20:00:53] [INFO] Waiting 90 seconds before sending the next file to Gemini...
+[2026-07-26 20:02:23] [INFO] 
+[5/55] Processing: Dars_1387.08.11_MP3_96.mp3
+[2026-07-26 20:02:23] [INFO] File is already audio: Dars_1387.08.11_MP3_96.mp3
+[2026-07-26 20:02:23] [INFO] Starting transcription: Dars_1387.08.11_MP3_96.mp3
+[2026-07-26 20:02:23] [INFO] Uploading file to Gemini API...
+[2026-07-26 20:02:23] [INFO] Detected mime type: audio/mpeg
+[2026-07-26 20:04:12] [SUCCESS] File uploaded successfully
+[2026-07-26 20:04:12] [INFO] Sending to Gemini for transcription...
+[2026-07-26 20:07:51] [SUCCESS] Transcription completed
+[2026-07-26 20:07:51] [SUCCESS] SRT file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1387.08.11_MP3_96.srt
+[2026-07-26 20:07:51] [SUCCESS] Raw text file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1387.08.11_MP3_96.txt
+[2026-07-26 20:07:51] [SUCCESS] ✓ Completed: Dars_1387.08.11_MP3_96
+[2026-07-26 20:07:51] [INFO] Waiting 90 seconds before sending the next file to Gemini...
+[2026-07-26 20:09:21] [INFO] 
+[6/55] Processing: Dars_1387.08.12_MP3_96.mp3
+[2026-07-26 20:09:21] [INFO] File is already audio: Dars_1387.08.12_MP3_96.mp3
+[2026-07-26 20:09:21] [INFO] Starting transcription: Dars_1387.08.12_MP3_96.mp3
+[2026-07-26 20:09:21] [INFO] Uploading file to Gemini API...
+[2026-07-26 20:09:21] [INFO] Detected mime type: audio/mpeg
+[2026-07-26 20:10:47] [SUCCESS] File uploaded successfully
+[2026-07-26 20:10:47] [INFO] Sending to Gemini for transcription...
+[2026-07-26 20:12:42] [SUCCESS] Transcription completed
+[2026-07-26 20:12:42] [SUCCESS] SRT file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1387.08.12_MP3_96.srt
+[2026-07-26 20:12:42] [SUCCESS] Raw text file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1387.08.12_MP3_96.txt
+[2026-07-26 20:12:42] [SUCCESS] ✓ Completed: Dars_1387.08.12_MP3_96
+[2026-07-26 20:12:42] [INFO] Waiting 90 seconds before sending the next file to Gemini...
+[2026-07-26 20:14:12] [INFO] 
+[7/55] Processing: Dars_1387.08.13_MP3_96.mp3
+[2026-07-26 20:14:12] [INFO] File is already audio: Dars_1387.08.13_MP3_96.mp3
+[2026-07-26 20:14:12] [INFO] Starting transcription: Dars_1387.08.13_MP3_96.mp3
+[2026-07-26 20:14:12] [INFO] Uploading file to Gemini API...
+[2026-07-26 20:14:12] [INFO] Detected mime type: audio/mpeg
+[2026-07-26 20:15:31] [SUCCESS] File uploaded successfully
+[2026-07-26 20:15:31] [INFO] Sending to Gemini for transcription...
+[2026-07-26 20:16:52] [SUCCESS] Transcription completed
+[2026-07-26 20:16:52] [SUCCESS] SRT file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1387.08.13_MP3_96.srt
+[2026-07-26 20:16:52] [SUCCESS] Raw text file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1387.08.13_MP3_96.txt
+[2026-07-26 20:16:52] [SUCCESS] ✓ Completed: Dars_1387.08.13_MP3_96
+[2026-07-26 20:16:52] [INFO] Waiting 90 seconds before sending the next file to Gemini...
+[2026-07-26 20:18:22] [INFO] 
+[8/55] Processing: Dars_1387.08.14_MP3_96.mp3
+[2026-07-26 20:18:22] [INFO] File is already audio: Dars_1387.08.14_MP3_96.mp3
+[2026-07-26 20:18:22] [INFO] Starting transcription: Dars_1387.08.14_MP3_96.mp3
+[2026-07-26 20:18:22] [INFO] Uploading file to Gemini API...
+[2026-07-26 20:18:22] [INFO] Detected mime type: audio/mpeg
+[2026-07-26 20:20:16] [SUCCESS] File uploaded successfully
+[2026-07-26 20:20:16] [INFO] Sending to Gemini for transcription...
+[2026-07-26 20:21:55] [SUCCESS] Transcription completed
+[2026-07-26 20:21:55] [SUCCESS] SRT file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1387.08.14_MP3_96.srt
+[2026-07-26 20:21:55] [SUCCESS] Raw text file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1387.08.14_MP3_96.txt
+[2026-07-26 20:21:55] [SUCCESS] ✓ Completed: Dars_1387.08.14_MP3_96
+[2026-07-26 20:21:55] [INFO] Waiting 90 seconds before sending the next file to Gemini...
+[2026-07-26 20:23:25] [INFO] 
+[9/55] Processing: Dars_1387.08.15_MP3_96.mp3
+[2026-07-26 20:23:25] [INFO] File is already audio: Dars_1387.08.15_MP3_96.mp3
+[2026-07-26 20:23:25] [INFO] Starting transcription: Dars_1387.08.15_MP3_96.mp3
+[2026-07-26 20:23:25] [INFO] Uploading file to Gemini API...
+[2026-07-26 20:23:25] [INFO] Detected mime type: audio/mpeg
+[2026-07-26 20:24:59] [SUCCESS] File uploaded successfully
+[2026-07-26 20:24:59] [INFO] Sending to Gemini for transcription...
+[2026-07-26 20:24:59] [WARNING] Rate limit detected: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please 
+[2026-07-26 20:24:59] [INFO] Switched to API key #3 (of 4)
+[2026-07-26 20:25:00] [WARNING] Switched to next API key. Retrying in 5s...
+[2026-07-26 20:26:39] [SUCCESS] File uploaded successfully
+[2026-07-26 20:26:39] [INFO] Sending to Gemini for transcription...
+[2026-07-26 20:27:53] [SUCCESS] Transcription completed
+[2026-07-26 20:27:53] [SUCCESS] SRT file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1387.08.15_MP3_96.srt
+[2026-07-26 20:27:53] [SUCCESS] Raw text file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1387.08.15_MP3_96.txt
+[2026-07-26 20:27:53] [SUCCESS] ✓ Completed: Dars_1387.08.15_MP3_96
+[2026-07-26 20:27:53] [INFO] Waiting 90 seconds before sending the next file to Gemini...
+[2026-07-26 20:29:23] [INFO] 
+[10/55] Processing: Dars_1387.08.18_MP3_96.mp3
+[2026-07-26 20:29:23] [INFO] File is already audio: Dars_1387.08.18_MP3_96.mp3
+[2026-07-26 20:29:23] [INFO] Starting transcription: Dars_1387.08.18_MP3_96.mp3
+[2026-07-26 20:29:23] [INFO] Uploading file to Gemini API...
+[2026-07-26 20:29:23] [INFO] Detected mime type: audio/mpeg
+[2026-07-26 20:31:19] [SUCCESS] File uploaded successfully
+[2026-07-26 20:31:19] [INFO] Sending to Gemini for transcription...
+[2026-07-26 20:32:44] [SUCCESS] Transcription completed
+[2026-07-26 20:32:44] [SUCCESS] SRT file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1387.08.18_MP3_96.srt
+[2026-07-26 20:32:44] [SUCCESS] Raw text file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1387.08.18_MP3_96.txt
+[2026-07-26 20:32:44] [SUCCESS] ✓ Completed: Dars_1387.08.18_MP3_96
+[2026-07-26 20:32:44] [INFO] Waiting 90 seconds before sending the next file to Gemini...
+[2026-07-26 20:34:14] [INFO] 
+[11/55] Processing: Dars_1387.08.19_MP3_96.mp3
+[2026-07-26 20:34:14] [INFO] File is already audio: Dars_1387.08.19_MP3_96.mp3
+[2026-07-26 20:34:14] [INFO] Starting transcription: Dars_1387.08.19_MP3_96.mp3
+[2026-07-26 20:34:14] [INFO] Uploading file to Gemini API...
+[2026-07-26 20:34:14] [INFO] Detected mime type: audio/mpeg
+[2026-07-26 20:36:18] [SUCCESS] File uploaded successfully
+[2026-07-26 20:36:18] [INFO] Sending to Gemini for transcription...
+[2026-07-26 20:37:44] [SUCCESS] Transcription completed
+[2026-07-26 20:37:44] [SUCCESS] SRT file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1387.08.19_MP3_96.srt
+[2026-07-26 20:37:44] [SUCCESS] Raw text file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1387.08.19_MP3_96.txt
+[2026-07-26 20:37:44] [SUCCESS] ✓ Completed: Dars_1387.08.19_MP3_96
+[2026-07-26 20:37:44] [INFO] Waiting 90 seconds before sending the next file to Gemini...
+[2026-07-26 20:39:14] [INFO] 
+[12/55] Processing: Dars_1387.08.21_MP3_96.mp3
+[2026-07-26 20:39:14] [INFO] File is already audio: Dars_1387.08.21_MP3_96.mp3
+[2026-07-26 20:39:14] [INFO] Starting transcription: Dars_1387.08.21_MP3_96.mp3
+[2026-07-26 20:39:14] [INFO] Uploading file to Gemini API...
+[2026-07-26 20:39:14] [INFO] Detected mime type: audio/mpeg
+[2026-07-26 20:41:02] [SUCCESS] File uploaded successfully
+[2026-07-26 20:41:02] [INFO] Sending to Gemini for transcription...
+[2026-07-26 20:44:13] [SUCCESS] Transcription completed
+[2026-07-26 20:44:13] [SUCCESS] SRT file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1387.08.21_MP3_96.srt
+[2026-07-26 20:44:13] [SUCCESS] Raw text file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1387.08.21_MP3_96.txt
+[2026-07-26 20:44:13] [SUCCESS] ✓ Completed: Dars_1387.08.21_MP3_96
+[2026-07-26 20:44:13] [INFO] Waiting 90 seconds before sending the next file to Gemini...
+[2026-07-26 20:45:43] [INFO] 
+[13/55] Processing: Dars_1387.08.22_MP3_96.mp3
+[2026-07-26 20:45:43] [INFO] File is already audio: Dars_1387.08.22_MP3_96.mp3
+[2026-07-26 20:45:43] [INFO] Starting transcription: Dars_1387.08.22_MP3_96.mp3
+[2026-07-26 20:45:43] [INFO] Uploading file to Gemini API...
+[2026-07-26 20:45:43] [INFO] Detected mime type: audio/mpeg
+[2026-07-26 20:47:54] [SUCCESS] File uploaded successfully
+[2026-07-26 20:47:54] [INFO] Sending to Gemini for transcription...
+[2026-07-26 20:50:01] [SUCCESS] Transcription completed
+[2026-07-26 20:50:01] [SUCCESS] SRT file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1387.08.22_MP3_96.srt
+[2026-07-26 20:50:01] [SUCCESS] Raw text file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1387.08.22_MP3_96.txt
+[2026-07-26 20:50:01] [SUCCESS] ✓ Completed: Dars_1387.08.22_MP3_96
+[2026-07-26 20:50:01] [INFO] Waiting 90 seconds before sending the next file to Gemini...
+[2026-07-26 20:51:31] [INFO] 
+[14/55] Processing: Dars_1387.08.25_MP3_96.mp3
+[2026-07-26 20:51:31] [INFO] File is already audio: Dars_1387.08.25_MP3_96.mp3
+[2026-07-26 20:51:31] [INFO] Starting transcription: Dars_1387.08.25_MP3_96.mp3
+[2026-07-26 20:51:31] [INFO] Uploading file to Gemini API...
+[2026-07-26 20:51:31] [INFO] Detected mime type: audio/mpeg
+[2026-07-26 20:53:27] [SUCCESS] File uploaded successfully
+[2026-07-26 20:53:27] [INFO] Sending to Gemini for transcription...
+[2026-07-26 20:57:55] [SUCCESS] Transcription completed
+[2026-07-26 20:57:55] [SUCCESS] SRT file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1387.08.25_MP3_96.srt
+[2026-07-26 20:57:55] [SUCCESS] Raw text file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1387.08.25_MP3_96.txt
+[2026-07-26 20:57:55] [SUCCESS] ✓ Completed: Dars_1387.08.25_MP3_96
+[2026-07-26 20:57:55] [INFO] Waiting 90 seconds before sending the next file to Gemini...
+[2026-07-26 20:59:25] [INFO] 
+[15/55] Processing: Dars_1387.08.26_MP3_96.mp3
+[2026-07-26 20:59:25] [INFO] File is already audio: Dars_1387.08.26_MP3_96.mp3
+[2026-07-26 20:59:25] [INFO] Starting transcription: Dars_1387.08.26_MP3_96.mp3
+[2026-07-26 20:59:25] [INFO] Uploading file to Gemini API...
+[2026-07-26 20:59:25] [INFO] Detected mime type: audio/mpeg
+[2026-07-26 21:01:03] [SUCCESS] File uploaded successfully
+[2026-07-26 21:01:03] [INFO] Sending to Gemini for transcription...
+[2026-07-26 21:03:09] [SUCCESS] Transcription completed
+[2026-07-26 21:03:09] [SUCCESS] SRT file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1387.08.26_MP3_96.srt
+[2026-07-26 21:03:09] [SUCCESS] Raw text file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1387.08.26_MP3_96.txt
+[2026-07-26 21:03:09] [SUCCESS] ✓ Completed: Dars_1387.08.26_MP3_96
+[2026-07-26 21:03:09] [INFO] Waiting 90 seconds before sending the next file to Gemini...
+[2026-07-26 21:04:39] [INFO] 
+[16/55] Processing: Dars_1387.08.27_MP3_96.mp3
+[2026-07-26 21:04:39] [INFO] File is already audio: Dars_1387.08.27_MP3_96.mp3
+[2026-07-26 21:04:39] [INFO] Starting transcription: Dars_1387.08.27_MP3_96.mp3
+[2026-07-26 21:04:39] [INFO] Uploading file to Gemini API...
+[2026-07-26 21:04:39] [INFO] Detected mime type: audio/mpeg
+[2026-07-26 21:06:22] [SUCCESS] File uploaded successfully
+[2026-07-26 21:06:22] [INFO] Sending to Gemini for transcription...
+[2026-07-26 21:08:42] [SUCCESS] Transcription completed
+[2026-07-26 21:08:42] [SUCCESS] SRT file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1387.08.27_MP3_96.srt
+[2026-07-26 21:08:42] [SUCCESS] Raw text file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1387.08.27_MP3_96.txt
+[2026-07-26 21:08:42] [SUCCESS] ✓ Completed: Dars_1387.08.27_MP3_96
+[2026-07-26 21:08:42] [INFO] Waiting 90 seconds before sending the next file to Gemini...
+[2026-07-26 21:10:12] [INFO] 
+[17/55] Processing: Dars_1387.08.28_MP3_96.mp3
+[2026-07-26 21:10:12] [INFO] File is already audio: Dars_1387.08.28_MP3_96.mp3
+[2026-07-26 21:10:12] [INFO] Starting transcription: Dars_1387.08.28_MP3_96.mp3
+[2026-07-26 21:10:12] [INFO] Uploading file to Gemini API...
+[2026-07-26 21:10:12] [INFO] Detected mime type: audio/mpeg
+[2026-07-26 21:12:09] [SUCCESS] File uploaded successfully
+[2026-07-26 21:12:09] [INFO] Sending to Gemini for transcription...
+[2026-07-26 21:16:10] [SUCCESS] Transcription completed
+[2026-07-26 21:16:10] [SUCCESS] SRT file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1387.08.28_MP3_96.srt
+[2026-07-26 21:16:10] [SUCCESS] Raw text file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1387.08.28_MP3_96.txt
+[2026-07-26 21:16:10] [SUCCESS] ✓ Completed: Dars_1387.08.28_MP3_96
+[2026-07-26 21:16:10] [INFO] Waiting 90 seconds before sending the next file to Gemini...
+[2026-07-26 21:17:40] [INFO] 
+[18/55] Processing: Dars_1387.08.29_MP3_96.mp3
+[2026-07-26 21:17:40] [INFO] File is already audio: Dars_1387.08.29_MP3_96.mp3
+[2026-07-26 21:17:40] [INFO] Starting transcription: Dars_1387.08.29_MP3_96.mp3
+[2026-07-26 21:17:40] [INFO] Uploading file to Gemini API...
+[2026-07-26 21:17:40] [INFO] Detected mime type: audio/mpeg
+[2026-07-26 21:19:32] [SUCCESS] File uploaded successfully
+[2026-07-26 21:19:32] [INFO] Sending to Gemini for transcription...
+[2026-07-26 21:21:00] [SUCCESS] Transcription completed
+[2026-07-26 21:21:00] [SUCCESS] SRT file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1387.08.29_MP3_96.srt
+[2026-07-26 21:21:00] [SUCCESS] Raw text file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1387.08.29_MP3_96.txt
+[2026-07-26 21:21:00] [SUCCESS] ✓ Completed: Dars_1387.08.29_MP3_96
+[2026-07-26 21:21:00] [INFO] Waiting 90 seconds before sending the next file to Gemini...
+[2026-07-26 21:22:30] [INFO] 
+[19/55] Processing: Dars_1387.09.02_MP3_96.mp3
+[2026-07-26 21:22:30] [INFO] File is already audio: Dars_1387.09.02_MP3_96.mp3
+[2026-07-26 21:22:30] [INFO] Starting transcription: Dars_1387.09.02_MP3_96.mp3
+[2026-07-26 21:22:30] [INFO] Uploading file to Gemini API...
+[2026-07-26 21:22:30] [INFO] Detected mime type: audio/mpeg
+[2026-07-26 21:24:17] [SUCCESS] File uploaded successfully
+[2026-07-26 21:24:17] [INFO] Sending to Gemini for transcription...
+[2026-07-26 21:26:04] [SUCCESS] Transcription completed
+[2026-07-26 21:26:04] [SUCCESS] SRT file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1387.09.02_MP3_96.srt
+[2026-07-26 21:26:04] [SUCCESS] Raw text file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1387.09.02_MP3_96.txt
+[2026-07-26 21:26:04] [SUCCESS] ✓ Completed: Dars_1387.09.02_MP3_96
+[2026-07-26 21:26:04] [INFO] Waiting 90 seconds before sending the next file to Gemini...
+[2026-07-26 21:27:34] [INFO] 
+[20/55] Processing: Dars_1387.09.03_MP3_96.mp3
+[2026-07-26 21:27:34] [INFO] File is already audio: Dars_1387.09.03_MP3_96.mp3
+[2026-07-26 21:27:34] [INFO] Starting transcription: Dars_1387.09.03_MP3_96.mp3
+[2026-07-26 21:27:34] [INFO] Uploading file to Gemini API...
+[2026-07-26 21:27:34] [INFO] Detected mime type: audio/mpeg
+[2026-07-26 21:29:18] [SUCCESS] File uploaded successfully
+[2026-07-26 21:29:18] [INFO] Sending to Gemini for transcription...
+[2026-07-26 21:30:44] [SUCCESS] Transcription completed
+[2026-07-26 21:30:44] [SUCCESS] SRT file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1387.09.03_MP3_96.srt
+[2026-07-26 21:30:44] [SUCCESS] Raw text file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1387.09.03_MP3_96.txt
+[2026-07-26 21:30:44] [SUCCESS] ✓ Completed: Dars_1387.09.03_MP3_96
+[2026-07-26 21:30:44] [INFO] Waiting 90 seconds before sending the next file to Gemini...
+[2026-07-26 21:32:14] [INFO] 
+[21/55] Processing: Dars_1387.09.04_MP3_96.mp3
+[2026-07-26 21:32:14] [INFO] File is already audio: Dars_1387.09.04_MP3_96.mp3
+[2026-07-26 21:32:14] [INFO] Starting transcription: Dars_1387.09.04_MP3_96.mp3
+[2026-07-26 21:32:14] [INFO] Uploading file to Gemini API...
+[2026-07-26 21:32:14] [INFO] Detected mime type: audio/mpeg
+[2026-07-26 21:33:38] [SUCCESS] File uploaded successfully
+[2026-07-26 21:33:38] [INFO] Sending to Gemini for transcription...
+[2026-07-26 21:35:34] [SUCCESS] Transcription completed
+[2026-07-26 21:35:34] [SUCCESS] SRT file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1387.09.04_MP3_96.srt
+[2026-07-26 21:35:34] [SUCCESS] Raw text file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1387.09.04_MP3_96.txt
+[2026-07-26 21:35:34] [SUCCESS] ✓ Completed: Dars_1387.09.04_MP3_96
+[2026-07-26 21:35:34] [INFO] Waiting 90 seconds before sending the next file to Gemini...
+[2026-07-26 21:37:04] [INFO] 
+[22/55] Processing: Dars_1387.09.05._MP3_96.mp3
+[2026-07-26 21:37:04] [INFO] File is already audio: Dars_1387.09.05._MP3_96.mp3
+[2026-07-26 21:37:04] [INFO] Starting transcription: Dars_1387.09.05._MP3_96.mp3
+[2026-07-26 21:37:04] [INFO] Uploading file to Gemini API...
+[2026-07-26 21:37:04] [INFO] Detected mime type: audio/mpeg
+[2026-07-26 21:39:05] [SUCCESS] File uploaded successfully
+[2026-07-26 21:39:05] [INFO] Sending to Gemini for transcription...
+[2026-07-26 21:42:13] [SUCCESS] Transcription completed
+[2026-07-26 21:42:13] [SUCCESS] SRT file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1387.09.05._MP3_96.srt
+[2026-07-26 21:42:13] [SUCCESS] Raw text file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1387.09.05._MP3_96.txt
+[2026-07-26 21:42:13] [SUCCESS] ✓ Completed: Dars_1387.09.05._MP3_96
+[2026-07-26 21:42:13] [INFO] Waiting 90 seconds before sending the next file to Gemini...
+[2026-07-26 21:43:43] [INFO] 
+[23/55] Processing: Dars_1387.09.06_MP3_96.mp3
+[2026-07-26 21:43:43] [INFO] File is already audio: Dars_1387.09.06_MP3_96.mp3
+[2026-07-26 21:43:43] [INFO] Starting transcription: Dars_1387.09.06_MP3_96.mp3
+[2026-07-26 21:43:43] [INFO] Uploading file to Gemini API...
+[2026-07-26 21:43:43] [INFO] Detected mime type: audio/mpeg
+[2026-07-26 21:45:35] [SUCCESS] File uploaded successfully
+[2026-07-26 21:45:35] [INFO] Sending to Gemini for transcription...
+[2026-07-26 21:46:51] [SUCCESS] Transcription completed
+[2026-07-26 21:46:51] [SUCCESS] SRT file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1387.09.06_MP3_96.srt
+[2026-07-26 21:46:51] [SUCCESS] Raw text file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1387.09.06_MP3_96.txt
+[2026-07-26 21:46:51] [SUCCESS] ✓ Completed: Dars_1387.09.06_MP3_96
+[2026-07-26 21:46:51] [INFO] Waiting 90 seconds before sending the next file to Gemini...
+[2026-07-26 21:48:21] [INFO] 
+[24/55] Processing: Dars_1387.09.10_MP3_96.mp3
+[2026-07-26 21:48:21] [INFO] File is already audio: Dars_1387.09.10_MP3_96.mp3
+[2026-07-26 21:48:21] [INFO] Starting transcription: Dars_1387.09.10_MP3_96.mp3
+[2026-07-26 21:48:21] [INFO] Uploading file to Gemini API...
+[2026-07-26 21:48:21] [INFO] Detected mime type: audio/mpeg
+[2026-07-26 21:49:55] [SUCCESS] File uploaded successfully
+[2026-07-26 21:49:55] [INFO] Sending to Gemini for transcription...
+[2026-07-26 21:51:17] [SUCCESS] Transcription completed
+[2026-07-26 21:51:17] [SUCCESS] SRT file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1387.09.10_MP3_96.srt
+[2026-07-26 21:51:17] [SUCCESS] Raw text file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1387.09.10_MP3_96.txt
+[2026-07-26 21:51:17] [SUCCESS] ✓ Completed: Dars_1387.09.10_MP3_96
+[2026-07-26 21:51:17] [INFO] Waiting 90 seconds before sending the next file to Gemini...
+[2026-07-26 21:52:47] [INFO] 
+[25/55] Processing: Dars_1387.09.11_MP3_96.mp3
+[2026-07-26 21:52:47] [INFO] File is already audio: Dars_1387.09.11_MP3_96.mp3
+[2026-07-26 21:52:47] [INFO] Starting transcription: Dars_1387.09.11_MP3_96.mp3
+[2026-07-26 21:52:47] [INFO] Uploading file to Gemini API...
+[2026-07-26 21:52:47] [INFO] Detected mime type: audio/mpeg
+[2026-07-26 21:54:14] [SUCCESS] File uploaded successfully
+[2026-07-26 21:54:14] [INFO] Sending to Gemini for transcription...
+[2026-07-26 21:55:14] [SUCCESS] Transcription completed
+[2026-07-26 21:55:14] [SUCCESS] SRT file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1387.09.11_MP3_96.srt
+[2026-07-26 21:55:14] [SUCCESS] Raw text file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1387.09.11_MP3_96.txt
+[2026-07-26 21:55:14] [SUCCESS] ✓ Completed: Dars_1387.09.11_MP3_96
+[2026-07-26 21:55:14] [INFO] Waiting 90 seconds before sending the next file to Gemini...
+[2026-07-26 21:56:44] [INFO] 
+[26/55] Processing: Dars_1387.09.12_MP3_96.mp3
+[2026-07-26 21:56:44] [INFO] File is already audio: Dars_1387.09.12_MP3_96.mp3
+[2026-07-26 21:56:44] [INFO] Starting transcription: Dars_1387.09.12_MP3_96.mp3
+[2026-07-26 21:56:44] [INFO] Uploading file to Gemini API...
+[2026-07-26 21:56:44] [INFO] Detected mime type: audio/mpeg
+[2026-07-26 21:58:08] [SUCCESS] File uploaded successfully
+[2026-07-26 21:58:08] [INFO] Sending to Gemini for transcription...
+[2026-07-26 21:59:56] [SUCCESS] Transcription completed
+[2026-07-26 21:59:56] [SUCCESS] SRT file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1387.09.12_MP3_96.srt
+[2026-07-26 21:59:56] [SUCCESS] Raw text file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1387.09.12_MP3_96.txt
+[2026-07-26 21:59:56] [SUCCESS] ✓ Completed: Dars_1387.09.12_MP3_96
+[2026-07-26 21:59:56] [INFO] Waiting 90 seconds before sending the next file to Gemini...
+[2026-07-26 22:01:26] [INFO] 
+[27/55] Processing: Dars_1387.09.13_MP3_96.mp3
+[2026-07-26 22:01:26] [INFO] File is already audio: Dars_1387.09.13_MP3_96.mp3
+[2026-07-26 22:01:26] [INFO] Starting transcription: Dars_1387.09.13_MP3_96.mp3
+[2026-07-26 22:01:26] [INFO] Uploading file to Gemini API...
+[2026-07-26 22:01:26] [INFO] Detected mime type: audio/mpeg
+[2026-07-26 22:02:56] [SUCCESS] File uploaded successfully
+[2026-07-26 22:02:56] [INFO] Sending to Gemini for transcription...
+[2026-07-26 22:05:47] [SUCCESS] Transcription completed
+[2026-07-26 22:05:47] [SUCCESS] SRT file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1387.09.13_MP3_96.srt
+[2026-07-26 22:05:47] [SUCCESS] Raw text file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1387.09.13_MP3_96.txt
+[2026-07-26 22:05:47] [SUCCESS] ✓ Completed: Dars_1387.09.13_MP3_96
+[2026-07-26 22:05:47] [INFO] Waiting 90 seconds before sending the next file to Gemini...
+[2026-07-26 22:07:17] [INFO] 
+[28/55] Processing: Dars_1387.10.25_MP3_96.mp3
+[2026-07-26 22:07:17] [INFO] File is already audio: Dars_1387.10.25_MP3_96.mp3
+[2026-07-26 22:07:17] [INFO] Starting transcription: Dars_1387.10.25_MP3_96.mp3
+[2026-07-26 22:07:17] [INFO] Uploading file to Gemini API...
+[2026-07-26 22:07:17] [INFO] Detected mime type: audio/mpeg

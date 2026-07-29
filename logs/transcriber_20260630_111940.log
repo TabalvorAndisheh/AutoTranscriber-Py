@@ -1,0 +1,27 @@
+[2026-06-30 11:19:40] [INFO] Loaded 4 API key(s) from .env
+[2026-06-30 11:19:40] [INFO] ==================================================
+[2026-06-30 11:19:40] [INFO] AutoTranscriber initialized successfully
+[2026-06-30 11:19:40] [INFO] Current: API Key 1/4 (working: 4)
+[2026-06-30 11:19:40] [INFO] ==================================================
+[2026-06-30 11:19:40] [INFO] ==================================================
+[2026-06-30 11:19:40] [INFO] Starting batch processing: 16 files
+[2026-06-30 11:19:40] [INFO] API Keys Available: API Key 1/4 (working: 4)
+[2026-06-30 11:19:40] [INFO] ==================================================
+[2026-06-30 11:19:40] [INFO] 
+[1/16] Processing: 1374-10-25 --16K.mp3
+[2026-06-30 11:19:40] [INFO] File is already audio: 1374-10-25 --16K.mp3
+[2026-06-30 11:19:40] [INFO] Starting transcription: 1374-10-25 --16K.mp3
+[2026-06-30 11:19:40] [INFO] Uploading file to Gemini API...
+[2026-06-30 11:19:41] [INFO] Detected mime type: audio/mpeg
+[2026-06-30 11:19:58] [SUCCESS] File uploaded successfully
+[2026-06-30 11:19:58] [INFO] Sending to Gemini for transcription...
+[2026-06-30 11:19:58] [ERROR] Transcription failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-3.1-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+[2026-06-30 11:19:58] [WARNING] Failed to transcribe (attempt 1/3), will retry...
+[2026-06-30 11:21:28] [INFO] File is already audio: 1374-10-25 --16K.mp3
+[2026-06-30 11:21:28] [INFO] Starting transcription: 1374-10-25 --16K.mp3
+[2026-06-30 11:21:28] [INFO] Uploading file to Gemini API...
+[2026-06-30 11:21:28] [INFO] Detected mime type: audio/mpeg
+[2026-06-30 11:21:45] [SUCCESS] File uploaded successfully
+[2026-06-30 11:21:45] [INFO] Sending to Gemini for transcription...
+[2026-06-30 11:21:45] [ERROR] Transcription failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-3.1-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+[2026-06-30 11:21:45] [WARNING] Failed to transcribe (attempt 2/3), will retry...

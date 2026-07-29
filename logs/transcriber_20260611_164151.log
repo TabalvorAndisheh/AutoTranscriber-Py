@@ -1,0 +1,9 @@
+[2026-06-11 16:41:52] [INFO] ==================================================
+[2026-06-11 16:41:52] [INFO] AutoTranscriber initialized successfully
+[2026-06-11 16:41:52] [INFO] ==================================================
+[2026-06-11 16:41:52] [INFO] Starting transcription: 1371-109 -x-16K.mp3
+[2026-06-11 16:41:52] [INFO] Uploading file to Gemini API...
+[2026-06-11 16:41:56] [SUCCESS] File uploaded successfully
+[2026-06-11 16:41:56] [INFO] Sending to Gemini for transcription...
+[2026-06-11 16:44:10] [SUCCESS] Transcription completed
+[2026-06-11 16:44:10] [SUCCESS] SRT file saved: F:\cursor code\AutoTranscriber-Py\output\1371-109 -x-16K.srt

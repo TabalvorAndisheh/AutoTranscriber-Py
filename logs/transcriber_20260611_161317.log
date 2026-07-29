@@ -1,0 +1,80 @@
+[2026-06-11 16:13:18] [INFO] ==================================================
+[2026-06-11 16:13:19] [INFO] AutoTranscriber initialized successfully
+[2026-06-11 16:13:19] [INFO] ==================================================
+[2026-06-11 16:13:19] [WARNING] Windows file dialog failed: Can't find a usable init.tcl in the following directories: 
+    C:/Users/Tadvin/AppData/Local/Programs/Python/Python313/lib/tcl8.6 C:/Users/Tadvin/AppData/Local/Programs/Python/lib/tcl8.6 C:/Users/Tadvin/AppData/Local/Programs/lib/tcl8.6 C:/Users/Tadvin/AppData/Local/Programs/Python/library C:/Users/Tadvin/AppData/Local/Programs/library C:/Users/Tadvin/AppData/Local/Programs/tcl8.6.14/library C:/Users/Tadvin/AppData/Local/tcl8.6.14/library
+
+
+
+This probably means that Tcl wasn't installed properly.
+
+[2026-06-11 16:13:19] [WARNING] GUI file dialog failed: Can't find a usable init.tcl in the following directories: 
+    C:/Users/Tadvin/AppData/Local/Programs/Python/Python313/lib/tcl8.6 C:/Users/Tadvin/AppData/Local/Programs/Python/lib/tcl8.6 C:/Users/Tadvin/AppData/Local/Programs/lib/tcl8.6 C:/Users/Tadvin/AppData/Local/Programs/Python/library C:/Users/Tadvin/AppData/Local/Programs/library C:/Users/Tadvin/AppData/Local/Programs/tcl8.6.14/library C:/Users/Tadvin/AppData/Local/tcl8.6.14/library
+
+
+
+This probably means that Tcl wasn't installed properly.
+
+[2026-06-11 16:13:19] [INFO] 
+=== Console File Selection ===
+[2026-06-11 16:13:19] [INFO] Enter file paths (one per line, empty line to finish):
+[2026-06-11 16:15:25] [INFO] ==================================================
+[2026-06-11 16:15:25] [INFO] Starting batch processing: 3 files
+[2026-06-11 16:15:25] [INFO] ==================================================
+[2026-06-11 16:15:25] [INFO] 
+[1/3] Processing: test
+[2026-06-11 16:15:25] [ERROR] Unsupported file type: 
+[2026-06-11 16:15:25] [ERROR] Failed to process file: test
+[2026-06-11 16:15:25] [INFO] 
+[2/3] Processing: test
+[2026-06-11 16:15:25] [ERROR] Unsupported file type: 
+[2026-06-11 16:15:25] [ERROR] Failed to process file: test
+[2026-06-11 16:15:25] [INFO] 
+[3/3] Processing: test
+[2026-06-11 16:15:25] [ERROR] Unsupported file type: 
+[2026-06-11 16:15:25] [ERROR] Failed to process file: test
+[2026-06-11 16:15:25] [INFO] 
+==================================================
+[2026-06-11 16:15:25] [INFO] BATCH PROCESSING COMPLETE
+[2026-06-11 16:15:25] [INFO] ✓ Successful: 0
+[2026-06-11 16:15:25] [INFO] ✗ Failed: 3
+[2026-06-11 16:15:25] [INFO] 📁 Output folder: F:\cursor code\AutoTranscriber-Py\output
+[2026-06-11 16:15:25] [INFO] ==================================================
+[2026-06-11 16:15:25] [INFO] 
+==================================================
+[2026-06-11 16:15:48] [WARNING] Windows file dialog failed: Can't find a usable init.tcl in the following directories: 
+    C:/Users/Tadvin/AppData/Local/Programs/Python/Python313/lib/tcl8.6 C:/Users/Tadvin/AppData/Local/Programs/Python/lib/tcl8.6 C:/Users/Tadvin/AppData/Local/Programs/lib/tcl8.6 C:/Users/Tadvin/AppData/Local/Programs/Python/library C:/Users/Tadvin/AppData/Local/Programs/library C:/Users/Tadvin/AppData/Local/Programs/tcl8.6.14/library C:/Users/Tadvin/AppData/Local/tcl8.6.14/library
+
+
+
+This probably means that Tcl wasn't installed properly.
+
+[2026-06-11 16:15:48] [WARNING] GUI file dialog failed: Can't find a usable init.tcl in the following directories: 
+    C:/Users/Tadvin/AppData/Local/Programs/Python/Python313/lib/tcl8.6 C:/Users/Tadvin/AppData/Local/Programs/Python/lib/tcl8.6 C:/Users/Tadvin/AppData/Local/Programs/lib/tcl8.6 C:/Users/Tadvin/AppData/Local/Programs/Python/library C:/Users/Tadvin/AppData/Local/Programs/library C:/Users/Tadvin/AppData/Local/Programs/tcl8.6.14/library C:/Users/Tadvin/AppData/Local/tcl8.6.14/library
+
+
+
+This probably means that Tcl wasn't installed properly.
+
+[2026-06-11 16:15:48] [INFO] 
+=== Console File Selection ===
+[2026-06-11 16:15:48] [INFO] Enter file paths (one per line, empty line to finish):
+[2026-06-11 16:15:53] [INFO] ==================================================
+[2026-06-11 16:15:53] [INFO] Starting batch processing: 1 files
+[2026-06-11 16:15:53] [INFO] ==================================================
+[2026-06-11 16:15:53] [INFO] 
+[1/1] Processing: test
+[2026-06-11 16:15:53] [ERROR] Unsupported file type: 
+[2026-06-11 16:15:53] [ERROR] Failed to process file: test
+[2026-06-11 16:15:53] [INFO] 
+==================================================
+[2026-06-11 16:15:53] [INFO] BATCH PROCESSING COMPLETE
+[2026-06-11 16:15:53] [INFO] ✓ Successful: 0
+[2026-06-11 16:15:53] [INFO] ✗ Failed: 1
+[2026-06-11 16:15:53] [INFO] 📁 Output folder: F:\cursor code\AutoTranscriber-Py\output
+[2026-06-11 16:15:53] [INFO] ==================================================
+[2026-06-11 16:15:53] [INFO] 
+==================================================
+[2026-06-11 16:15:59] [INFO] User chose to exit. Closing application.
+[2026-06-11 16:15:59] [INFO] Cleaned up temporary directory
+[2026-06-11 16:15:59] [INFO] AutoTranscriber closed

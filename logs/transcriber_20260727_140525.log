@@ -1,0 +1,64 @@
+[2026-07-27 14:05:25] [INFO] Loaded 4 API key(s) from .env
+[2026-07-27 14:05:26] [INFO] ==================================================
+[2026-07-27 14:05:26] [INFO] AutoTranscriber initialized successfully
+[2026-07-27 14:05:26] [INFO] Current: API Key 1/4 (working: 4)
+[2026-07-27 14:05:26] [INFO] ==================================================
+[2026-07-27 14:05:26] [WARNING] Tkinter not available: Can't find a usable init.tcl in the following directories: 
+    C:/Users/Tadvin/AppData/Local/Programs/Python/Python313/lib/tcl8.6 C:/Users/Tadvin/AppData/Local/Programs/Python/lib/tcl8.6 C:/Users/Tadvin/AppData/Local/Programs/lib/tcl8.6 C:/Users/Tadvin/AppData/Local/Programs/Python/library C:/Users/Tadvin/AppData/Local/Programs/library C:/Users/Tadvin/AppData/Local/Programs/tcl8.6.14/library C:/Users/Tadvin/AppData/Local/tcl8.6.14/library
+
+
+
+This probably means that Tcl wasn't installed properly.
+
+[2026-07-27 14:05:26] [INFO] 
+=== Console File Selection ===
+[2026-07-27 14:05:26] [INFO] Enter file or folder paths (one per line, empty line to finish):
+[2026-07-27 14:05:53] [INFO] ==================================================
+[2026-07-27 14:05:53] [INFO] Starting batch processing: 28 files
+[2026-07-27 14:05:53] [INFO] API Keys Available: API Key 1/4 (working: 4)
+[2026-07-27 14:05:53] [INFO] ==================================================
+[2026-07-27 14:05:53] [INFO] 
+[1/28] Processing: Dars_1387.10.25_MP3_96.mp3
+[2026-07-27 14:05:53] [INFO] File is already audio: Dars_1387.10.25_MP3_96.mp3
+[2026-07-27 14:05:53] [INFO] Starting transcription: Dars_1387.10.25_MP3_96.mp3
+[2026-07-27 14:05:53] [INFO] Uploading file to Gemini API...
+[2026-07-27 14:05:53] [INFO] Detected mime type: audio/mpeg
+[2026-07-27 14:07:53] [SUCCESS] File uploaded successfully
+[2026-07-27 14:07:53] [INFO] Sending to Gemini for transcription...
+[2026-07-27 14:08:49] [WARNING] Transient server error on attempt 1. Retrying in 10s...
+[2026-07-27 14:10:57] [SUCCESS] File uploaded successfully
+[2026-07-27 14:10:57] [INFO] Sending to Gemini for transcription...
+[2026-07-27 14:13:21] [SUCCESS] Transcription completed
+[2026-07-27 14:13:22] [SUCCESS] SRT file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1387.10.25_MP3_96.srt
+[2026-07-27 14:13:22] [SUCCESS] Raw text file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1387.10.25_MP3_96.txt
+[2026-07-27 14:13:22] [SUCCESS] ✓ Completed: Dars_1387.10.25_MP3_96
+[2026-07-27 14:13:22] [INFO] Waiting 90 seconds before sending the next file to Gemini...
+[2026-07-27 14:14:52] [INFO] 
+[2/28] Processing: Dars_1387.10.28_MP3_96.mp3
+[2026-07-27 14:14:52] [INFO] File is already audio: Dars_1387.10.28_MP3_96.mp3
+[2026-07-27 14:14:52] [INFO] Starting transcription: Dars_1387.10.28_MP3_96.mp3
+[2026-07-27 14:14:52] [INFO] Uploading file to Gemini API...
+[2026-07-27 14:14:52] [INFO] Detected mime type: audio/mpeg
+[2026-07-27 14:16:38] [SUCCESS] File uploaded successfully
+[2026-07-27 14:16:38] [INFO] Sending to Gemini for transcription...
+[2026-07-27 14:17:38] [WARNING] Transient server error on attempt 1. Retrying in 10s...
+[2026-07-27 14:19:36] [SUCCESS] File uploaded successfully
+[2026-07-27 14:19:36] [INFO] Sending to Gemini for transcription...
+[2026-07-27 14:22:13] [SUCCESS] Transcription completed
+[2026-07-27 14:22:13] [SUCCESS] SRT file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1387.10.28_MP3_96.srt
+[2026-07-27 14:22:13] [SUCCESS] Raw text file saved: F:\cursor code\AutoTranscriber-Py\output\Dars_1387.10.28_MP3_96.txt
+[2026-07-27 14:22:13] [SUCCESS] ✓ Completed: Dars_1387.10.28_MP3_96
+[2026-07-27 14:22:13] [INFO] Waiting 90 seconds before sending the next file to Gemini...
+[2026-07-27 14:23:43] [INFO] 
+[3/28] Processing: Dars_1387.10.29_MP3_96.mp3
+[2026-07-27 14:23:43] [INFO] File is already audio: Dars_1387.10.29_MP3_96.mp3
+[2026-07-27 14:23:43] [INFO] Starting transcription: Dars_1387.10.29_MP3_96.mp3
+[2026-07-27 14:23:43] [INFO] Uploading file to Gemini API...
+[2026-07-27 14:23:43] [INFO] Detected mime type: audio/mpeg
+[2026-07-27 14:24:09] [ERROR] Failed to upload file to Gemini API: [WinError 10054] An existing connection was forcibly closed by the remote host
+[2026-07-27 14:24:09] [ERROR] Transcription failed: [WinError 10054] An existing connection was forcibly closed by the remote host
+[2026-07-27 14:24:09] [WARNING] Failed to transcribe (attempt 1/3), will retry...
+[2026-07-27 14:25:39] [INFO] File is already audio: Dars_1387.10.29_MP3_96.mp3
+[2026-07-27 14:25:39] [INFO] Starting transcription: Dars_1387.10.29_MP3_96.mp3
+[2026-07-27 14:25:39] [INFO] Uploading file to Gemini API...
+[2026-07-27 14:25:39] [INFO] Detected mime type: audio/mpeg
