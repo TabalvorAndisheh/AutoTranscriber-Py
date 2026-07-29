@@ -11,4 +11,4 @@ env/
 *.log
 *.rar
 logs/
-
+temp/
