@@ -8,3 +8,7 @@ output/
 *.srt
 venv/
 env/
+*.log
+*.rar
+logs/
+

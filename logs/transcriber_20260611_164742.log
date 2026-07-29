@@ -1,6 +1,0 @@
-[2026-06-11 16:47:43] [INFO] ==================================================
-[2026-06-11 16:47:43] [INFO] AutoTranscriber initialized successfully
-[2026-06-11 16:47:43] [INFO] ==================================================
-[2026-06-11 16:47:43] [INFO] Starting transcription: 1371-109 -x-16K.mp3
-[2026-06-11 16:47:43] [INFO] Uploading file to Gemini API...
-[2026-06-11 16:47:43] [ERROR] Transcription failed: [Errno 2] No such file or directory: 'F:\\test\\1371-109 -x-16K.mp3'
